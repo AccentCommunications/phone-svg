@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Snom VoIP Configuration for {{ model }} (MAC: {{ mac }}) - Revision {{ revision }} -->
+<settings>
+  <phone-settings>
+    <!-- Server & Identity 1 -->
+    <user_active idx="1" perm="R">on</user_active>
+    <user_name idx="1" perm="R">{{ sip_username }}</user_name>
+    <user_authname idx="1" perm="R">{{ sip_username }}</user_authname>
+    <user_pass idx="1" perm="R">{{ sip_password }}</user_pass>
+    <user_host idx="1" perm="R">{{ sip_server }}</user_host>
+    <user_port idx="1" perm="R">{{ sip_port }}</user_port>
+    <user_outbound idx="1" perm="R">{{ sip_server }}:{{ sip_port }};transport={{ sip_transport }}</user_outbound>
+    <user_srtp idx="1" perm="R">{% if srtp_mode == 'MANDATORY' %}on{% else %}off{% endif %}</user_srtp>
+    <pickup_code perm="R">{{ blf_pickup_code_prefix | default('*8') }}</pickup_code>
+{% if rls_uri %}
+    <user_EventListUri idx="1" perm="R">{{ rls_uri }}</user_EventListUri>
+{% endif %}
+{% if wallpaper_url %}
+    <custom_bg_image_url perm="R">{{ wallpaper_url }}</custom_bg_image_url>
+{% endif %}
+{% if action_url_dnd_on %}
+    <action_dnd_on_url perm="R">{{ action_url_dnd_on }}</action_dnd_on_url>
+    <action_dnd_off_url perm="R">{{ action_url_dnd_off }}</action_dnd_off_url>
+    <action_redirection_on_url perm="R">{{ action_url_forward_on }}</action_redirection_on_url>
+    <action_redirection_off_url perm="R">{{ action_url_forward_off }}</action_redirection_off_url>
+{% endif %}
+
+{% if backup_sip_server %}
+    <!-- Server & Identity 2 (Redundancy DEV-038) -->
+    <user_active idx="2" perm="R">on</user_active>
+    <user_name idx="2" perm="R">{{ sip_username }}</user_name>
+    <user_authname idx="2" perm="R">{{ sip_username }}</user_authname>
+    <user_pass idx="2" perm="R">{{ sip_password }}</user_pass>
+    <user_host idx="2" perm="R">{{ backup_sip_server }}</user_host>
+    <user_port idx="2" perm="R">{{ backup_sip_port | default(5060) }}</user_port>
+    <user_outbound idx="2" perm="R">{{ backup_sip_server }}:{{ backup_sip_port | default(5060) }};transport={{ backup_sip_transport }}</user_outbound>
+{% endif %}
+
+    <!-- Network, VLAN & QoS (DEV-038) -->
+    <vlan_id perm="R">{{ vlan_id | default('') }}</vlan_id>
+    <vlan_qos perm="R">{{ vlan_priority | default(5) }}</vlan_qos>
+    <tos_sip perm="R">{{ sip_dscp | default(24) }}</tos_sip>
+    <tos_rtp perm="R">{{ rtp_dscp | default(46) }}</tos_rtp>
+
+    <!-- Codecs & Audio Invariants -->
+    <codec_priority_list idx="1" perm="R">{{ codec_priority | join(',') }}</codec_priority_list>
+    <t38_support perm="R">{{ t38_support_flag }}</t38_support>
+
+    <!-- Line Key Appearances (fkeys) -->
+{% for k in line_keys %}
+    <fkey idx="{{ k.key_index - 1 }}" context="1" perm="R">{{ k.snom_type or 'line' }} {{ k.value }}</fkey>
+    <fkey_label idx="{{ k.key_index - 1 }}" perm="R">{{ k.label }}</fkey_label>
+{% endfor %}
+
+{% if expansion_modules %}
+    <!-- Snom D7 Expansion Module Keys (DEV-026) -->
+{% for exp in expansion_modules %}
+{% for k in exp['keys'] %}
+    <fkey idx="{{ (exp.unit_number * 30) + k.key_index - 1 }}" context="1" perm="R">{{ k.snom_type or 'blf' }} {{ k.value }}</fkey>
+    <fkey_label idx="{{ (exp.unit_number * 30) + k.key_index - 1 }}" perm="R">{{ k.label }}</fkey_label>
+{% endfor %}
+{% endfor %}
+{% endif %}
+
+    <!-- Provisioning & Firmware -->
+    <setting_server perm="R">http://{{ sip_server }}/prov/snom{mac}.xml</setting_server>
+    <firmware_status perm="R">http://{{ sip_server }}/firmware/Snom/{{ model }}/</firmware_status>
+  </phone-settings>
+</settings>

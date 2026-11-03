@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="100%" height="100%" role="img" aria-labelledby="edge-e550-title edge-e550-desc" data-model-id="edge-e550" data-physical-line-keys="12" data-softkeys="4">
+<title id="edge-e550-title">Poly Edge E550 Business IP Phone</title><desc id="edge-e550-desc">Reference-guided front elevation of Poly Edge E550 Business IP Phone. Satin silver stepped body and charcoal smooth-backed handset; 12 physical main line keys. Four softkeys, pagination, four-way navigation, twelve-key dialpad and audio controls. Illustrative LCD labels; physical keys do not represent paged virtual capacity.</desc>
+<defs>
+ <linearGradient id="body" x2=".2" y2="1"><stop stop-color="#e2e6e8"/><stop offset=".55" stop-color="#a5aeb4"/><stop offset="1" stop-color="#65717a"/></linearGradient>
+ <linearGradient id="handset"><stop stop-color="#11171c"/><stop offset=".22" stop-color="#465059"/><stop offset=".62" stop-color="#232b32"/><stop offset="1" stop-color="#11171c"/></linearGradient>
+ <linearGradient id="key" x2="0" y2="1"><stop stop-color="#4a535c"/><stop offset="1" stop-color="#202931"/></linearGradient>
+ <linearGradient id="screen" x2=".6" y2="1"><stop stop-color="#164a63"/><stop offset=".5" stop-color="#122738"/><stop offset="1" stop-color="#0b1621"/></linearGradient>
+ <linearGradient id="white" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#d3d9db"/></linearGradient>
+ <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="12" stdDeviation="8" flood-opacity=".4"/></filter>
+ <pattern id="fabric" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#262b30"/><path d="M0 1H6M1 0V6" stroke="#434a51" stroke-width=".5"/></pattern>
+ </defs>
+<path d="M125 148Q123 110 160 102H255L278 80H788Q830 80 830 120V706Q830 736 798 744H115Q90 740 90 710V178Z" fill="url(#body)" stroke="#707c84" stroke-width="2" filter="url(#shadow)"/>
+<path d="M118 717H818L800 747H124Z" fill="#5a646c" stroke="#a1a9af" />
+<path d="M125 145Q106 110 133 91Q176 67 220 89Q241 103 234 149L212 276Q203 300 209 344L229 630Q234 674 211 697Q168 714 130 692Q109 674 114 631L133 349Q140 304 133 277Z" fill="url(#handset)" stroke="#121b23" filter="url(#shadow)"/>
+<path d="M149 140Q174 125 201 138M151 655Q173 667 197 657" fill="none" stroke="#5a6269" stroke-width="1.2" opacity=".45"/>
+<text x="175" y="174" fill="#848e94" font-family="Liberation Sans, sans-serif" font-size="22" text-anchor="middle">poly</text>
+<text x="172" y="615" fill="#65717b" font-family="Liberation Sans, sans-serif" font-size="11" text-anchor="middle">HD</text>
+<rect id="display-bezel" x="300" y="91" width="460" height="286" rx="10" fill="#171e24" stroke="#5f6971"/>
+<rect id="lcd-screen" x="355" y="123" width="350" height="210" rx="1" fill="url(#screen)" stroke="#243340"/>
+<text x="530.0" y="140" fill="#e2e8f0" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">Poly Edge</text>
+<text x="697" y="154" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="end">Lines</text>
+<rect id="physical-key-1" x="309" y="172.41666666666666" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-1" x="313" y="176.41666666666666" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-1" d="M337 179.41666666666666H355" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-1" x="363" y="169.0" width="159.0" height="20.833333333333332" rx="2" fill="#24485c" stroke="none"/>
+<text x="369" y="182.41666666666666" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 1</text>
+<rect id="physical-key-2" x="309" y="197.25" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-2" x="313" y="201.25" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-2" d="M337 204.25H355" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-2" x="363" y="193.83333333333334" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="369" y="207.25" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 2</text>
+<rect id="physical-key-3" x="309" y="222.08333333333331" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-3" x="313" y="226.08333333333331" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-3" d="M337 229.08333333333331H355" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-3" x="363" y="218.66666666666666" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="369" y="232.08333333333331" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 3</text>
+<rect id="physical-key-4" x="309" y="246.91666666666666" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-4" x="313" y="250.91666666666666" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-4" d="M337 253.91666666666666H355" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-4" x="363" y="243.5" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="369" y="256.91666666666663" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 4</text>
+<rect id="physical-key-5" x="309" y="271.75" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-5" x="313" y="275.75" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-5" d="M337 278.75H355" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-5" x="363" y="268.3333333333333" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="369" y="281.75" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 5</text>
+<rect id="physical-key-6" x="309" y="296.5833333333333" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-6" x="313" y="300.5833333333333" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-6" d="M337 303.5833333333333H355" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-6" x="363" y="293.16666666666663" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="369" y="306.5833333333333" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 6</text>
+<rect id="physical-key-7" x="723" y="172.41666666666666" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-7" x="727" y="176.41666666666666" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-7" d="M705 179.41666666666666H723" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-7" x="538.0" y="169.0" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="544.0" y="182.41666666666666" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 7</text>
+<rect id="physical-key-8" x="723" y="197.25" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-8" x="727" y="201.25" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-8" d="M705 204.25H723" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-8" x="538.0" y="193.83333333333334" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="544.0" y="207.25" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 8</text>
+<rect id="physical-key-9" x="723" y="222.08333333333331" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-9" x="727" y="226.08333333333331" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-9" d="M705 229.08333333333331H723" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-9" x="538.0" y="218.66666666666666" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="544.0" y="232.08333333333331" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 9</text>
+<rect id="physical-key-10" x="723" y="246.91666666666666" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-10" x="727" y="250.91666666666666" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-10" d="M705 253.91666666666666H723" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-10" x="538.0" y="243.5" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="544.0" y="256.91666666666663" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 10</text>
+<rect id="physical-key-11" x="723" y="271.75" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-11" x="727" y="275.75" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-11" d="M705 278.75H723" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-11" x="538.0" y="268.3333333333333" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="544.0" y="281.75" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 11</text>
+<rect id="physical-key-12" x="723" y="296.5833333333333" width="28" height="14" rx="5" fill="url(#key)" stroke="#475569"/>
+<rect id="led-12" x="727" y="300.5833333333333" width="3" height="6" rx="1" fill="#55bf98" stroke="none"/>
+<path id="bezel-pointer-12" d="M705 303.5833333333333H723" stroke="#8b989f" stroke-width=".9"/>
+<rect id="vpk-12" x="538.0" y="293.16666666666663" width="159.0" height="20.833333333333332" rx="2" fill="#1b3546" stroke="none"/>
+<text x="544.0" y="306.5833333333333" fill="#d5e4e9" font-family="Liberation Sans, sans-serif" font-size="9" text-anchor="start">Line 12</text>
+<rect id="softkey-1" x="380.75" y="342" width="36" height="12" rx="5" fill="url(#key)" stroke="#475569"/>
+<text x="398.75" y="328" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" text-anchor="middle">New call</text>
+<rect id="softkey-2" x="468.25" y="342" width="36" height="12" rx="5" fill="url(#key)" stroke="#475569"/>
+<text x="486.25" y="328" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" text-anchor="middle">Directory</text>
+<rect id="softkey-3" x="555.75" y="342" width="36" height="12" rx="5" fill="url(#key)" stroke="#475569"/>
+<text x="573.75" y="328" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" text-anchor="middle">Recent</text>
+<rect id="softkey-4" x="643.25" y="342" width="36" height="12" rx="5" fill="url(#key)" stroke="#475569"/>
+<text x="661.25" y="328" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" text-anchor="middle">More</text>
+<rect id="status-lightbar" x="320" y="101" width="420" height="3" rx="1" fill="#63cfa9" stroke="none"/>
+<rect id="page" x="722.0" y="338.0" width="28" height="20" rx="8" fill="url(#key)" stroke="#475569"/>
+<g transform="translate(736 348) scale(0.72)" fill="none" stroke="currentColor" color="#d9e0e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-7-6H2V5H-7ZM-3-10H6V1M7 8L10 5L7 2" fill="none" stroke="currentColor" /></g>
+<g id="navigation" fill="url(#key)" stroke="#5b6670">
+<path d="M-31-13A34 34 0 0 1 31-13L23-9A25 25 0 0 0-23-9Z" transform="translate(516.0 436)"/>
+<path d="M31 13A34 34 0 0 1-31 13L-23 9A25 25 0 0 0 23 9Z" transform="translate(516.0 436)"/>
+<path d="M-13-31A34 34 0 0 0-13 31L-9 23A25 25 0 0 1-9-23Z" transform="translate(516.0 436)"/>
+<path d="M13-31A34 34 0 0 1 13 31L9 23A25 25 0 0 0 9-23Z" transform="translate(516.0 436)"/>
+<circle id="navigation-select" cx="516.0" cy="436" r="20" fill="url(#key)"/></g>
+<text x="516.0" y="440" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="11" text-anchor="middle">OK</text>
+<rect id="back" x="439.0" y="422.0" width="38" height="28" rx="8" fill="url(#key)" stroke="#475569"/>
+<g transform="translate(458.0 436) scale(0.72)" fill="none" stroke="currentColor" color="#d9e0e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8-5H-5L0-10M-5-5L0 0M-5-5H2Q10-5 10 2V7" fill="none" stroke="currentColor" /></g>
+<rect id="home" x="555.0" y="422.0" width="38" height="28" rx="8" fill="url(#key)" stroke="#475569"/>
+<g transform="translate(574.0 436) scale(0.72)" fill="none" stroke="currentColor" color="#d9e0e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-9 0L0-8L9 0M-6-2V8H6V-2" fill="none" stroke="currentColor" /></g>
+<g id="keypad-1"><rect  x="353" y="506" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="373" y="523" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">1</text><text x="373" y="534" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle"></text></g>
+<g id="keypad-2"><rect  x="412" y="506" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="432" y="523" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">2</text><text x="432" y="534" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle">ABC</text></g>
+<g id="keypad-3"><rect  x="471" y="506" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="491" y="523" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">3</text><text x="491" y="534" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle">DEF</text></g>
+<g id="keypad-4"><rect  x="353" y="550" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="373" y="567" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">4</text><text x="373" y="578" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle">GHI</text></g>
+<g id="keypad-5"><rect  x="412" y="550" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="432" y="567" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">5</text><text x="432" y="578" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle">JKL</text></g>
+<rect id="keypad-five-nib" x="429" y="581" width="6" height="1" rx="0" fill="#d0d6d9" stroke="#475569"/>
+<g id="keypad-6"><rect  x="471" y="550" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="491" y="567" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">6</text><text x="491" y="578" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle">MNO</text></g>
+<g id="keypad-7"><rect  x="353" y="594" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="373" y="611" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">7</text><text x="373" y="622" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle">PQRS</text></g>
+<g id="keypad-8"><rect  x="412" y="594" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="432" y="611" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">8</text><text x="432" y="622" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle">TUV</text></g>
+<g id="keypad-9"><rect  x="471" y="594" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="491" y="611" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">9</text><text x="491" y="622" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle">WXYZ</text></g>
+<g id="keypad-star"><rect  x="353" y="638" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="373" y="655" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">*</text><text x="373" y="666" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle"></text></g>
+<g id="keypad-0"><rect  x="412" y="638" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="432" y="655" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">0</text><text x="432" y="666" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle">+</text></g>
+<g id="keypad-hash"><rect  x="471" y="638" width="40" height="34" rx="13" fill="url(#key)" stroke="#475569"/><text x="491" y="655" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="16" text-anchor="middle">#</text><text x="491" y="666" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="6" text-anchor="middle"></text></g>
+<rect id="headset" x="704.5" y="508.0" width="35" height="30" rx="8" fill="url(#key)" stroke="#475569"/>
+<g transform="translate(722 523) scale(0.72)" fill="none" stroke="currentColor" color="#d9e0e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-8 3V-3A8 8 0 0 1 8-3V3M-8 0H-5V8H-9V1M8 0H5V8H9V1" fill="none" stroke="currentColor" /></g>
+<rect id="speaker" x="704.5" y="565.0" width="35" height="30" rx="8" fill="url(#key)" stroke="#475569"/>
+<g transform="translate(722 580) scale(0.72)" fill="none" stroke="currentColor" color="#d9e0e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-10-3H-5L1-8V8L-5 3H-10ZM5-5Q11 0 5 5M8-8Q17 0 8 8" fill="none" stroke="currentColor" /></g>
+<rect id="mute" x="704.5" y="622.0" width="35" height="30" rx="8" fill="url(#key)" stroke="#475569"/>
+<g transform="translate(722 637) scale(0.72)" fill="none" stroke="currentColor" color="#ef6e62" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-3-7A3 3 0 0 1 3-7V0A3 3 0 0 1-3 0ZM-7-1V1A7 7 0 0 0 7 1V-1M0 8V12M-5 12H5M-11-11L11 11" fill="none" stroke="currentColor" /></g>
+<rect id="hold" x="344.0" y="472.5" width="30" height="25" rx="8" fill="url(#key)" stroke="#475569"/>
+<g transform="translate(359 485) scale(0.72)" fill="none" stroke="currentColor" color="#d9e0e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-4-7V7M4-7V7" fill="none" stroke="currentColor" /></g>
+<rect id="transfer" x="390.5" y="472.5" width="35" height="25" rx="8" fill="url(#key)" stroke="#475569"/>
+<g transform="translate(408 485) scale(0.72)" fill="none" stroke="currentColor" color="#d9e0e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-12-4L-9-7L-4-2L-6 1Q-4 4-1 5L2 3L7 8L4 11Q-8 8-12-4M2-8H12M8-12L12-8L8-4" fill="none" stroke="currentColor" /></g>
+<rect id="volume" x="654" y="513" width="19" height="139" rx="8" fill="url(#key)" stroke="#475569"/>
+<text x="664" y="536" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="14" text-anchor="middle">+</text>
+<text x="664" y="636" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="14" text-anchor="middle">−</text>
+<text x="460" y="787" fill="#94a3b8" font-family="Liberation Sans, sans-serif" font-size="19" text-anchor="middle">Poly Edge E550 Business IP Phone</text>
+</svg>

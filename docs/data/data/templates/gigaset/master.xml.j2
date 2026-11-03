@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Gigaset DECT Pro Configuration for {{ model }} (MAC: {{ mac }}) - Revision {{ revision }} -->
+<GigasetConfig>
+  <Telephony>
+    <Account idx="1">
+      <Enabled>1</Enabled>
+      <UserName>{{ sip_username }}</UserName>
+      <DisplayName>{{ sip_username }}</DisplayName>
+      <AuthenticationName>{{ sip_username }}</AuthenticationName>
+      <AuthenticationPassword>{{ sip_password }}</AuthenticationPassword>
+      <Domain>{{ sip_server }}</Domain>
+      <ServerAddress>{{ sip_server }}</ServerAddress>
+      <ServerPort>{{ sip_port }}</ServerPort>
+      <Transport>{{ sip_transport }}</Transport>
+      <T38Enabled>{{ t38_support_flag }}</T38Enabled>
+    </Account>
+  </Telephony>
+  <Provisioning>
+    <ServerURL>http://{{ sip_server }}/prov/</ServerURL>
+  </Provisioning>
+</GigasetConfig>

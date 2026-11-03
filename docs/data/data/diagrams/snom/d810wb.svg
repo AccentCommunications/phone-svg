@@ -1,0 +1,658 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="snom-d810wb-title snom-d810wb-desc">
+  <title id="snom-d810wb-title">Snom D810WB Compact Wi-Fi &amp; Bluetooth IP Desk Phone</title>
+  <desc id="snom-d810wb-desc">Front-view hardware-accurate vector diagram of the Snom D810WB Compact IP Desk Phone with integrated Wi-Fi and Bluetooth, featuring a floating color display module in a satin-black upper bezel with 4 multicolor LED physical line keys on the right side only (physical-key-1..4) aligned 1:1 with the 4 right-hand LCD VPK rows and 4 rectangular softkeys below the screen, a left handset cradle with a circular acoustic speaker grille cutout on the inner cradle wall next to the smooth angular D8xx on-hook handset, and a compact brushed gunmetal lower keypad deck with 12 dark numeric keys (1-9, *, 0, #) on the left above a horizontal row of 4 function keys (Voicemail, Call/Redial, Transfer, Hold), and a right navigation/audio column with Mute and Headset above the circular 5-way navigation ring (silver center OK disc), Cancel (X) and Speakerphone below, and a horizontal Volume rocker bar at the bottom-right.</desc>
+
+  <defs>
+    <!-- Two-Tone D810WB Chassis Gradients: Floating Satin-Black Upper Module & Brushed Gunmetal Lower Deck -->
+    <linearGradient id="floatingModuleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c2e33"/>
+      <stop offset="50%" stop-color="#222428"/>
+      <stop offset="100%" stop-color="#181a1e"/>
+    </linearGradient>
+
+    <linearGradient id="gunmetalDeckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a606a"/>
+      <stop offset="18%" stop-color="#686f7a"/>
+      <stop offset="82%" stop-color="#585e68"/>
+      <stop offset="100%" stop-color="#3e434b"/>
+    </linearGradient>
+
+    <linearGradient id="cradleOuterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383c44"/>
+      <stop offset="50%" stop-color="#2f333a"/>
+      <stop offset="100%" stop-color="#22252b"/>
+    </linearGradient>
+
+    <!-- Smooth Contoured Angular Snom D8xx Handset Back Gradients (Rule 2) -->
+    <linearGradient id="handsetD8Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d2025"/>
+      <stop offset="14%" stop-color="#40454f"/>
+      <stop offset="30%" stop-color="#353a42"/>
+      <stop offset="50%" stop-color="#2e323a"/>
+      <stop offset="70%" stop-color="#353a42"/>
+      <stop offset="86%" stop-color="#40454f"/>
+      <stop offset="100%" stop-color="#1d2025"/>
+    </linearGradient>
+
+    <linearGradient id="handsetTopBottomHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="8%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="91%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.48"/>
+    </linearGradient>
+
+    <!-- Physical Button Gradients (Rule 4: Clean Uniform Vertical Linear Gradients) -->
+    <linearGradient id="dialKeyD8Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4c525d"/>
+      <stop offset="100%" stop-color="#373c44"/>
+    </linearGradient>
+
+    <linearGradient id="funcKeyD8Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#525864"/>
+      <stop offset="100%" stop-color="#3c414a"/>
+    </linearGradient>
+
+    <linearGradient id="bezelKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c4047"/>
+      <stop offset="100%" stop-color="#26292e"/>
+    </linearGradient>
+
+    <linearGradient id="navArcD8Grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4d535e"/>
+      <stop offset="100%" stop-color="#353942"/>
+    </linearGradient>
+
+    <linearGradient id="chromeRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="35%" stop-color="#94a3b8"/>
+      <stop offset="70%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+
+    <linearGradient id="okMetallicGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="28%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#f1f5f9"/>
+      <stop offset="75%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+
+    <!-- Snom D810WB Warm Amber/Gold & Teal LCD Wallpaper Gradients (Matching snom-d810wb_ref.png) -->
+    <linearGradient id="d810AmberBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d2924c"/>
+      <stop offset="55%" stop-color="#c98845"/>
+      <stop offset="100%" stop-color="#ae723a"/>
+    </linearGradient>
+
+    <linearGradient id="d810TealWave" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1ca0ab"/>
+      <stop offset="100%" stop-color="#17828f"/>
+    </linearGradient>
+
+    <linearGradient id="d810CardBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c8db5"/>
+      <stop offset="100%" stop-color="#8794b8"/>
+    </linearGradient>
+
+    <!-- Subtle Drop Shadows & LED Glows -->
+    <filter id="chassisShadow" x="-8%" y="-8%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="handsetDropShadow" x="-15%" y="-5%" width="135%" height="112%">
+      <feDropShadow dx="4" dy="9" stdDeviation="7.5" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+
+    <filter id="floatingBezelShadow" x="-6%" y="-6%" width="112%" height="116%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+
+    <filter id="ledGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- SNOM D810WB COMPACT HARDWARE CHASSIS (Rule 1: True Stepped Silhouette)  -->
+  <!-- ======================================================================= -->
+  <g id="phone-chassis" transform="translate(0, 36)" filter="url(#chassisShadow)">
+
+    <!-- 0. LOWER DESK STAND BASE FOOT (Visible recessed beneath bottom edge) -->
+    <rect x="218" y="654" width="496" height="26" rx="10" fill="#121417" stroke="#262930" stroke-width="1"/>
+
+    <!-- 1. CENTRAL HINGE NECK CONNECTING FLOATING DISPLAY MODULE TO LOWER DECK -->
+    <rect x="442" y="388" width="204" height="30" fill="#14161a" stroke="#2c3038" stroke-width="1"/>
+    <line x1="446" y1="401" x2="642" y2="401" stroke="#090a0c" stroke-width="3"/>
+
+    <!-- 2. RIGHT LOWER KEYPAD DECK (Compact D810 Brushed Gunmetal-Gray Finish) -->
+    <!-- Distinct open gap between floating screen (bottom y=396) and deck (top y=408) -->
+    <path d="M 358 408
+             L 754 408
+             Q 770 408 772 424
+             L 780 634
+             Q 780 660 752 660
+             L 358 660
+             Z"
+          fill="url(#gunmetalDeckGrad)" stroke="#474c56" stroke-width="1.5"/>
+
+    <!-- Subtle Horizontal Brushed Aluminum Hairlines on Gunmetal Lower Deck -->
+    <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+      <line x1="362" y1="434" x2="770" y2="434"/>
+      <line x1="362" y1="468" x2="772" y2="468"/>
+      <line x1="362" y1="502" x2="774" y2="502"/>
+      <line x1="362" y1="536" x2="775" y2="536"/>
+      <line x1="362" y1="570" x2="776" y2="570"/>
+      <line x1="362" y1="604" x2="777" y2="604"/>
+    </g>
+
+    <!-- Lower Beveled Front Lip of Gunmetal Deck (y=638..660) -->
+    <path d="M 358 638 L 778 638 Q 778 660 752 660 L 358 660 Z" fill="#3a3f47" opacity="0.85"/>
+    <line x1="358" y1="638" x2="778" y2="638" stroke="#78808d" stroke-width="1" stroke-opacity="0.65"/>
+
+    <!-- 3. LEFT HANDSET CRADLE BASE SECTION (With Circular Acoustic Speaker Grille) -->
+    <!-- Stepped at y=156 (below handset top at y=120), extends down to y=660 -->
+    <path d="M 180 156
+             L 344 156
+             Q 360 156 360 172
+             L 360 660
+             L 178 660
+             Q 152 660 154 634
+             L 164 172
+             Q 165 156 180 156
+             Z"
+          fill="url(#cradleOuterGrad)" stroke="#474c56" stroke-width="1.5"/>
+
+    <!-- Lower Beveled Lip on Left Cradle Matching Right Deck -->
+    <path d="M 154 638 L 360 638 L 360 660 L 178 660 Q 154 660 154 638 Z" fill="#25282e"/>
+    <line x1="155" y1="638" x2="360" y2="638" stroke="#525864" stroke-width="1" stroke-opacity="0.65"/>
+
+    <!-- Vertical Seam Between Left Handset Cradle and Right Keypad Deck (at x=359) -->
+    <line x1="359" y1="408" x2="359" y2="660" stroke="#181a1f" stroke-width="2.8"/>
+    <line x1="361" y1="408" x2="361" y2="660" stroke="#7c8492" stroke-width="1" stroke-opacity="0.45"/>
+
+    <!-- Inner Handset Cradle Wall & Recessed Pocket Wells -->
+    <rect x="168" y="166" width="180" height="462" rx="10" fill="#272b32" stroke="#17191d" stroke-width="1.4"/>
+    <rect x="184" y="176" width="150" height="110" rx="18" fill="#101215" stroke="#22262e" stroke-width="1.2"/>
+    <rect x="182" y="488" width="154" height="128" rx="20" fill="#101215" stroke="#22262e" stroke-width="1.2"/>
+
+    <!-- Circular Speaker / Acoustic Grille Cutout on Inner Left Cradle Wall (Visible next to handset in snom-d810wb_ref.png) -->
+    <g id="cradle-speaker-grille" transform="translate(206, 368)">
+      <!-- Outer Recessed Circular Speaker Cavity -->
+      <circle cx="0" cy="0" r="34" fill="#15181d" stroke="#3a404a" stroke-width="1.3"/>
+      <!-- Concentric Acoustic Louver Rings -->
+      <circle cx="0" cy="0" r="28" fill="none" stroke="#090b0d" stroke-width="2.6"/>
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#090b0d" stroke-width="2.6"/>
+      <circle cx="0" cy="0" r="16" fill="none" stroke="#090b0d" stroke-width="2.6"/>
+      <circle cx="0" cy="0" r="10" fill="none" stroke="#090b0d" stroke-width="2.4"/>
+      <circle cx="0" cy="0" r="4" fill="#090b0d"/>
+      <!-- Radial Structural Ribs Across Speaker Grille -->
+      <g stroke="#272b32" stroke-width="1.8">
+        <line x1="-33" y1="0" x2="33" y2="0"/>
+        <line x1="0" y1="-33" x2="0" y2="33"/>
+        <line x1="-23" y1="-23" x2="23" y2="23"/>
+        <line x1="-23" y1="23" x2="23" y2="-23"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 4. ON-HOOK ANGULAR SNOM D8xx HANDSET (Rule 2: Smooth Back, No Cord)   -->
+    <!--    Shifted slightly right inside cradle so circular speaker grille    -->
+    <!--    on inner left wall is clearly visible, matching snom-d810_ref.png  -->
+    <!-- ===================================================================== -->
+    <g id="handset" filter="url(#handsetDropShadow)">
+      <!-- Angular Flat-Top / Chamfered-Edge Snom D8xx Handset Silhouette -->
+      <path d="M 214 120
+               L 308 120
+               Q 334 120 332 148
+               C 329 208, 318 280, 318 364
+               C 318 448, 329 520, 332 576
+               Q 333 606 304 606
+               L 218 606
+               Q 189 606 190 576
+               C 193 520, 204 448, 204 364
+               C 204 280, 193 208, 190 148
+               Q 188 120 214 120 Z"
+            fill="url(#handsetD8Grad)" stroke="#4c525e" stroke-width="1.4"/>
+
+      <path d="M 214 120
+               L 308 120
+               Q 334 120 332 148
+               C 329 208, 318 280, 318 364
+               C 318 448, 329 520, 332 576
+               Q 333 606 304 606
+               L 218 606
+               Q 189 606 190 576
+               C 193 520, 204 448, 204 364
+               C 204 280, 193 208, 190 148
+               Q 188 120 214 120 Z"
+            fill="url(#handsetTopBottomHighlight)"/>
+
+      <!-- Subtle Longitudinal Chamfer Ridges Along D8xx Handset Back -->
+      <path d="M 208 136 C 216 216, 220 290, 220 364 C 220 438, 216 514, 208 588"
+            fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 314 136 C 306 216, 302 290, 302 364 C 302 438, 306 514, 314 588"
+            fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="2" stroke-linecap="round"/>
+      <!-- Bottom Bevel Crease Near Lower Handset Tip -->
+      <path d="M 196 580 Q 261 586 326 580" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. FLOATING COMPACT COLOR DISPLAY MODULE (Rule 1 & Rule 3)            -->
+    <!--    4 Line Keys on RIGHT Side Only (Zero Keys on Left Side of LCD)     -->
+    <!-- ===================================================================== -->
+    <g id="floating-display-module" filter="url(#floatingBezelShadow)">
+      <!-- Clean Uniform Satin-Black Floating Bezel (x=366..760, y=108..396) -->
+      <!-- Rule 3: Zero diagonal studio glare polygons on bezel -->
+      <rect x="366" y="108" width="394" height="288" rx="14" fill="url(#floatingModuleGrad)" stroke="#434852" stroke-width="1.6"/>
+      <!-- Inner Bezel Rim Line -->
+      <rect x="370" y="112" width="386" height="280" rx="11" fill="none" stroke="#111317" stroke-width="1.2"/>
+
+      <!-- Crisp Snom Wordmark Centered at Top of Floating Bezel -->
+      <text x="556" y="148" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="21" font-weight="600" text-anchor="middle" letter-spacing="1.8">snom</text>
+
+      <!-- Top-Right Horizontal Red MWI / Call Indicator Bar -->
+      <rect x="720" y="139" width="40" height="5.5" rx="2" fill="#ef4444" filter="url(#ledGlow)"/>
+      <rect x="720" y="139" width="40" height="5.5" rx="2" fill="none" stroke="#fca5a5" stroke-width="0.6"/>
+
+      <!-- ================================================================= -->
+      <!-- COMPACT COLOR LCD SCREEN (x=426..670, y=172..332, 244x160)         -->
+      <!-- Matches snom-d810wb_ref.png: Warm Amber + Teal Wave + 4 Right VPK -->
+      <!-- ================================================================= -->
+      <g id="lcd-screen" transform="translate(426, 172)">
+        <!-- Recessed LCD Aperture Frame -->
+        <rect x="-2.5" y="-2.5" width="249" height="165" rx="2" fill="#090b0e" stroke="#333842" stroke-width="1.1"/>
+        <!-- Active Snom D810WB Warm Amber/Gold UI Canvas -->
+        <rect x="0" y="0" width="244" height="160" fill="url(#d810AmberBg)"/>
+
+        <!-- Signature Curved Teal Wave Rising in Center-Right (Matching snom-d810wb_ref.png) -->
+        <path d="M 64 138 C 92 46, 146 38, 198 138 Z" fill="url(#d810TealWave)"/>
+
+        <!-- Top Status Bar (h=16) with Wi-Fi + Bluetooth Icons for D810WB -->
+        <rect x="0" y="0" width="244" height="16" fill="#8b5a2b" fill-opacity="0.45"/>
+        <!-- Top-Left Status: Green Presence + Extension 2888 + Wi-Fi + Bluetooth Badge -->
+        <g transform="translate(6, 4)">
+          <rect x="0" y="1" width="6.5" height="6.5" rx="1.2" fill="#22c55e"/>
+          <text x="10" y="7" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="7.5" font-weight="700">2888</text>
+          <!-- Wi-Fi Signal Arcs (Distinguishing D810WB Wireless Model) -->
+          <g transform="translate(38, 1)" stroke="#ffffff" fill="none" stroke-width="1" stroke-linecap="round">
+            <path d="M 0 3.5 A 5.5 5.5 0 0 1 8 3.5"/>
+            <path d="M 1.5 5.2 A 3.5 3.5 0 0 1 6.5 5.2"/>
+            <circle cx="4" cy="7" r="0.8" fill="#ffffff" stroke="none"/>
+          </g>
+          <!-- Bluetooth Rune Icon (Distinguishing D810WB Wireless Model) -->
+          <g transform="translate(51, 0.5)" stroke="#93c5fd" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M 1.5 2 L 5.5 6 L 3.5 8 V 0 L 5.5 2 L 1.5 6"/>
+          </g>
+        </g>
+        <!-- Top-Right Time (12:15) -->
+        <text x="238" y="11" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="7.5" font-weight="700" text-anchor="end">12:15</text>
+
+        <!-- Center-Left Blue/Slate Account Card: Steve Fuller 2888 (Matching snom-d810wb_ref.png) -->
+        <g transform="translate(6, 22)">
+          <rect x="0" y="0" width="144" height="36" rx="4" fill="url(#d810CardBlue)" stroke="#cbd5e1" stroke-opacity="0.45" stroke-width="0.8"/>
+          <!-- Green User Avatar Badge -->
+          <circle cx="18" cy="18" r="10.5" fill="#3da662" stroke="#ffffff" stroke-width="1.2"/>
+          <circle cx="18" cy="15" r="3.2" fill="#ffffff"/>
+          <path d="M 12.5 24 C 13.7 20, 22.3 20, 23.5 24" fill="#ffffff"/>
+          <!-- Account Name & Extension -->
+          <text x="35" y="16" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">Steve Fuller</text>
+          <text x="35" y="27" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7.5" font-weight="500">2888</text>
+        </g>
+
+        <!-- =============================================================== -->
+        <!-- 4 RIGHT SELF-LABELING FPK ROWS (Aligned 1:1 with Keys 1..4)     -->
+        <!-- Row Centers at y = 31, 61, 91, 121 (Step = 30px)                -->
+        <!-- =============================================================== -->
+        <g id="lcd-right-fpk-rows" transform="translate(160, 16)" font-family="Inter, system-ui, sans-serif" font-size="6.8" font-weight="600" fill="#ffffff" text-anchor="end">
+          <rect x="0" y="0" width="84" height="122" fill="#0f172a" fill-opacity="0.18"/>
+          <line x1="0" y1="0" x2="0" y2="122" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.6"/>
+
+          <!-- Right Row 1 (y center = 16 + 15 = 31): Line / 2888 -->
+          <g transform="translate(0, 0)">
+            <line x1="0" y1="30" x2="84" y2="30" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.6"/>
+            <text x="66" y="13">Line</text>
+            <text x="66" y="22" font-size="6" fill="#e2e8f0">2888</text>
+            <circle cx="75" cy="15" r="3.2" fill="#22c55e" stroke="#ffffff" stroke-width="0.8"/>
+          </g>
+
+          <!-- Right Row 2 (y center = 16 + 45 = 61): Laura -->
+          <g transform="translate(0, 30)">
+            <line x1="0" y1="30" x2="84" y2="30" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.6"/>
+            <text x="66" y="18">Laura</text>
+            <path d="M 72 11 C 72 15, 75 18, 79 18" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round"/>
+          </g>
+
+          <!-- Right Row 3 (y center = 16 + 75 = 91): Call / 181 -->
+          <g transform="translate(0, 60)">
+            <line x1="0" y1="30" x2="84" y2="30" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.6"/>
+            <text x="66" y="13">Call</text>
+            <text x="66" y="22" font-size="6" fill="#e2e8f0">181</text>
+            <path d="M 72 11 C 72 15, 75 18, 79 18" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round"/>
+          </g>
+
+          <!-- Right Row 4 (y center = 16 + 105 = 121): New York -->
+          <g transform="translate(0, 90)">
+            <text x="66" y="18">New York</text>
+            <circle cx="75" cy="15" r="3.2" fill="none" stroke="#ffffff" stroke-width="1"/>
+          </g>
+        </g>
+
+        <!-- Bottom Softkey Bar on LCD (Settings, Call History, Directory, DND - Matching snom-d810wb_ref.png) -->
+        <g transform="translate(0, 138)" font-family="Inter, system-ui, sans-serif" font-size="6.2" font-weight="600" fill="#ffffff" text-anchor="middle">
+          <rect x="0" y="0" width="244" height="22" fill="#165a64" fill-opacity="0.72"/>
+          <line x1="0" y1="0" x2="244" y2="0" stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.6"/>
+          <!-- Softkey 1: Settings -->
+          <g transform="translate(30.5, 0)">
+            <circle cx="0" cy="7.5" r="3.2" fill="none" stroke="#ffffff" stroke-width="1.1"/>
+            <circle cx="0" cy="7.5" r="1.1" fill="#ffffff"/>
+            <text x="0" y="18.5">Settings</text>
+          </g>
+          <!-- Softkey 2: Call History -->
+          <g transform="translate(91.5, 0)">
+            <path d="M -4.5 5.5 C -3.5 9, -1 10, 2 8.5" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+            <text x="0" y="18.5">Call History</text>
+          </g>
+          <!-- Softkey 3: Directory -->
+          <g transform="translate(152.5, 0)">
+            <rect x="-5" y="4" width="10" height="7" rx="1" fill="none" stroke="#ffffff" stroke-width="1.1"/>
+            <line x1="0" y1="4" x2="0" y2="11" stroke="#ffffff" stroke-width="1"/>
+            <text x="0" y="18.5">Directory</text>
+          </g>
+          <!-- Softkey 4: DND -->
+          <g transform="translate(213.5, 0)">
+            <circle cx="0" cy="7.5" r="3.4" fill="none" stroke="#ffffff" stroke-width="1.1"/>
+            <line x1="-2" y1="7.5" x2="2" y2="7.5" stroke="#ffffff" stroke-width="1.2"/>
+            <text x="0" y="18.5">DND</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 4 PHYSICAL MULTICOLOR LED LINE KEYS ON RIGHT SIDE OF LCD ONLY     -->
+      <!-- Zero keys on left side! Aligned 1:1 with Right VPK rows 1..4      -->
+      <!-- Row centers: y = 172 + (31, 61, 91, 121) = 203, 233, 263, 293     -->
+      <!-- Key top y = center - 8 = 195, 225, 255, 285 (h=16)                -->
+      <!-- ================================================================= -->
+      <g id="bezel-line-keys">
+        <g id="physical-key-1" data-key-index="1" transform="translate(696, 195)" cursor="pointer">
+          <rect x="0" y="0" width="34" height="16" rx="5" fill="url(#bezelKeyGrad)" stroke="#111316" stroke-width="1.3"/>
+          <rect x="8" y="5.5" width="18" height="5" rx="2" fill="#22c55e" filter="url(#ledGlow)"/>
+        </g>
+        <g id="physical-key-2" data-key-index="2" transform="translate(696, 225)" cursor="pointer">
+          <rect x="0" y="0" width="34" height="16" rx="5" fill="url(#bezelKeyGrad)" stroke="#111316" stroke-width="1.3"/>
+          <rect x="8" y="5.5" width="18" height="5" rx="2" fill="#e2e8f0" opacity="0.88"/>
+        </g>
+        <g id="physical-key-3" data-key-index="3" transform="translate(696, 255)" cursor="pointer">
+          <rect x="0" y="0" width="34" height="16" rx="5" fill="url(#bezelKeyGrad)" stroke="#111316" stroke-width="1.3"/>
+          <rect x="8" y="5.5" width="18" height="5" rx="2" fill="#e2e8f0" opacity="0.88"/>
+        </g>
+        <g id="physical-key-4" data-key-index="4" transform="translate(696, 285)" cursor="pointer">
+          <rect x="0" y="0" width="34" height="16" rx="5" fill="url(#bezelKeyGrad)" stroke="#111316" stroke-width="1.3"/>
+          <rect x="8" y="5.5" width="18" height="5" rx="2" fill="#e2e8f0" opacity="0.88"/>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 4 SOFTKEYS ALONG BOTTOM OF FLOATING DISPLAY BEZEL                 -->
+      <!-- ================================================================= -->
+      <g id="softkeys-row" transform="translate(435, 352)">
+        <g id="softkey-1" transform="translate(0, 0)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="16" rx="5" fill="url(#bezelKeyGrad)" stroke="#101215" stroke-width="1.3"/>
+          <rect x="1" y="1" width="36" height="14" rx="4" fill="none" stroke="#4e535e" stroke-width="0.6"/>
+        </g>
+        <g id="softkey-2" transform="translate(62, 0)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="16" rx="5" fill="url(#bezelKeyGrad)" stroke="#101215" stroke-width="1.3"/>
+          <rect x="1" y="1" width="36" height="14" rx="4" fill="none" stroke="#4e535e" stroke-width="0.6"/>
+        </g>
+        <g id="softkey-3" transform="translate(124, 0)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="16" rx="5" fill="url(#bezelKeyGrad)" stroke="#101215" stroke-width="1.3"/>
+          <rect x="1" y="1" width="36" height="14" rx="4" fill="none" stroke="#4e535e" stroke-width="0.6"/>
+        </g>
+        <g id="softkey-4" transform="translate(186, 0)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="16" rx="5" fill="url(#bezelKeyGrad)" stroke="#101215" stroke-width="1.3"/>
+          <rect x="1" y="1" width="36" height="14" rx="4" fill="none" stroke="#4e535e" stroke-width="0.6"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. LEFT SIDE OF LOWER DECK: 12 NUMERIC KEYS (NO KEYS TO THEIR LEFT!)  -->
+    <!-- ===================================================================== -->
+    <g id="dialpad" transform="translate(394, 444)" font-family="Inter, system-ui, sans-serif">
+      <!-- Row 1: 1, 2 ABC, 3 DEF -->
+      <g id="key-1" transform="translate(0, 0)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">1</text>
+      </g>
+      <g id="key-2" transform="translate(68, 0)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="18" y="21" fill="#e2e8f0" font-size="7.5" font-weight="700" text-anchor="middle" letter-spacing="0.3">ABC</text>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">2</text>
+      </g>
+      <g id="key-3" transform="translate(136, 0)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="18" y="21" fill="#e2e8f0" font-size="7.5" font-weight="700" text-anchor="middle" letter-spacing="0.3">DEF</text>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">3</text>
+      </g>
+
+      <!-- Row 2: 4 GHI, 5 JKL (with tactile nib bar), 6 MNO -->
+      <g id="key-4" transform="translate(0, 36)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="18" y="21" fill="#e2e8f0" font-size="7.5" font-weight="700" text-anchor="middle" letter-spacing="0.3">GHI</text>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">4</text>
+      </g>
+      <g id="key-5" transform="translate(68, 36)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <!-- Tactile Nib on Key 5 (Rule 4) -->
+        <rect x="26" y="4.5" width="6" height="1.8" rx="0.9" fill="#f8fafc" opacity="0.85"/>
+        <text x="18" y="21" fill="#e2e8f0" font-size="7.5" font-weight="700" text-anchor="middle" letter-spacing="0.3">JKL</text>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">5</text>
+      </g>
+      <g id="key-6" transform="translate(136, 36)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="18" y="21" fill="#e2e8f0" font-size="7.5" font-weight="700" text-anchor="middle" letter-spacing="0.3">MNO</text>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">6</text>
+      </g>
+
+      <!-- Row 3: 7 PQRS, 8 TUV, 9 WXYZ -->
+      <g id="key-7" transform="translate(0, 72)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="18" y="21" fill="#e2e8f0" font-size="7" font-weight="700" text-anchor="middle" letter-spacing="0.2">PQRS</text>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">7</text>
+      </g>
+      <g id="key-8" transform="translate(68, 72)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="18" y="21" fill="#e2e8f0" font-size="7.5" font-weight="700" text-anchor="middle" letter-spacing="0.3">TUV</text>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">8</text>
+      </g>
+      <g id="key-9" transform="translate(136, 72)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="18" y="21" fill="#e2e8f0" font-size="7" font-weight="700" text-anchor="middle" letter-spacing="0.2">WXYZ</text>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">9</text>
+      </g>
+
+      <!-- Row 4: * (a->A), 0 (_), # -->
+      <g id="key-star" transform="translate(0, 108)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="18" y="21" fill="#e2e8f0" font-size="7" font-weight="700" text-anchor="middle">a » A</text>
+        <text x="42" y="24" fill="#ffffff" font-size="22" font-weight="600" text-anchor="middle">*</text>
+      </g>
+      <g id="key-0" transform="translate(68, 108)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <line x1="12" y1="21" x2="22" y2="21" stroke="#e2e8f0" stroke-width="1.3"/>
+        <text x="42" y="21" fill="#ffffff" font-size="18.5" font-weight="600" text-anchor="middle">0</text>
+      </g>
+      <g id="key-pound" transform="translate(136, 108)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="61" height="33" rx="6.5" fill="#1b1e24"/>
+        <rect x="0" y="0" width="58" height="30" rx="5.5" fill="url(#dialKeyD8Grad)" stroke="#6c7380" stroke-width="0.8"/>
+        <text x="40" y="21" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">#</text>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 7. HORIZONTAL ROW OF 4 FUNCTION KEYS DIRECTLY BELOW *, 0, # ROW       -->
+    <!--    Matches snom-d810wb_ref.png: Voicemail, Call/Redial, Transfer, Hold-->
+    <!-- ===================================================================== -->
+    <g id="bottom-function-row" transform="translate(394, 594)">
+      <!-- Key 1: Voicemail / Message (Tape Icon) -->
+      <g id="fn-message" transform="translate(0, 0)" cursor="pointer">
+        <rect x="0" y="0" width="39" height="19" rx="6" fill="url(#funcKeyD8Grad)" stroke="#1b1e24" stroke-width="1.4"/>
+        <rect x="1" y="1" width="37" height="17" rx="5" fill="none" stroke="#6c7380" stroke-width="0.7"/>
+        <circle cx="15" cy="9.5" r="2.6" fill="none" stroke="#f1f5f9" stroke-width="1.2"/>
+        <circle cx="24" cy="9.5" r="2.6" fill="none" stroke="#f1f5f9" stroke-width="1.2"/>
+        <line x1="15" y1="12.1" x2="24" y2="12.1" stroke="#f1f5f9" stroke-width="1.2"/>
+      </g>
+
+      <!-- Key 2: Call / Redial (Rule 5: Crisp Telephone Handset Receiver Icon) -->
+      <g id="fn-redial" transform="translate(52, 0)" cursor="pointer">
+        <rect x="0" y="0" width="39" height="19" rx="6" fill="url(#funcKeyD8Grad)" stroke="#1b1e24" stroke-width="1.4"/>
+        <rect x="1" y="1" width="37" height="17" rx="5" fill="none" stroke="#6c7380" stroke-width="0.7"/>
+        <g transform="translate(19.5, 9.5) rotate(-35)">
+          <path d="M -5.2 -1.2 C -3.2 -3.8, 3.2 -3.8, 5.2 -1.2" fill="none" stroke="#f1f5f9" stroke-width="1.6" stroke-linecap="round"/>
+          <rect x="-6.4" y="-1.6" width="2.6" height="2.8" rx="0.7" fill="#f1f5f9"/>
+          <rect x="3.8" y="-1.6" width="2.6" height="2.8" rx="0.7" fill="#f1f5f9"/>
+        </g>
+      </g>
+
+      <!-- Key 3: Transfer (Rule 5: Recognizable Handset Receiver -> Handset Receiver) -->
+      <g id="fn-transfer" transform="translate(104, 0)" cursor="pointer">
+        <rect x="0" y="0" width="39" height="19" rx="6" fill="url(#funcKeyD8Grad)" stroke="#1b1e24" stroke-width="1.4"/>
+        <rect x="1" y="1" width="37" height="17" rx="5" fill="none" stroke="#6c7380" stroke-width="0.7"/>
+        <!-- Left Mini Handset Receiver -->
+        <path d="M 8.0 10 C 9.0 6.8, 14.5 6.8, 15.5 10" fill="none" stroke="#f1f5f9" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="7.0" y="9.5" width="2.4" height="2.6" rx="0.6" fill="#f1f5f9"/>
+        <rect x="14.0" y="9.5" width="2.4" height="2.6" rx="0.6" fill="#f1f5f9"/>
+        <!-- Right Arrow (→) -->
+        <line x1="17.7" y1="9.7" x2="21.7" y2="9.7" stroke="#f1f5f9" stroke-width="1.2" stroke-linecap="round"/>
+        <polygon points="23.3,9.7 20.9,7.8 20.9,11.6" fill="#f1f5f9"/>
+        <!-- Right Mini Handset Receiver -->
+        <path d="M 24.5 10 C 25.5 6.8, 31.0 6.8, 32.0 10" fill="none" stroke="#f1f5f9" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="23.5" y="9.5" width="2.4" height="2.6" rx="0.6" fill="#f1f5f9"/>
+        <rect x="30.5" y="9.5" width="2.4" height="2.6" rx="0.6" fill="#f1f5f9"/>
+      </g>
+
+      <!-- Key 4: Hold (Pause || Icon) -->
+      <g id="fn-hold" transform="translate(155, 0)" cursor="pointer">
+        <rect x="0" y="0" width="39" height="19" rx="6" fill="url(#funcKeyD8Grad)" stroke="#1b1e24" stroke-width="1.4"/>
+        <rect x="1" y="1" width="37" height="17" rx="5" fill="none" stroke="#6c7380" stroke-width="0.7"/>
+        <rect x="16.2" y="5.5" width="2.3" height="8" rx="0.6" fill="#f1f5f9"/>
+        <rect x="20.5" y="5.5" width="2.3" height="8" rx="0.6" fill="#f1f5f9"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 8. RIGHT NAVIGATION, AUDIO & BOTTOM-RIGHT VOLUME ROCKER CLUSTER       -->
+    <!--    Matches snom-d810wb_ref.png:                                       -->
+    <!--    - Top Pair: Mute & Headset                                         -->
+    <!--    - Center: 5-Way Navigation Ring (Slender Crescents + Silver OK)    -->
+    <!--    - Lower Pair: Cancel (X) & Speakerphone                            -->
+    <!--    - Bottom-Right: Horizontal Volume Rocker Bar (aligned with y=594)  -->
+    <!-- ===================================================================== -->
+    <g id="right-nav-audio-cluster" transform="translate(632, 444)">
+      <!-- Top Left: Mute Key -->
+      <g id="fn-mute" transform="translate(0, 0)" cursor="pointer">
+        <rect x="0" y="0" width="38" height="19" rx="6" fill="url(#funcKeyD8Grad)" stroke="#1b1e24" stroke-width="1.4"/>
+        <rect x="1" y="1" width="36" height="17" rx="5" fill="none" stroke="#6c7380" stroke-width="0.7"/>
+        <rect x="17.5" y="4.5" width="3" height="6" rx="1.5" fill="none" stroke="#f1f5f9" stroke-width="1.1"/>
+        <path d="M 15.5 8.5 A 3.5 3.5 0 0 0 22.5 8.5 M 19 12 V 14.5" fill="none" stroke="#f1f5f9" stroke-width="1.1"/>
+        <line x1="14.5" y1="14" x2="23.5" y2="5" stroke="#f1f5f9" stroke-width="1.2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Top Right: Headset Key -->
+      <g id="fn-headset" transform="translate(50, 0)" cursor="pointer">
+        <rect x="0" y="0" width="38" height="19" rx="6" fill="url(#funcKeyD8Grad)" stroke="#1b1e24" stroke-width="1.4"/>
+        <rect x="1" y="1" width="36" height="17" rx="5" fill="none" stroke="#6c7380" stroke-width="0.7"/>
+        <path d="M 14.5 11.5 V 9 A 4.5 4.5 0 0 1 23.5 9 V 11.5" fill="none" stroke="#f1f5f9" stroke-width="1.3"/>
+        <rect x="13" y="10" width="2.3" height="3.6" rx="0.7" fill="#f1f5f9"/>
+        <rect x="22.7" y="10" width="2.3" height="3.6" rx="0.7" fill="#f1f5f9"/>
+      </g>
+
+      <!-- Center 5-Way Navigation Cluster (Rule 4: Slender Crescent Ring + Metallic OK Disc) -->
+      <g id="nav-cluster" transform="translate(44, 65)">
+        <!-- Outer Silver/Chrome Bevel Ring -->
+        <circle cx="0" cy="0" r="38" fill="url(#chromeRingGrad)" stroke="#1b1e24" stroke-width="1.5"/>
+        <!-- Inner Recessed Dark Channel -->
+        <circle cx="0" cy="0" r="34.5" fill="#181b20"/>
+
+        <!-- 4 Slender Crescent Directional Keys (r_outer=33, r_inner=19, with 10° gaps) -->
+        <!-- UP CRESCENT (-130° to -50°) -->
+        <path d="M -21.2 -25.3 A 33 33 0 0 1 21.2 -25.3 L 12.2 -14.6 A 19 19 0 0 0 -12.2 -14.6 Z"
+              fill="url(#navArcD8Grad)" stroke="#6c7380" stroke-width="0.8" stroke-linejoin="round" cursor="pointer"/>
+        <!-- DOWN CRESCENT (50° to 130°) -->
+        <path d="M 21.2 25.3 A 33 33 0 0 1 -21.2 25.3 L -12.2 14.6 A 19 19 0 0 0 12.2 14.6 Z"
+              fill="url(#navArcD8Grad)" stroke="#6c7380" stroke-width="0.8" stroke-linejoin="round" cursor="pointer"/>
+        <!-- LEFT CRESCENT (140° to 220°) -->
+        <path d="M -25.3 21.2 A 33 33 0 0 1 -25.3 -21.2 L -14.6 -12.2 A 19 19 0 0 0 -14.6 12.2 Z"
+              fill="url(#navArcD8Grad)" stroke="#6c7380" stroke-width="0.8" stroke-linejoin="round" cursor="pointer"/>
+        <!-- RIGHT CRESCENT (-40° to 40°) -->
+        <path d="M 25.3 -21.2 A 33 33 0 0 1 25.3 21.2 L 14.6 12.2 A 19 19 0 0 0 14.6 -12.2 Z"
+              fill="url(#navArcD8Grad)" stroke="#6c7380" stroke-width="0.8" stroke-linejoin="round" cursor="pointer"/>
+
+        <!-- Crisp Subtle Chevrons on Directional Crescent Keys -->
+        <path d="M -3.5 -23.5 L 0 -27 L 3.5 -23.5" fill="none" stroke="#e2e8f0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M -3.5 23.5 L 0 27 L 3.5 23.5" fill="none" stroke="#e2e8f0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M -23.5 -3.5 L -27 0 L -23.5 3.5" fill="none" stroke="#e2e8f0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 23.5 -3.5 L 27 0 L 23.5 3.5" fill="none" stroke="#e2e8f0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- Center Brushed Aluminum Metallic OK Button -->
+        <circle cx="0" cy="0" r="16" fill="#181b20"/>
+        <circle cx="0" cy="0" r="14" fill="url(#okMetallicGrad)" stroke="#ffffff" stroke-width="0.8" cursor="pointer"/>
+        <circle cx="0" cy="0" r="10.5" fill="none" stroke="#ffffff" stroke-opacity="0.4" stroke-width="0.6"/>
+      </g>
+
+      <!-- Lower Left (Below Nav Ring): Cancel (X) Key -->
+      <g id="nav-cancel" transform="translate(0, 114)" cursor="pointer">
+        <rect x="0" y="0" width="38" height="19" rx="6" fill="url(#funcKeyD8Grad)" stroke="#1b1e24" stroke-width="1.4"/>
+        <rect x="1" y="1" width="36" height="17" rx="5" fill="none" stroke="#6c7380" stroke-width="0.7"/>
+        <path d="M 15.5 6 L 22.5 13 M 22.5 6 L 15.5 13" fill="none" stroke="#f1f5f9" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Lower Right (Below Nav Ring): Speakerphone Key -->
+      <g id="btn-speaker" transform="translate(50, 114)" cursor="pointer">
+        <rect x="0" y="0" width="38" height="19" rx="6" fill="url(#funcKeyD8Grad)" stroke="#1b1e24" stroke-width="1.4"/>
+        <rect x="1" y="1" width="36" height="17" rx="5" fill="none" stroke="#6c7380" stroke-width="0.7"/>
+        <polygon points="13,8 16,8 19.5,5 19.5,14 16,11 13,11" fill="#f1f5f9"/>
+        <path d="M 22 7 C 24 8.5, 24 10.5, 22 12" fill="none" stroke="#f1f5f9" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M 24.5 5.5 C 27 8, 27 11, 24.5 13.5" fill="none" stroke="#f1f5f9" stroke-width="1.1" stroke-linecap="round"/>
+      </g>
+
+      <!-- Bottom-Right (Below X & Speakerphone): Horizontal Volume Rocker Bar -->
+      <g id="volume-bar" transform="translate(0, 150)" cursor="pointer">
+        <rect x="0" y="0" width="88" height="19" rx="6" fill="url(#funcKeyD8Grad)" stroke="#1b1e24" stroke-width="1.4"/>
+        <rect x="1" y="1" width="86" height="17" rx="5" fill="none" stroke="#6c7380" stroke-width="0.7"/>
+        <!-- Ascending Vertical Volume Tick Bars -->
+        <g stroke="#f1f5f9" stroke-width="1.2" stroke-linecap="round">
+          <line x1="20" y1="13" x2="20" y2="11.8"/>
+          <line x1="24" y1="13" x2="24" y2="11.3"/>
+          <line x1="28" y1="13" x2="28" y2="10.8"/>
+          <line x1="32" y1="13" x2="32" y2="10.3"/>
+          <line x1="36" y1="13" x2="36" y2="9.8"/>
+          <line x1="40" y1="13" x2="40" y2="9.3"/>
+          <line x1="44" y1="13" x2="44" y2="8.8"/>
+          <line x1="48" y1="13" x2="48" y2="8.3"/>
+          <line x1="52" y1="13" x2="52" y2="7.8"/>
+          <line x1="56" y1="13" x2="56" y2="7.3"/>
+          <line x1="60" y1="13" x2="60" y2="6.8"/>
+          <line x1="64" y1="13" x2="64" y2="6.3"/>
+          <line x1="68" y1="13" x2="68" y2="5.8"/>
+        </g>
+      </g>
+    </g>
+
+  </g>
+</svg>

@@ -1,0 +1,745 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="cp8841-title cp8841-desc">
+  <title id="cp8841-title">Cisco IP Phone 8841 (CP-8841)</title>
+  <desc id="cp8841-desc">Front-view hardware-accurate vector diagram of the Cisco IP Phone 8841 featuring a stepped upper silhouette, sculpted on-hook handset with vertical top MWI lens, angled display bezel with brushed aluminum top header and gull-wing lower shield, 5-inch widescreen color LCD (800x480), 10 physical tricolor LED line/feature keys (5 left, 5 right), 4 softkeys, circular 5-way navigation cluster with metallic silver center select dome, Back and Release keys, left feature cluster (Voicemail, Settings, Directory) with horizontal Volume rocker, 12-key squircle numeric keypad, and right call control/audio cluster (Hold, Transfer, Conference, Headset, Speakerphone, Mute).</desc>
+
+  <defs>
+    <!-- Matte Charcoal Chassis Gradients -->
+    <linearGradient id="chassisMainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#32363d"/>
+      <stop offset="50%" stop-color="#282b31"/>
+      <stop offset="100%" stop-color="#1d2025"/>
+    </linearGradient>
+
+    <linearGradient id="cradleDeckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2b2e35"/>
+      <stop offset="100%" stop-color="#191b20"/>
+    </linearGradient>
+
+    <!-- Micro-Perforated Speaker/Cradle Mesh Pattern -->
+    <pattern id="cradleMeshPattern" width="5" height="5" patternUnits="userSpaceOnUse">
+      <rect width="5" height="5" fill="#202329"/>
+      <circle cx="2.5" cy="2.5" r="1.05" fill="#101215"/>
+    </pattern>
+
+    <!-- Cisco Signature Brushed Silver-Aluminum Bezel Trim (Header & Lower Gull-Wing Shield) -->
+    <linearGradient id="ciscoSilverTrim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c3cbd4"/>
+      <stop offset="22%" stop-color="#e4e9ef"/>
+      <stop offset="50%" stop-color="#f5f7fa"/>
+      <stop offset="78%" stop-color="#e0e6ec"/>
+      <stop offset="100%" stop-color="#b8c1cc"/>
+    </linearGradient>
+
+    <linearGradient id="ciscoSilverSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#000000" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <!-- Clean Uniform Obsidian Display Bezel (Rule 3: No Glare Polygon) -->
+    <linearGradient id="obsidianBezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171a1f"/>
+      <stop offset="100%" stop-color="#0d0f13"/>
+    </linearGradient>
+
+    <!-- Smooth Contoured Handset Back Gradients (Rule 2: No Cord, No Ear/Mouth Circles) -->
+    <linearGradient id="handsetBodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d2026"/>
+      <stop offset="16%" stop-color="#3a3f48"/>
+      <stop offset="32%" stop-color="#2f343c"/>
+      <stop offset="50%" stop-color="#292d34"/>
+      <stop offset="68%" stop-color="#2f343c"/>
+      <stop offset="84%" stop-color="#3a3f48"/>
+      <stop offset="100%" stop-color="#1d2026"/>
+    </linearGradient>
+
+    <linearGradient id="handsetTopBottomSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="8%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="90%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Physical Button Gradients (Rule 4: Clean Vertical Linear Gradients) -->
+    <linearGradient id="pillKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#434852"/>
+      <stop offset="100%" stop-color="#262a30"/>
+    </linearGradient>
+
+    <linearGradient id="funcKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#363a42"/>
+      <stop offset="100%" stop-color="#202329"/>
+    </linearGradient>
+
+    <linearGradient id="dialKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#353941"/>
+      <stop offset="55%" stop-color="#292c33"/>
+      <stop offset="100%" stop-color="#1e2126"/>
+    </linearGradient>
+
+    <linearGradient id="navCrescentGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#31363f"/>
+      <stop offset="100%" stop-color="#181b20"/>
+    </linearGradient>
+
+    <!-- Brushed Silver Metallic Center Select Dome -->
+    <linearGradient id="silverSelectDome" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#dfe5ec"/>
+      <stop offset="100%" stop-color="#9ca6b4"/>
+    </linearGradient>
+
+    <!-- Cisco 8841 Widescreen UI Gradients -->
+    <linearGradient id="ciscoLeftPaneGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d6ec2"/>
+      <stop offset="100%" stop-color="#114b8a"/>
+    </linearGradient>
+
+    <!-- Subtle Drop Shadows & LED Glows -->
+    <filter id="chassisShadow" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="handsetShadow" x="-15%" y="-5%" width="135%" height="112%">
+      <feDropShadow dx="4" dy="8" stdDeviation="7" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+
+    <filter id="bezelShadow" x="-5%" y="-5%" width="110%" height="112%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <filter id="ledGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- CISCO IP PHONE 8841 CHASSIS (True Stepped Silhouette, Rule 1)           -->
+  <!-- ======================================================================= -->
+  <g id="phone-chassis" filter="url(#chassisShadow)">
+
+    <!-- 1. LOWER RIGHT MAIN KEYPAD & CONTROL DECK -->
+    <path d="M 318 338
+             L 832 338
+             Q 854 338 855 360
+             L 862 746
+             Q 863 774 834 774
+             L 318 774
+             Z"
+          fill="url(#chassisMainGrad)" stroke="#40454f" stroke-width="1.5"/>
+
+    <!-- 2. LEFT HANDSET CRADLE SECTION (Rises to y=162, steps down at x=330) -->
+    <path d="M 122 162
+             L 310 162
+             Q 330 162 330 182
+             L 330 774
+             L 114 774
+             Q 86 774 87 746
+             L 102 182
+             Q 103 162 122 162
+             Z"
+          fill="url(#cradleDeckGrad)" stroke="#40454f" stroke-width="1.5"/>
+
+    <!-- Micro-Perforated Speaker & Cradle Mesh Deck -->
+    <path d="M 124 172
+             L 308 172
+             Q 320 172 320 184
+             L 320 756
+             Q 320 764 310 764
+             L 114 764
+             Q 98 764 99 748
+             L 112 184
+             Q 113 172 124 172
+             Z"
+          fill="url(#cradleMeshPattern)" stroke="#121418" stroke-width="1.4"/>
+
+    <!-- Vertical Cradle Seam & Bevel Highlight (at x=330) -->
+    <line x1="330" y1="338" x2="330" y2="773" stroke="#111317" stroke-width="3"/>
+    <line x1="332.5" y1="339" x2="332.5" y2="773" stroke="#454b56" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- Deep Handset Cradle Pocket Wells (Upper & Lower) -->
+    <rect x="132" y="188" width="166" height="114" rx="16" fill="#131519" stroke="#2a2e36" stroke-width="1.2"/>
+    <rect x="128" y="580" width="170" height="148" rx="18" fill="#131519" stroke="#2a2e36" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- 3. ON-HOOK SCULPTED CISCO 8800 HANDSET (Rule 2: Smooth Back, No Cord) -->
+    <!-- ===================================================================== -->
+    <g id="handset" filter="url(#handsetShadow)">
+      <path d="M 214 74
+               C 268 74, 298 86, 298 122
+               C 298 188, 286 292, 286 408
+               C 286 524, 294 624, 292 694
+               C 291 728, 262 738, 210 738
+               C 158 738, 129 728, 128 694
+               C 126 624, 136 524, 136 408
+               C 136 292, 128 188, 130 122
+               C 131 86, 160 74, 214 74 Z"
+            fill="url(#handsetBodyGrad)" stroke="#484e58" stroke-width="1.5"/>
+
+      <!-- Top & Bottom Specular Contour Sheen -->
+      <path d="M 214 74
+               C 268 74, 298 86, 298 122
+               C 298 188, 286 292, 286 408
+               C 286 524, 294 624, 292 694
+               C 291 728, 262 738, 210 738
+               C 158 738, 129 728, 128 694
+               C 126 624, 136 524, 136 408
+               C 136 292, 128 188, 130 122
+               C 131 86, 160 74, 214 74 Z"
+            fill="url(#handsetTopBottomSheen)"/>
+
+      <!-- Subtle Longitudinal Highlight Ridges Along Handset Back -->
+      <path d="M 152 104 C 158 216, 160 322, 160 408 C 160 502, 155 608, 148 710"
+            fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 274 104 C 268 216, 264 322, 264 408 C 264 502, 269 608, 274 710"
+            fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Cisco Signature Vertical MWI Light Bar Inset at Top Center of Handset -->
+      <rect x="211.5" y="74.5" width="5" height="36" rx="2.5" fill="#7f1d1d" stroke="#181a1f" stroke-width="0.9"/>
+      <rect x="212.5" y="76" width="3" height="32" rx="1.5" fill="#ef4444" opacity="0.85"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 4. ANGLED UPPER DISPLAY MODULE (Silver Header, Clean Obsidian Bezel,  -->
+    <!--    5" 800x480 LCD, 10 Pill Line Keys, 4 Softkeys, Gull-Wing Shield)   -->
+    <!-- ===================================================================== -->
+    <g id="display-module" filter="url(#bezelShadow)">
+
+      <!-- 4A. Top Brushed Silver-Aluminum Header Band (y=86..120) -->
+      <path d="M 368 86
+               L 822 86
+               Q 840 86 840 104
+               L 840 120
+               L 350 120
+               L 350 104
+               Q 350 86 368 86 Z"
+            fill="url(#ciscoSilverTrim)"/>
+      <path d="M 368 86
+               L 822 86
+               Q 840 86 840 104
+               L 840 120
+               L 350 120
+               L 350 104
+               Q 350 86 368 86 Z"
+            fill="url(#ciscoSilverSheen)" stroke="#8c96a3" stroke-width="1"/>
+
+      <!-- Centered Cisco Bridge Logo + CISCO Wordmark on Silver Header -->
+      <g id="cisco-logo" transform="translate(595, 93)">
+        <!-- 9 Bridge Bars -->
+        <g stroke="#334155" stroke-width="1.6" stroke-linecap="round">
+          <line x1="-14" y1="6.5" x2="-14" y2="9"/>
+          <line x1="-10.5" y1="4" x2="-10.5" y2="9"/>
+          <line x1="-7" y1="1" x2="-7" y2="9"/>
+          <line x1="-3.5" y1="4" x2="-3.5" y2="9"/>
+          <line x1="0" y1="6.5" x2="0" y2="9"/>
+          <line x1="3.5" y1="4" x2="3.5" y2="9"/>
+          <line x1="7" y1="1" x2="7" y2="9"/>
+          <line x1="10.5" y1="4" x2="10.5" y2="9"/>
+          <line x1="14" y1="6.5" x2="14" y2="9"/>
+        </g>
+        <text x="0" y="19" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="800" text-anchor="middle" letter-spacing="1.4">CISCO</text>
+      </g>
+
+      <!-- 4B. Clean Uniform Obsidian Display Bezel (y=120..384, Rule 3) -->
+      <rect x="350" y="120" width="490" height="264" fill="url(#obsidianBezelGrad)" stroke="#090b0e" stroke-width="1.2"/>
+
+      <!-- 4C. Lower Sculpted Brushed Silver Gull-Wing Chin Shield (y=384..510) -->
+      <path d="M 350 384
+               L 840 384
+               L 840 396
+               C 840 412, 822 418, 788 422
+               C 720 430, 668 434, 650 470
+               C 636 498, 618 512, 595 512
+               C 572 512, 554 498, 540 470
+               C 522 434, 470 430, 402 422
+               C 368 418, 350 412, 350 396
+               Z"
+            fill="url(#ciscoSilverTrim)"/>
+      <path d="M 350 384
+               L 840 384
+               L 840 396
+               C 840 412, 822 418, 788 422
+               C 720 430, 668 434, 650 470
+               C 636 498, 618 512, 595 512
+               C 572 512, 554 498, 540 470
+               C 522 434, 470 430, 402 422
+               C 368 418, 350 412, 350 396
+               Z"
+            fill="url(#ciscoSilverSheen)" stroke="#7c8594" stroke-width="1.1"/>
+      <line x1="350" y1="384" x2="840" y2="384" stroke="#080a0d" stroke-width="1.5"/>
+
+      <!-- ================================================================= -->
+      <!-- LEFT 5 PHYSICAL TRICOLOR LED PILL KEYS (id="physical-key-1..5")   -->
+      <!-- ================================================================= -->
+      <g id="left-physical-keys">
+        <!-- Key 1 (y_center = 169) -->
+        <g id="physical-key-1" data-key-index="1" cursor="pointer">
+          <rect x="372" y="160" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="394" y="166.5" width="14" height="5" rx="2" fill="#22c55e" filter="url(#ledGlow)"/>
+        </g>
+        <!-- Key 2 (y_center = 201) -->
+        <g id="physical-key-2" data-key-index="2" cursor="pointer">
+          <rect x="372" y="192" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="394" y="198.5" width="14" height="5" rx="2" fill="#22c55e" filter="url(#ledGlow)"/>
+        </g>
+        <!-- Key 3 (y_center = 233) -->
+        <g id="physical-key-3" data-key-index="3" cursor="pointer">
+          <rect x="372" y="224" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="394" y="230.5" width="14" height="5" rx="2" fill="#64748b" opacity="0.6"/>
+        </g>
+        <!-- Key 4 (y_center = 265) -->
+        <g id="physical-key-4" data-key-index="4" cursor="pointer">
+          <rect x="372" y="256" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="394" y="262.5" width="14" height="5" rx="2" fill="#64748b" opacity="0.6"/>
+        </g>
+        <!-- Key 5 (y_center = 297) -->
+        <g id="physical-key-5" data-key-index="5" cursor="pointer">
+          <rect x="372" y="288" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="394" y="294.5" width="14" height="5" rx="2" fill="#64748b" opacity="0.6"/>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- CENTER 5-INCH WIDESCREEN COLOR LCD (800x480 -> 326x196)           -->
+      <!-- ================================================================= -->
+      <g id="lcd-screen" transform="translate(432, 136)">
+        <!-- Recessed LCD Frame -->
+        <rect x="-2" y="-2" width="330" height="200" rx="3" fill="#05070a" stroke="#272d38" stroke-width="1"/>
+
+        <!-- Main White/Light-Gray Right Canvas -->
+        <rect x="0" y="0" width="326" height="196" fill="#f8fafc"/>
+
+        <!-- Left Cisco Blue Line Column (x=0..118) -->
+        <rect x="0" y="0" width="118" height="172" fill="url(#ciscoLeftPaneGrad)"/>
+
+        <!-- Top Status Header Bar (y=0..20) -->
+        <rect x="0" y="0" width="118" height="20" fill="#0f3d73"/>
+        <text x="8" y="13.5" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="600">5620</text>
+
+        <rect x="118" y="0" width="208" height="20" fill="#eef2f6"/>
+        <line x1="118" y1="20" x2="326" y2="20" stroke="#cbd5e1" stroke-width="0.8"/>
+        <text x="126" y="13.5" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="600">Jun 24</text>
+        <text x="174" y="13.5" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="8.2" font-weight="700">10:42 AM</text>
+        <!-- Missed Call / Voicemail Status Icons at Top Right -->
+        <circle cx="312" cy="10" r="5" fill="#0284c7"/>
+        <path d="M 310 8.5 L 314 10 L 310 11.5 Z" fill="#ffffff"/>
+
+        <!-- Left 5 Line Rows (Aligned with Physical Keys 1..5 at y_local = 33, 65, 97, 129, 161) -->
+        <g id="lcd-left-lines" font-family="Inter, system-ui, sans-serif" font-size="8.2" font-weight="600" fill="#ffffff">
+          <!-- Row 1 (y_local = 20..46, center = 33) -->
+          <g transform="translate(0, 20)">
+            <rect x="0" y="0" width="118" height="26" fill="#257cd6" fill-opacity="0.55"/>
+            <line x1="0" y1="26" x2="118" y2="26" stroke="#60a5fa" stroke-opacity="0.35" stroke-width="0.8"/>
+            <circle cx="11" cy="13" r="5.5" fill="#22c55e"/>
+            <path d="M 8.5 13 C 9.5 10.5, 12.5 10.5, 13.5 13" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+            <text x="21" y="15.5">Jean Smith</text>
+            <!-- Red Unread Voicemail Badge -->
+            <circle cx="107" cy="13" r="6" fill="#dc2626"/>
+            <text x="107" y="16" fill="#ffffff" font-size="7.5" font-weight="800" text-anchor="middle">2</text>
+          </g>
+
+          <!-- Row 2 (y_local = 46..78, center = 65) -->
+          <g transform="translate(0, 52)">
+            <line x1="0" y1="26" x2="118" y2="26" stroke="#60a5fa" stroke-opacity="0.25" stroke-width="0.8"/>
+            <circle cx="11" cy="13" r="5.5" fill="#22c55e"/>
+            <path d="M 8.5 13 C 9.5 10.5, 12.5 10.5, 13.5 13" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+            <text x="21" y="15.5">5621 Support</text>
+          </g>
+
+          <!-- Row 3 (y_local = 84..110, center = 97) -->
+          <g transform="translate(0, 84)">
+            <line x1="0" y1="26" x2="118" y2="26" stroke="#60a5fa" stroke-opacity="0.25" stroke-width="0.8"/>
+            <rect x="6" y="8" width="10" height="10" rx="2" fill="#38bdf8" fill-opacity="0.35"/>
+            <text x="21" y="15.5" fill="#e2e8f0">5622 Sales</text>
+          </g>
+
+          <!-- Row 4 (y_local = 116..142, center = 129) -->
+          <g transform="translate(0, 116)">
+            <line x1="0" y1="26" x2="118" y2="26" stroke="#60a5fa" stroke-opacity="0.25" stroke-width="0.8"/>
+            <rect x="6" y="8" width="10" height="10" rx="2" fill="#38bdf8" fill-opacity="0.35"/>
+            <text x="21" y="15.5" fill="#e2e8f0">Speed Dial 1</text>
+          </g>
+
+          <!-- Row 5 (y_local = 148..172, center = 161) -->
+          <g transform="translate(0, 146)">
+            <rect x="6" y="8" width="10" height="10" rx="2" fill="#38bdf8" fill-opacity="0.35"/>
+            <text x="21" y="15.5" fill="#e2e8f0">Speed Dial 2</text>
+          </g>
+        </g>
+
+        <!-- Right Main Call / Directory Canvas & Right 5 Feature Rows (Aligned at y_local = 33, 65, 97, 129, 161) -->
+        <g id="lcd-right-pane" transform="translate(118, 20)" font-family="Inter, system-ui, sans-serif">
+          <!-- Row 1 Highlighted Cyan Banner (Molly Clark) -->
+          <rect x="0" y="0" width="208" height="28" fill="#00a0df"/>
+          <text x="10" y="12" fill="#ffffff" font-size="8.2" font-weight="700">Molly Clark</text>
+          <text x="10" y="22" fill="#e0f2fe" font-size="7.2" font-weight="600">(510) 555-0192</text>
+          <text x="198" y="16" fill="#ffffff" font-size="7.5" font-weight="600" text-anchor="end">10:30 AM</text>
+
+          <!-- Row 2 (Peter Pan) -->
+          <g transform="translate(0, 32)">
+            <text x="10" y="11" fill="#0f172a" font-size="8.2" font-weight="700">Peter Pan</text>
+            <text x="10" y="21" fill="#64748b" font-size="7.2" font-weight="600">(510) 555-0144</text>
+            <text x="198" y="15" fill="#475569" font-size="7.5" font-weight="600" text-anchor="end">Intercom</text>
+            <line x1="8" y1="27" x2="200" y2="27" stroke="#e2e8f0" stroke-width="0.8"/>
+          </g>
+
+          <!-- Row 3 (Captain Hook) -->
+          <g transform="translate(0, 64)">
+            <text x="10" y="11" fill="#0f172a" font-size="8.2" font-weight="700">Captain Hook</text>
+            <text x="10" y="21" fill="#64748b" font-size="7.2" font-weight="600">(510) 555-0188</text>
+            <text x="198" y="15" fill="#475569" font-size="7.5" font-weight="600" text-anchor="end">Call Park</text>
+            <line x1="8" y1="27" x2="200" y2="27" stroke="#e2e8f0" stroke-width="0.8"/>
+          </g>
+
+          <!-- Row 4 (Wendy Darling) -->
+          <g transform="translate(0, 96)">
+            <text x="10" y="11" fill="#0f172a" font-size="8.2" font-weight="700">Wendy Darling</text>
+            <text x="10" y="21" fill="#64748b" font-size="7.2" font-weight="600">(510) 555-0119</text>
+            <text x="198" y="15" fill="#475569" font-size="7.5" font-weight="600" text-anchor="end">Pickup</text>
+            <line x1="8" y1="27" x2="200" y2="27" stroke="#e2e8f0" stroke-width="0.8"/>
+          </g>
+
+          <!-- Row 5 (All Calls) -->
+          <g transform="translate(0, 128)">
+            <text x="198" y="14" fill="#475569" font-size="7.5" font-weight="600" text-anchor="end">All Calls</text>
+          </g>
+        </g>
+
+        <!-- Bottom Softkey Bar on LCD (y=172..196) -->
+        <rect x="0" y="172" width="326" height="24" fill="#181c23"/>
+        <!-- Highlighted Red/Orange Primary Action Tab on Softkey 1 -->
+        <rect x="2" y="174" width="76" height="20" rx="2" fill="#e11d48"/>
+        <g font-family="Inter, system-ui, sans-serif" font-size="8.2" font-weight="600" fill="#f8fafc" text-anchor="middle">
+          <text x="40" y="187">New Call</text>
+          <text x="122" y="187">Forward All</text>
+          <text x="204" y="187">Mobility</text>
+          <text x="286" y="187" font-weight="800">...</text>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- RIGHT 5 PHYSICAL TRICOLOR LED PILL KEYS (id="physical-key-6..10") -->
+      <!-- ================================================================= -->
+      <g id="right-physical-keys">
+        <!-- Key 6 (y_center = 169) -->
+        <g id="physical-key-6" data-key-index="6" cursor="pointer">
+          <rect x="776" y="160" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="782" y="166.5" width="14" height="5" rx="2" fill="#64748b" opacity="0.6"/>
+        </g>
+        <!-- Key 7 (y_center = 201) -->
+        <g id="physical-key-7" data-key-index="7" cursor="pointer">
+          <rect x="776" y="192" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="782" y="198.5" width="14" height="5" rx="2" fill="#22c55e" filter="url(#ledGlow)"/>
+        </g>
+        <!-- Key 8 (y_center = 233) -->
+        <g id="physical-key-8" data-key-index="8" cursor="pointer">
+          <rect x="776" y="224" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="782" y="230.5" width="14" height="5" rx="2" fill="#64748b" opacity="0.6"/>
+        </g>
+        <!-- Key 9 (y_center = 265) -->
+        <g id="physical-key-9" data-key-index="9" cursor="pointer">
+          <rect x="776" y="256" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="782" y="262.5" width="14" height="5" rx="2" fill="#64748b" opacity="0.6"/>
+        </g>
+        <!-- Key 10 (y_center = 297) -->
+        <g id="physical-key-10" data-key-index="10" cursor="pointer">
+          <rect x="776" y="288" width="42" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#090b0e" stroke-width="1.3"/>
+          <rect x="782" y="294.5" width="14" height="5" rx="2" fill="#64748b" opacity="0.6"/>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 4 PHYSICAL SOFTKEYS BELOW LCD SCREEN (Inside Obsidian Bezel)      -->
+      <!-- ================================================================= -->
+      <g id="softkeys-row" transform="translate(450, 350)">
+        <rect id="softkey-1" x="0"   y="0" width="44" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#080a0d" stroke-width="1.3" cursor="pointer"/>
+        <rect id="softkey-2" x="82"  y="0" width="44" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#080a0d" stroke-width="1.3" cursor="pointer"/>
+        <rect id="softkey-3" x="164" y="0" width="44" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#080a0d" stroke-width="1.3" cursor="pointer"/>
+        <rect id="softkey-4" x="246" y="0" width="44" height="18" rx="6" fill="url(#pillKeyGrad)" stroke="#080a0d" stroke-width="1.3" cursor="pointer"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. NAVIGATION CLUSTER (Nested in Silver Gull-Wing Dip) + BACK & END   -->
+    <!-- ===================================================================== -->
+    <g id="nav-and-call-bar">
+      <!-- Left Back Button (id="fn-back") at (462, 438) -->
+      <g id="fn-back" transform="translate(462, 438)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Crisp Curved Back Arrow Icon -->
+        <path d="M 22 9 L 17 13 L 22 17" fill="none" stroke="#f8fafc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 18 13 H 27 A 4 4 0 0 1 27 20 H 24" fill="none" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+
+      <!-- Center 5-Way Navigation Cluster at (595, 454) (Rule 4: Slender Crescents + Silver Dome) -->
+      <g id="nav-cluster" transform="translate(595, 454)">
+        <!-- Outer Recessed Dark Bezel Well -->
+        <circle cx="0" cy="0" r="44" fill="#111419" stroke="#363c46" stroke-width="1.4"/>
+        <!-- Subtle Cyan/Teal Accent Ring Around Nav Outer Perimeter -->
+        <circle cx="0" cy="0" r="41" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+
+        <!-- 4 Slender Crescent Directional Keys (r_outer=39.5, r_inner=25.5, with clear 8° gaps) -->
+        <!-- UP CRESCENT (-131° to -49°) -->
+        <path id="nav-up" d="M -25.9 -29.8 A 39.5 39.5 0 0 1 25.9 -29.8 L 16.7 -19.2 A 25.5 25.5 0 0 0 -16.7 -19.2 Z"
+              fill="url(#navCrescentGrad)" stroke="#47505e" stroke-width="0.9" stroke-linejoin="round" cursor="pointer"/>
+        <!-- DOWN CRESCENT (49° to 131°) -->
+        <path id="nav-down" d="M 25.9 29.8 A 39.5 39.5 0 0 1 -25.9 29.8 L -16.7 19.2 A 25.5 25.5 0 0 0 16.7 19.2 Z"
+              fill="url(#navCrescentGrad)" stroke="#47505e" stroke-width="0.9" stroke-linejoin="round" cursor="pointer"/>
+        <!-- LEFT CRESCENT (139° to 221°) -->
+        <path id="nav-left" d="M -29.8 25.9 A 39.5 39.5 0 0 1 -29.8 -25.9 L -19.2 -16.7 A 25.5 25.5 0 0 0 -19.2 16.7 Z"
+              fill="url(#navCrescentGrad)" stroke="#47505e" stroke-width="0.9" stroke-linejoin="round" cursor="pointer"/>
+        <!-- RIGHT CRESCENT (-41° to 41°) -->
+        <path id="nav-right" d="M 29.8 -25.9 A 39.5 39.5 0 0 1 29.8 25.9 L 19.2 16.7 A 25.5 25.5 0 0 0 19.2 -16.7 Z"
+              fill="url(#navCrescentGrad)" stroke="#47505e" stroke-width="0.9" stroke-linejoin="round" cursor="pointer"/>
+
+        <!-- Subtle Directional Indicators on Crescent Ring -->
+        <polygon points="0,-35 -3,-30.5 3,-30.5" fill="#cbd5e1" opacity="0.85"/>
+        <polygon points="0,35 -3,30.5 3,30.5" fill="#cbd5e1" opacity="0.85"/>
+        <polygon points="-35,0 -30.5,-3 -30.5,3" fill="#cbd5e1" opacity="0.85"/>
+        <polygon points="35,0 30.5,-3 30.5,3" fill="#cbd5e1" opacity="0.85"/>
+
+        <!-- Recessed Channel & Cisco Signature Metallic Silver Center Select Button -->
+        <circle cx="0" cy="0" r="23.5" fill="#0d1014"/>
+        <circle id="nav-select" cx="0" cy="0" r="21" fill="url(#silverSelectDome)" stroke="#ffffff" stroke-width="1" cursor="pointer"/>
+        <circle cx="0" cy="0" r="18.5" fill="none" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="0.8"/>
+      </g>
+
+      <!-- Right Release / End Call Button (id="fn-release") at (680, 438) (Rule 5: Red Handset Receiver) -->
+      <g id="fn-release" transform="translate(680, 438)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Horizontal Red On-Hook Telephone Handset Receiver Icon -->
+        <path d="M 16.5 13.5 C 18.5 9, 29.5 9, 31.5 13.5" fill="none" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round"/>
+        <rect x="14.5" y="13" width="4" height="3.8" rx="1" fill="#ef4444"/>
+        <rect x="29.5" y="13" width="4" height="3.8" rx="1" fill="#ef4444"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. LOWER DECK LEFT: VOICEMAIL, SETTINGS, DIRECTORY & HORIZONTAL VOL   -->
+    <!-- ===================================================================== -->
+    <g id="left-feature-column">
+      <!-- Top-Center: Voicemail / Messages (id="fn-voicemail") at (398, 526) -->
+      <g id="fn-voicemail" transform="translate(398, 526)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Cisco Voicemail Tape-Reel Cassette Icon -->
+        <rect x="15" y="7.5" width="18" height="11" rx="2.5" fill="none" stroke="#f8fafc" stroke-width="1.5"/>
+        <circle cx="20.5" cy="13" r="2.2" fill="none" stroke="#f8fafc" stroke-width="1.3"/>
+        <circle cx="27.5" cy="13" r="2.2" fill="none" stroke="#f8fafc" stroke-width="1.3"/>
+        <line x1="20.5" y1="15.2" x2="27.5" y2="15.2" stroke="#f8fafc" stroke-width="1.3"/>
+      </g>
+
+      <!-- Middle-Left: Applications / Settings (id="fn-settings") at (366, 566) -->
+      <g id="fn-settings" transform="translate(366, 566)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Crisp Gear Icon -->
+        <g transform="translate(24, 13)">
+          <circle cx="0" cy="0" r="4.2" fill="none" stroke="#f8fafc" stroke-width="1.6"/>
+          <g stroke="#f8fafc" stroke-width="1.8" stroke-linecap="round">
+            <line x1="0" y1="-6.5" x2="0" y2="-4.8"/>
+            <line x1="0" y1="4.8" x2="0" y2="6.5"/>
+            <line x1="-6.5" y1="0" x2="-4.8" y2="0"/>
+            <line x1="4.8" y1="0" x2="6.5" y2="0"/>
+            <line x1="-4.6" y1="-4.6" x2="-3.4" y2="-3.4"/>
+            <line x1="3.4" y1="3.4" x2="4.6" y2="4.6"/>
+            <line x1="-4.6" y1="4.6" x2="-3.4" y2="3.4"/>
+            <line x1="3.4" y1="-3.4" x2="4.6" y2="-4.6"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Middle-Right: Contacts / Directory (id="fn-directory") at (430, 566) -->
+      <g id="fn-directory" transform="translate(430, 566)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Open Book Contacts Icon -->
+        <path d="M 16 8.5 Q 20 7.5 24 9.5 Q 28 7.5 32 8.5 V 18 Q 28 17 24 19 Q 20 17 16 18 Z"
+              fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linejoin="round"/>
+        <line x1="24" y1="9.5" x2="24" y2="19" stroke="#f8fafc" stroke-width="1.4"/>
+      </g>
+
+      <!-- Bottom Horizontal Volume Rocker Bar (- / +) at (366, 642) -->
+      <g id="volume-bar" transform="translate(366, 642)" cursor="pointer">
+        <rect x="-2" y="-2" width="116" height="32" rx="9" fill="#13161b"/>
+        <rect x="0" y="0" width="112" height="28" rx="7.5" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Minus Symbol (Left) -->
+        <line x1="15" y1="14" x2="25" y2="14" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+        <!-- Plus Symbol (Right) -->
+        <line x1="87" y1="14" x2="97" y2="14" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+        <line x1="92" y1="9" x2="92" y2="19" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 7. LOWER DECK CENTER: 12-KEY SQUIRCLE NUMERIC KEYPAD (Rule 4)         -->
+    <!-- ===================================================================== -->
+    <g id="numeric-dialpad" transform="translate(518, 526)" font-family="Inter, system-ui, sans-serif" text-anchor="middle">
+      <!-- Row 1: 1, 2 ABC, 3 DEF -->
+      <g id="key-1" transform="translate(0, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">1</text>
+        <text x="23" y="31" fill="#94a3b8" font-size="6" font-weight="700" letter-spacing="0.4">/.@</text>
+      </g>
+      <g id="key-2" transform="translate(54, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">2</text>
+        <text x="23" y="31" fill="#cbd5e1" font-size="6.5" font-weight="700" letter-spacing="0.6">ABC</text>
+      </g>
+      <g id="key-3" transform="translate(108, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">3</text>
+        <text x="23" y="31" fill="#cbd5e1" font-size="6.5" font-weight="700" letter-spacing="0.6">DEF</text>
+      </g>
+
+      <!-- Row 2: 4 GHI, 5 JKL (with tactile nib), 6 MNO -->
+      <g id="key-4" transform="translate(0, 52)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">4</text>
+        <text x="23" y="31" fill="#cbd5e1" font-size="6.5" font-weight="700" letter-spacing="0.6">GHI</text>
+      </g>
+      <g id="key-5" transform="translate(54, 52)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">5</text>
+        <text x="23" y="31" fill="#cbd5e1" font-size="6.5" font-weight="700" letter-spacing="0.6">JKL</text>
+        <!-- Tactile Nib on Key 5 (Rule 4) -->
+        <circle cx="10" cy="19" r="1.3" fill="#94a3b8"/>
+        <circle cx="36" cy="19" r="1.3" fill="#94a3b8"/>
+      </g>
+      <g id="key-6" transform="translate(108, 52)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">6</text>
+        <text x="23" y="31" fill="#cbd5e1" font-size="6.5" font-weight="700" letter-spacing="0.6">MNO</text>
+      </g>
+
+      <!-- Row 3: 7 PQRS, 8 TUV, 9 WXYZ -->
+      <g id="key-7" transform="translate(0, 104)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">7</text>
+        <text x="23" y="31" fill="#cbd5e1" font-size="6.2" font-weight="700" letter-spacing="0.4">PQRS</text>
+      </g>
+      <g id="key-8" transform="translate(54, 104)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">8</text>
+        <text x="23" y="31" fill="#cbd5e1" font-size="6.5" font-weight="700" letter-spacing="0.6">TUV</text>
+      </g>
+      <g id="key-9" transform="translate(108, 104)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">9</text>
+        <text x="23" y="31" fill="#cbd5e1" font-size="6.2" font-weight="700" letter-spacing="0.4">WXYZ</text>
+      </g>
+
+      <!-- Row 4: * +, 0 _, # -->
+      <g id="key-star" transform="translate(0, 156)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="23" fill="#f8fafc" font-size="22" font-weight="600">*</text>
+        <text x="23" y="32" fill="#cbd5e1" font-size="7" font-weight="700">+</text>
+      </g>
+      <g id="key-0" transform="translate(54, 156)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="20" fill="#f8fafc" font-size="17.5" font-weight="600">0</text>
+        <path d="M 19 29 V 31 H 27 V 29" fill="none" stroke="#cbd5e1" stroke-width="1.1"/>
+      </g>
+      <g id="key-pound" transform="translate(108, 156)" cursor="pointer">
+        <rect x="-2" y="-2" width="50" height="42" rx="9" fill="#121419"/>
+        <rect x="0" y="0" width="46" height="38" rx="7.5" fill="url(#dialKeyGrad)" stroke="#49505c" stroke-width="0.9"/>
+        <text x="23" y="24" fill="#f8fafc" font-size="18.5" font-weight="600">#</text>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 8. LOWER DECK RIGHT: HOLD, TRANSFER, CONFERENCE + HEADSET, SPEAKER,   -->
+    <!--    MUTE (Rule 5: Recognizable Handset->Handset Transfer Icon)         -->
+    <!-- ===================================================================== -->
+    <g id="right-call-audio-column">
+      <!-- Top-Center: Hold / Resume (id="fn-hold") at (738, 526) -->
+      <g id="fn-hold" transform="translate(738, 526)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Pause || Icon -->
+        <rect x="20" y="8" width="3" height="10" rx="0.8" fill="#f8fafc"/>
+        <rect x="25" y="8" width="3" height="10" rx="0.8" fill="#f8fafc"/>
+      </g>
+
+      <!-- Middle-Left: Transfer (id="fn-transfer") at (706, 566) (Rule 5: Handset -> Handset) -->
+      <g id="fn-transfer" transform="translate(706, 566)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Left Mini Handset Receiver -->
+        <path d="M 9.5 13.5 C 10.5 10, 17.5 10, 18.5 13.5" fill="none" stroke="#f8fafc" stroke-width="1.7" stroke-linecap="round"/>
+        <rect x="8.5" y="13" width="2.8" height="3" rx="0.7" fill="#f8fafc"/>
+        <rect x="16.7" y="13" width="2.8" height="3" rx="0.7" fill="#f8fafc"/>
+        <!-- Center Right Arrow (→) -->
+        <line x1="21" y1="13.5" x2="26" y2="13.5" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round"/>
+        <polygon points="27.8,13.5 25,11.4 25,15.6" fill="#f8fafc"/>
+        <!-- Right Mini Handset Receiver -->
+        <path d="M 29.5 13.5 C 30.5 10, 37.5 10, 38.5 13.5" fill="none" stroke="#f8fafc" stroke-width="1.7" stroke-linecap="round"/>
+        <rect x="28.5" y="13" width="2.8" height="3" rx="0.7" fill="#f8fafc"/>
+        <rect x="36.7" y="13" width="2.8" height="3" rx="0.7" fill="#f8fafc"/>
+      </g>
+
+      <!-- Middle-Right: Conference (id="fn-conference") at (770, 566) -->
+      <g id="fn-conference" transform="translate(770, 566)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- 3-Person Conference Group Icon -->
+        <circle cx="24" cy="9.5" r="2.2" fill="#f8fafc"/>
+        <path d="M 19.5 17 C 19.5 13.5, 28.5 13.5, 28.5 17 Z" fill="#f8fafc"/>
+        <circle cx="17.5" cy="11" r="1.8" fill="#cbd5e1"/>
+        <path d="M 14 17 C 14 14.5, 19.5 14.5, 19.5 17 Z" fill="#cbd5e1"/>
+        <circle cx="30.5" cy="11" r="1.8" fill="#cbd5e1"/>
+        <path d="M 28.5 17 C 28.5 14.5, 34 14.5, 34 17 Z" fill="#cbd5e1"/>
+      </g>
+
+      <!-- Lower-Left: Headset (id="fn-headset") at (706, 642) -->
+      <g id="fn-headset" transform="translate(706, 642)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Illuminated Green Headset Icon (Matches Cisco 8841 Active Headset Key) -->
+        <path d="M 19 14 V 11 A 5 5 0 0 1 29 11 V 14" fill="none" stroke="#22c55e" stroke-width="1.7" stroke-linecap="round" filter="url(#ledGlow)"/>
+        <rect x="17.5" y="12" width="2.5" height="4.5" rx="1" fill="#22c55e"/>
+        <rect x="28" y="12" width="2.5" height="4.5" rx="1" fill="#22c55e"/>
+        <path d="M 29 16 Q 29 19 24.5 19" fill="none" stroke="#22c55e" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+
+      <!-- Lower-Right: Speakerphone (id="fn-speaker") at (770, 642) -->
+      <g id="fn-speaker" transform="translate(770, 642)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Speaker Horn Icon -->
+        <polygon points="18,11 21.5,11 25.5,7.5 25.5,18.5 21.5,15 18,15" fill="#f8fafc"/>
+        <path d="M 28 10 C 30 11.8, 30 14.2, 28 16" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M 30.5 8 C 33.5 10.8, 33.5 15.2, 30.5 18" fill="none" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round"/>
+      </g>
+
+      <!-- Bottom-Center: Mute (id="fn-mute") at (738, 682) -->
+      <g id="fn-mute" transform="translate(738, 682)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="8.5" fill="#13161b"/>
+        <rect x="0" y="0" width="48" height="26" rx="7" fill="url(#funcKeyGrad)" stroke="#4a505c" stroke-width="0.9"/>
+        <!-- Slashed Microphone Icon -->
+        <rect x="22" y="7" width="4" height="7" rx="2" fill="none" stroke="#f8fafc" stroke-width="1.4"/>
+        <path d="M 19.5 12 A 4.5 4.5 0 0 0 28.5 12 M 24 16.5 V 19 M 21 19 H 27" fill="none" stroke="#f8fafc" stroke-width="1.3" stroke-linecap="round"/>
+        <line x1="18.5" y1="18" x2="29.5" y2="8" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+    </g>
+
+  </g>
+</svg>

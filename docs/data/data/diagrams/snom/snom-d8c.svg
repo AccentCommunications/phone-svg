@@ -1,0 +1,462 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="snom-d8c-title snom-d8c-desc">
+  <title id="snom-d8c-title">Snom D8C High-Resolution Color Expansion Module</title>
+  <desc id="snom-d8c-desc">Front-view hardware-accurate vector diagram of the Snom D8C Color Expansion Module for the Snom D8xx Series, featuring a tall piano-black vertical bezel set into a stepped brushed gunmetal-grey lower chassis skirt with a left-side USB-A male plug and dual-hook side-mount bracket, a high-resolution 4.3-inch vertical color IPS LCD showing 20 alternating left/right staggered function rows on a teal-blue Snom background, 20 physical multicolor LED pill keys (10 left aligned with odd rows, 10 right aligned with even rows), and 3 sculpted page keys (1, 2, 3) below the screen.</desc>
+
+  <defs>
+    <!-- Snom D8C Expansion Module Gradients & Filters (standalone) -->
+    <linearGradient id="d8cPanelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#282b30"/>
+      <stop offset="50%" stop-color="#1f2226"/>
+      <stop offset="100%" stop-color="#17191d"/>
+    </linearGradient>
+
+    <linearGradient id="d8cGunmetalSkirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a606a"/>
+      <stop offset="15%" stop-color="#686f7a"/>
+      <stop offset="85%" stop-color="#505660"/>
+      <stop offset="100%" stop-color="#383c44"/>
+    </linearGradient>
+
+    <linearGradient id="d8cKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3e4249"/>
+      <stop offset="50%" stop-color="#2c3036"/>
+      <stop offset="100%" stop-color="#1d2024"/>
+    </linearGradient>
+
+    <linearGradient id="d8cPageKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#454a54"/>
+      <stop offset="50%" stop-color="#32363e"/>
+      <stop offset="100%" stop-color="#22252b"/>
+    </linearGradient>
+
+    <linearGradient id="d8cUsbMetalGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="25%" stop-color="#f1f5f9"/>
+      <stop offset="65%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+
+    <linearGradient id="d8cLcdBgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1ba3ba"/>
+      <stop offset="45%" stop-color="#409eb2"/>
+      <stop offset="100%" stop-color="#1f8ea6"/>
+    </linearGradient>
+
+    <filter id="d8cChassisShadow" x="-10%" y="-6%" width="124%" height="116%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="d8cLedGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.1" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- SNOM D8C COLOR EXPANSION MODULE (STANDALONE) -->
+  <!-- ======================================================================= -->
+  <g id="d8c-chassis" filter="url(#d8cChassisShadow)">
+
+    <!-- 0. LOWER DESK STAND BASE FOOT -->
+    <rect x="336" y="726" width="280" height="24" rx="10" fill="#121417" stroke="#262930" stroke-width="1.2"/>
+    <path d="M 348 730 L 604 730" stroke="#090a0c" stroke-width="3"/>
+
+    <!-- LEFT-SIDE MOLDED DUAL-HOOK BRACKET & PROTRUDING USB-A MALE PLUG -->
+    <g id="side-usb-bracket">
+      <!-- Main vertical mounting flange on lower-left side of chassis -->
+      <path d="M 254 476
+               L 270 476
+               L 270 722
+               L 216 722
+               Q 210 722 210 715
+               L 210 694
+               Q 210 688 218 688
+               L 242 688
+               Q 250 688 250 676
+               L 250 666
+               Q 250 656 240 656
+               L 220 656
+               Q 214 656 214 648
+               L 214 624
+               Q 214 618 220 618
+               L 254 618
+               L 254 554
+               L 220 554
+               Q 214 554 214 548
+               L 214 504
+               Q 214 498 220 498
+               L 242 498
+               Q 248 498 250 486
+               Z"
+            fill="#1b1e23" stroke="#343942" stroke-width="1.3"/>
+      <!-- Recessed horizontal reinforcement ribs on side bracket -->
+      <rect x="218" y="516" width="34" height="16" rx="2" fill="#121418" stroke="#2c3038" stroke-width="0.9"/>
+      <rect x="218" y="630" width="34" height="18" rx="2" fill="#121418" stroke="#2c3038" stroke-width="0.9"/>
+
+      <!-- Protruding Silver USB-A Male Plug (Centered between upper & lower hook blocks) -->
+      <rect x="214" y="564" width="36" height="44" rx="2" fill="url(#d8cUsbMetalGrad)" stroke="#475569" stroke-width="1.2"/>
+      <!-- USB-A Shield Seam & 2 Rectangular Latch Apertures -->
+      <line x1="220" y1="564" x2="220" y2="608" stroke="#64748b" stroke-width="0.9"/>
+      <rect x="227" y="572" width="11" height="9" rx="1" fill="#262930" stroke="#475569" stroke-width="0.7"/>
+      <rect x="227" y="591" width="11" height="9" rx="1" fill="#262930" stroke="#475569" stroke-width="0.7"/>
+      <!-- Black collar around USB plug root -->
+      <rect x="248" y="558" width="8" height="56" rx="1.5" fill="#111317" stroke="#2c3038" stroke-width="1"/>
+    </g>
+
+    <!-- 1. STEPPED BRUSHED GUNMETAL-GREY LOWER CHASSIS SKIRT (Rule 1) -->
+    <path d="M 284 424
+             L 668 424
+             Q 684 424 685 440
+             L 690 704
+             Q 690 730 662 730
+             L 290 730
+             Q 262 730 262 704
+             L 267 440
+             Q 268 424 284 424 Z"
+          fill="url(#d8cGunmetalSkirtGrad)" stroke="#4a505a" stroke-width="1.5"/>
+
+    <!-- Brushed Aluminum Horizontal Hairlines on Gunmetal Skirt Rim -->
+    <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+      <line x1="266" y1="460" x2="686" y2="460"/>
+      <line x1="265" y1="510" x2="687" y2="510"/>
+      <line x1="264" y1="560" x2="688" y2="560"/>
+      <line x1="263" y1="610" x2="689" y2="610"/>
+      <line x1="263" y1="660" x2="689" y2="660"/>
+      <line x1="263" y1="708" x2="689" y2="708"/>
+    </g>
+
+    <!-- Lower Beveled Front Lip of Gunmetal Skirt (y=708..730) -->
+    <path d="M 262 708 L 690 708 Q 690 730 662 730 L 290 730 Q 262 730 262 708 Z" fill="#2b2f36" opacity="0.9"/>
+    <line x1="263" y1="708" x2="689" y2="708" stroke="#7c8492" stroke-width="1" stroke-opacity="0.65"/>
+
+    <!-- 2. TALL PIANO-BLACK / DARK CHARCOAL FRONT PANEL BEZEL (Rule 3: Clean Uniform Bezel) -->
+    <rect x="282" y="86" width="388" height="620" rx="18" fill="url(#d8cPanelGrad)" stroke="#434852" stroke-width="1.6"/>
+    <!-- Inner Recessed Bezel Groove Line -->
+    <rect x="287" y="91" width="378" height="610" rx="14" fill="none" stroke="#101216" stroke-width="1.4"/>
+
+    <!-- 3. TALL VERTICAL 4.3" HIGH-RESOLUTION COLOR IPS LCD (220x460, 20 Staggered Rows) -->
+    <g id="lcd-screen" transform="translate(366, 124)" font-family="Inter, system-ui, sans-serif">
+      <!-- Recessed LCD Frame -->
+      <rect x="-3" y="-3" width="226" height="466" rx="3" fill="#0b0d10" stroke="#343942" stroke-width="1.2"/>
+      <!-- Snom Teal-Blue Active LCD Canvas -->
+      <rect x="0" y="0" width="220" height="460" fill="url(#d8cLcdBgGrad)"/>
+
+      <!-- 20 Alternating Left/Right Staggered Self-Labeling Rows (Row Height = 23px) -->
+      <g id="lcd-staggered-rows">
+          <!-- Row 1 (Left Key 1): Heidi MacMoran -->
+          <g id="lcd-row-1" transform="translate(0, 0)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <circle cx="9.8" cy="7.3" r="1.05" fill="#ffffff"/>
+            <circle cx="13.0" cy="7.3" r="1.05" fill="#ffffff"/>
+            <circle cx="16.2" cy="7.3" r="1.05" fill="#ffffff"/>
+            <circle cx="9.8" cy="10.1" r="1.05" fill="#ffffff"/>
+            <circle cx="13.0" cy="10.1" r="1.05" fill="#ffffff"/>
+            <circle cx="16.2" cy="10.1" r="1.05" fill="#ffffff"/>
+            <circle cx="9.8" cy="12.9" r="1.05" fill="#ffffff"/>
+            <circle cx="13.0" cy="12.9" r="1.05" fill="#ffffff"/>
+            <circle cx="16.2" cy="12.9" r="1.05" fill="#ffffff"/>
+            <circle cx="9.8" cy="15.7" r="1.05" fill="#ffffff"/>
+            <circle cx="13.0" cy="15.7" r="1.05" fill="#ffffff"/>
+            <circle cx="16.2" cy="15.7" r="1.05" fill="#ffffff"/>
+            <text x="26" y="10.5" fill="#ffffff" font-size="9.5" font-weight="600">Heidi MacMoran</text>
+            <text x="26" y="18.8" fill="#e0f2fe" font-size="6.8" font-weight="500">004930398330</text>
+          </g>
+          <!-- Row 2 (Right Key 11): Steve Fuller -->
+          <g id="lcd-row-2" transform="translate(0, 23)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <circle cx="203.8" cy="7.3" r="1.05" fill="#ffffff"/>
+            <circle cx="207.0" cy="7.3" r="1.05" fill="#ffffff"/>
+            <circle cx="210.2" cy="7.3" r="1.05" fill="#ffffff"/>
+            <circle cx="203.8" cy="10.1" r="1.05" fill="#ffffff"/>
+            <circle cx="207.0" cy="10.1" r="1.05" fill="#ffffff"/>
+            <circle cx="210.2" cy="10.1" r="1.05" fill="#ffffff"/>
+            <circle cx="203.8" cy="12.9" r="1.05" fill="#ffffff"/>
+            <circle cx="207.0" cy="12.9" r="1.05" fill="#ffffff"/>
+            <circle cx="210.2" cy="12.9" r="1.05" fill="#ffffff"/>
+            <circle cx="203.8" cy="15.7" r="1.05" fill="#ffffff"/>
+            <circle cx="207.0" cy="15.7" r="1.05" fill="#ffffff"/>
+            <circle cx="210.2" cy="15.7" r="1.05" fill="#ffffff"/>
+            <text x="194" y="10.5" fill="#ffffff" font-size="9.5" font-weight="600" text-anchor="end">Steve Fuller</text>
+            <text x="194" y="18.8" fill="#e0f2fe" font-size="6.8" font-weight="500" text-anchor="end">004930398331</text>
+          </g>
+          <!-- Row 3 (Left Key 2): Ext. 1020 -->
+          <g id="lcd-row-3" transform="translate(0, 46)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <g transform="translate(13.0, 11.5) rotate(-35)"><path d="M -4.5 -1.0 C -2.8 -3.4, 2.8 -3.4, 4.5 -1.0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/><rect x="-5.5" y="-1.3" width="2.3" height="2.4" rx="0.6" fill="#ffffff"/><rect x="3.2" y="-1.3" width="2.3" height="2.4" rx="0.6" fill="#ffffff"/></g>
+            <text x="26" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600">Ext. 1020</text>
+          </g>
+          <!-- Row 4 (Right Key 12): Ext. 1020 -->
+          <g id="lcd-row-4" transform="translate(0, 69)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <g transform="translate(207.0, 11.5) rotate(-35)"><path d="M -4.5 -1.0 C -2.8 -3.4, 2.8 -3.4, 4.5 -1.0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/><rect x="-5.5" y="-1.3" width="2.3" height="2.4" rx="0.6" fill="#ffffff"/><rect x="3.2" y="-1.3" width="2.3" height="2.4" rx="0.6" fill="#ffffff"/></g>
+            <text x="194" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600" text-anchor="end">Ext. 1020</text>
+          </g>
+          <!-- Row 5 (Left Key 3): Call Fwd Always (1020) -->
+          <g id="lcd-row-5" transform="translate(0, 92)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <path d="M 11.0 15.5 C 7.0 15.5, 7.0 9.5, 12.0 9.5 H 17.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/><polyline points="14.5,6.7 17.8,9.5 14.5,12.3" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="26" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600">Call Fwd Always (1020)</text>
+          </g>
+          <!-- Row 6 (Right Key 13): DND -->
+          <g id="lcd-row-6" transform="translate(0, 115)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <circle cx="207.0" cy="11.5" r="5.5" fill="none" stroke="#ef4444" stroke-width="1.4"/><line x1="203.8" y1="11.5" x2="210.2" y2="11.5" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/>
+            <text x="194" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600" text-anchor="end">DND</text>
+          </g>
+          <!-- Row 7 (Left Key 4): Voicemail -->
+          <g id="lcd-row-7" transform="translate(0, 138)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <circle cx="9.8" cy="11.5" r="2.3" fill="none" stroke="#ffffff" stroke-width="1.3"/><circle cx="16.2" cy="11.5" r="2.3" fill="none" stroke="#ffffff" stroke-width="1.3"/><line x1="9.8" y1="13.8" x2="16.2" y2="13.8" stroke="#ffffff" stroke-width="1.3"/>
+            <text x="26" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600">Voicemail</text>
+          </g>
+          <!-- Row 8 (Right Key 14): Main Hall -->
+          <g id="lcd-row-8" transform="translate(0, 161)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <polygon points="202.5,10.0 205.5,10.0 210.5,7.3 210.5,15.7 205.5,13.0 202.5,13.0" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linejoin="round"/><line x1="204.5" y1="13.3" x2="204.5" y2="16.0" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round"/>
+            <text x="194" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600" text-anchor="end">Main Hall</text>
+          </g>
+          <!-- Row 9 (Left Key 5): IT Support -->
+          <g id="lcd-row-9" transform="translate(0, 184)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <circle cx="11.8" cy="8.7" r="2.3" fill="none" stroke="#ffffff" stroke-width="1.3"/><path d="M 7.8 15.7 C 8.5 12.0, 15.1 12.0, 15.8 15.7" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round"/><path d="M 16.2 12.0 C 17.2 15.0, 18.8 15.7, 19.8 14.7" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round"/>
+            <text x="26" y="10.5" fill="#ffffff" font-size="9.5" font-weight="600">IT Support</text>
+            <text x="26" y="18.8" fill="#e0f2fe" font-size="6.8" font-weight="500">Idle</text>
+          </g>
+          <!-- Row 10 (Right Key 15): Operator -->
+          <g id="lcd-row-10" transform="translate(0, 207)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <circle cx="205.8" cy="8.7" r="2.3" fill="none" stroke="#ef4444" stroke-width="1.3"/><path d="M 201.8 15.7 C 202.5 12.0, 209.1 12.0, 209.8 15.7" fill="none" stroke="#ef4444" stroke-width="1.3" stroke-linecap="round"/><path d="M 210.2 12.0 C 211.2 15.0, 212.8 15.7, 213.8 14.7" fill="none" stroke="#ef4444" stroke-width="1.3" stroke-linecap="round"/>
+            <text x="194" y="10.5" fill="#ffffff" font-size="9.5" font-weight="600" text-anchor="end">Operator</text>
+            <text x="194" y="18.8" fill="#e0f2fe" font-size="6.8" font-weight="500" text-anchor="end">On a call</text>
+          </g>
+          <!-- Row 11 (Left Key 6): Sales team -->
+          <g id="lcd-row-11" transform="translate(0, 230)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <g transform="translate(12.0, 12.5) rotate(-35)"><path d="M -4.2 -1.0 C -2.5 -3.2, 2.5 -3.2, 4.2 -1.0" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/><rect x="-5.2" y="-1.3" width="2.2" height="2.3" rx="0.5" fill="#ef4444"/><rect x="3.0" y="-1.3" width="2.2" height="2.3" rx="0.5" fill="#ef4444"/></g><path d="M 14.5 7.3 A 3.5 3.5 0 0 1 18.2 11.0" fill="none" stroke="#ef4444" stroke-width="1.2" stroke-linecap="round"/>
+            <text x="26" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600">Sales team</text>
+          </g>
+          <!-- Row 12 (Right Key 16): Sales team -->
+          <g id="lcd-row-12" transform="translate(0, 253)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <g transform="translate(205.5, 12.5) rotate(-35)"><path d="M -4.2 -1.0 C -2.5 -3.2, 2.5 -3.2, 4.2 -1.0" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linecap="round"/><rect x="-5.2" y="-1.3" width="2.2" height="2.3" rx="0.5" fill="#ef4444"/><rect x="3.0" y="-1.3" width="2.2" height="2.3" rx="0.5" fill="#ef4444"/></g><line x1="209.8" y1="7.0" x2="209.8" y2="10.7" stroke="#ef4444" stroke-width="1.3" stroke-linecap="round"/><line x1="212.2" y1="7.0" x2="212.2" y2="10.7" stroke="#ef4444" stroke-width="1.3" stroke-linecap="round"/>
+            <text x="194" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600" text-anchor="end">Sales team</text>
+          </g>
+          <!-- Row 13 (Left Key 7): Missed Calls -->
+          <g id="lcd-row-13" transform="translate(0, 276)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <polyline points="8.2,8.0 12.5,11.7 16.8,8.0" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M 8.2 15.0 C 10.5 12.7, 15.5 12.7, 17.8 15.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+            <text x="26" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600">Missed Calls</text>
+          </g>
+          <!-- Row 14 (Right Key 17): Dialed Calls -->
+          <g id="lcd-row-14" transform="translate(0, 299)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <g transform="translate(206.0, 12.5) rotate(-35)"><path d="M -4.2 -1.0 C -2.5 -3.2, 2.5 -3.2, 4.2 -1.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/><rect x="-5.2" y="-1.3" width="2.1" height="2.2" rx="0.5" fill="#ffffff"/><rect x="3.0" y="-1.3" width="2.1" height="2.2" rx="0.5" fill="#ffffff"/></g><polyline points="208.2,7.3 211.8,7.3 211.8,10.9" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="194" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600" text-anchor="end">Dialed Calls</text>
+          </g>
+          <!-- Row 15 (Left Key 8): Received Calls -->
+          <g id="lcd-row-15" transform="translate(0, 322)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <g transform="translate(12.0, 12.5) rotate(-35)"><path d="M -4.2 -1.0 C -2.5 -3.2, 2.5 -3.2, 4.2 -1.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/><rect x="-5.2" y="-1.3" width="2.1" height="2.2" rx="0.5" fill="#ffffff"/><rect x="3.0" y="-1.3" width="2.1" height="2.2" rx="0.5" fill="#ffffff"/></g><polyline points="17.5,7.3 14.2,10.5 17.5,10.5" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="26" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600">Received Calls</text>
+          </g>
+          <!-- Row 16 (Right Key 18): Settings -->
+          <g id="lcd-row-16" transform="translate(0, 345)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <circle cx="207.0" cy="11.5" r="2.4" fill="none" stroke="#ffffff" stroke-width="1.4"/><circle cx="207.0" cy="11.5" r="4.6" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-dasharray="2.1 2.0"/>
+            <text x="194" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600" text-anchor="end">Settings</text>
+          </g>
+          <!-- Row 17 (Left Key 9): Silent Mode -->
+          <g id="lcd-row-17" transform="translate(0, 368)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <path d="M 13.0 6.7 C 10.2 6.7, 9.2 10.0, 8.5 13.7 H 17.5 C 16.8 10.0, 15.8 6.7, 13.0 6.7 Z" fill="#ffffff"/><circle cx="13.0" cy="15.5" r="1.3" fill="#ffffff"/>
+            <text x="26" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600">Silent Mode</text>
+          </g>
+          <!-- Row 18 (Right Key 19): Transfer -->
+          <g id="lcd-row-18" transform="translate(0, 391)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <g transform="translate(205.5, 12.5) rotate(-35)"><path d="M -4.2 -1.0 C -2.5 -3.2, 2.5 -3.2, 4.2 -1.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/><rect x="-5.2" y="-1.3" width="2.1" height="2.2" rx="0.5" fill="#ffffff"/><rect x="3.0" y="-1.3" width="2.1" height="2.2" rx="0.5" fill="#ffffff"/></g><line x1="207.8" y1="9.0" x2="212.2" y2="9.0" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round"/><polyline points="210.4,7.3 212.4,9.0 210.4,10.7" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="194" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600" text-anchor="end">Transfer</text>
+          </g>
+          <!-- Row 19 (Left Key 10): Notifications -->
+          <g id="lcd-row-19" transform="translate(0, 414)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.14"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <rect x="8.0" y="7.3" width="10.0" height="7.6" rx="1.5" fill="none" stroke="#ffffff" stroke-width="1.3"/><line x1="13.0" y1="9.7" x2="13.0" y2="12.9" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round"/>
+            <text x="26" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600">Notifications</text>
+          </g>
+          <!-- Row 20 (Right Key 20): Conference -->
+          <g id="lcd-row-20" transform="translate(0, 437)">
+            <rect x="0" y="0" width="220" height="23" fill="#ffffff" fill-opacity="0.06"/>
+            <line x1="0" y1="23" x2="220" y2="23" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+            <circle cx="207.0" cy="7.9" r="1.5" fill="#ffffff"/><circle cx="202.8" cy="14.7" r="1.5" fill="#ffffff"/><circle cx="211.2" cy="14.7" r="1.5" fill="#ffffff"/><path d="M 207.0 9.3 L 202.8 14.7 H 211.2 Z" fill="none" stroke="#ffffff" stroke-width="1.1"/>
+            <text x="194" y="14.8" fill="#ffffff" font-size="9.8" font-weight="600" text-anchor="end">Conference</text>
+          </g>
+      </g>
+    </g>
+
+    <!-- 4. 20 STAGGERED MULTICOLOR LED PILL KEYS (10 Left Odd Rows, 10 Right Even Rows) -->
+    <g id="bezel-expansion-keys">
+      <!-- Physical Key 1 (Left Row 1, center y=135.5) -->
+      <g id="physical-key-1" data-key-index="1" transform="translate(304, 127)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 2 (Left Row 3, center y=181.5) -->
+      <g id="physical-key-2" data-key-index="2" transform="translate(304, 173)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 3 (Left Row 5, center y=227.5) -->
+      <g id="physical-key-3" data-key-index="3" transform="translate(304, 219)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 4 (Left Row 7, center y=273.5) -->
+      <g id="physical-key-4" data-key-index="4" transform="translate(304, 265)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 5 (Left Row 9, center y=319.5) -->
+      <g id="physical-key-5" data-key-index="5" transform="translate(304, 311)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 6 (Left Row 11, center y=365.5) -->
+      <g id="physical-key-6" data-key-index="6" transform="translate(304, 357)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 7 (Left Row 13, center y=411.5) -->
+      <g id="physical-key-7" data-key-index="7" transform="translate(304, 403)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 8 (Left Row 15, center y=457.5) -->
+      <g id="physical-key-8" data-key-index="8" transform="translate(304, 449)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 9 (Left Row 17, center y=503.5) -->
+      <g id="physical-key-9" data-key-index="9" transform="translate(304, 495)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 10 (Left Row 19, center y=549.5) -->
+      <g id="physical-key-10" data-key-index="10" transform="translate(304, 541)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 11 (Right Row 2, center y=158.5) -->
+      <g id="physical-key-11" data-key-index="11" transform="translate(608, 150)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 12 (Right Row 4, center y=204.5) -->
+      <g id="physical-key-12" data-key-index="12" transform="translate(608, 196)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 13 (Right Row 6, center y=250.5) -->
+      <g id="physical-key-13" data-key-index="13" transform="translate(608, 242)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 14 (Right Row 8, center y=296.5) -->
+      <g id="physical-key-14" data-key-index="14" transform="translate(608, 288)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 15 (Right Row 10, center y=342.5) -->
+      <g id="physical-key-15" data-key-index="15" transform="translate(608, 334)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 16 (Right Row 12, center y=388.5) -->
+      <g id="physical-key-16" data-key-index="16" transform="translate(608, 380)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 17 (Right Row 14, center y=434.5) -->
+      <g id="physical-key-17" data-key-index="17" transform="translate(608, 426)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 18 (Right Row 16, center y=480.5) -->
+      <g id="physical-key-18" data-key-index="18" transform="translate(608, 472)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 19 (Right Row 18, center y=526.5) -->
+      <g id="physical-key-19" data-key-index="19" transform="translate(608, 518)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+      <!-- Physical Key 20 (Right Row 20, center y=572.5) -->
+      <g id="physical-key-20" data-key-index="20" transform="translate(608, 564)" cursor="pointer">
+        <rect x="-2" y="-2" width="44" height="21" rx="8" fill="#101215" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="40" height="17" rx="6.5" fill="url(#d8cKeyGrad)" stroke="#4a505c" stroke-width="0.8"/>
+        <rect x="10" y="6.2" width="20" height="4.6" rx="2.3" fill="#e2e8f0" filter="url(#d8cLedGlow)"/>
+      </g>
+    </g>
+
+    <!-- 5. 3 PAGE KEYS BELOW LCD ON BLACK BEZEL (1, 2, 3) -->
+    <g id="page-keys" transform="translate(384, 632)" font-family="Inter, system-ui, sans-serif">
+      <g id="page-key-1" data-page-index="1" transform="translate(0, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="48" height="28" rx="8" fill="#0f1115" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="44" height="24" rx="6.5" fill="url(#d8cPageKeyGrad)" stroke="#585f6d" stroke-width="0.8"/>
+        <text x="22" y="16" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="middle">1</text>
+      </g>
+      <g id="page-key-2" data-page-index="2" transform="translate(70, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="48" height="28" rx="8" fill="#0f1115" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="44" height="24" rx="6.5" fill="url(#d8cPageKeyGrad)" stroke="#585f6d" stroke-width="0.8"/>
+        <text x="22" y="16" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="middle">2</text>
+      </g>
+      <g id="page-key-3" data-page-index="3" transform="translate(140, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="48" height="28" rx="8" fill="#0f1115" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="0" y="0" width="44" height="24" rx="6.5" fill="url(#d8cPageKeyGrad)" stroke="#585f6d" stroke-width="0.8"/>
+        <text x="22" y="16" fill="#f8fafc" font-size="12.5" font-weight="600" text-anchor="middle">3</text>
+      </g>
+    </g>
+
+  </g>
+</svg>

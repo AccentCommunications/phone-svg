@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PhoneBook>
+{% for c in contacts %}
+  <Contact>
+    <Name>{{ c.name }}</Name>
+    <Phone>
+      <phonenumber>{{ c.number }}</phonenumber>
+      <accountcode>1</accountcode>
+    </Phone>
+  </Contact>
+{% endfor %}
+</PhoneBook>

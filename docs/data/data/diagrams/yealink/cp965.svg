@@ -1,0 +1,425 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="cp965-title cp965-desc">
+  <title id="cp965-title">Yealink CP965 Flagship 5-Inch Touch HD IP Conference Phone</title>
+  <desc id="cp965-desc">Hardware-accurate vector diagram of the Yealink CP965 Flagship HD IP Conference Phone featuring its symmetrical 3-arm Y-shaped star silhouette wrapped in dark charcoal woven acoustic fabric mesh with a sculpted gunmetal perimeter bezel, 12-microphone array with arm-tip acoustic slots, 3 capacitive touch-mute microphone buttons on the arms, and a bottom-center glossy black 5.0-inch (720x1280) portrait capacitive multi-touch display showing the Yealink CP965 dark-blue home screen (23:59 clock, Call, Bluetooth, History, Directory circular launcher buttons, softkeys, and bottom capacitive Volume Down, Home, and Volume Up touch controls).</desc>
+
+  <defs>
+    <!-- Dark Gunmetal Perimeter Chassis Frame Gradients -->
+    <linearGradient id="cp965GunmetalFrame" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#3c424d"/>
+      <stop offset="35%" stop-color="#2b3039"/>
+      <stop offset="70%" stop-color="#1f232a"/>
+      <stop offset="100%" stop-color="#14171c"/>
+    </linearGradient>
+
+    <linearGradient id="cp965FlankUnderArch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#323741"/>
+      <stop offset="50%" stop-color="#22262e"/>
+      <stop offset="100%" stop-color="#12151a"/>
+    </linearGradient>
+
+    <!-- Dark Charcoal Woven Acoustic Fabric Deck Gradients -->
+    <radialGradient id="cp965FabricDeck" cx="50%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#353944"/>
+      <stop offset="38%" stop-color="#272a33"/>
+      <stop offset="78%" stop-color="#1c1f26"/>
+      <stop offset="100%" stop-color="#14161b"/>
+    </radialGradient>
+
+    <linearGradient id="cp965LeftFacetShade" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <linearGradient id="cp965RightFacetShade" x1="100%" y1="0%" x2="0%" y2="80%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <!-- Fine Woven Acoustic Fabric Mesh Pattern -->
+    <pattern id="cp965WovenFabric" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="none"/>
+      <circle cx="1.5" cy="1.5" r="0.95" fill="#0d0f13" opacity="0.72"/>
+      <circle cx="4.5" cy="4.5" r="0.95" fill="#0d0f13" opacity="0.72"/>
+      <circle cx="4.5" cy="1.5" r="0.7" fill="#3e4452" opacity="0.35"/>
+      <circle cx="1.5" cy="4.5" r="0.7" fill="#3e4452" opacity="0.35"/>
+      <path d="M 0 3 H 6 M 3 0 V 6" stroke="#12141a" stroke-width="0.45" opacity="0.5"/>
+    </pattern>
+
+    <!-- Glossy Piano-Black 5" Multi-Touch Display Bezel (Zero Diagonal Glare Polygons) -->
+    <linearGradient id="cp965GlassBezel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#181b22"/>
+      <stop offset="50%" stop-color="#0d0f14"/>
+      <stop offset="100%" stop-color="#060709"/>
+    </linearGradient>
+
+    <!-- Authentic CP965 Deep Navy/Sapphire Acoustic Wave Wallpaper -->
+    <linearGradient id="cp965LcdBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="45%" stop-color="#0c1c38"/>
+      <stop offset="75%" stop-color="#123163"/>
+      <stop offset="100%" stop-color="#071124"/>
+    </linearGradient>
+
+    <radialGradient id="cp965WaveGlow" cx="78%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#070d19" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Capacitive Touch-Mute Button Gradient -->
+    <radialGradient id="cp965MutePadGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#252932"/>
+      <stop offset="75%" stop-color="#181b22"/>
+      <stop offset="100%" stop-color="#0e1015"/>
+    </radialGradient>
+
+    <!-- Drop Shadows & Subtle Glows -->
+    <filter id="cp965ChassisShadow" x="-12%" y="-10%" width="124%" height="126%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="cp965MuteGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- YEALINK CP965 FLAGSHIP 3-ARM Y-STAR ACOUSTIC FABRIC CONFERENCE PHONE    -->
+  <!-- ======================================================================= -->
+  <g filter="url(#cp965ChassisShadow)">
+
+    <!-- 1. SCULPTED GUNMETAL LOWER FLANK SKIRTS & OUTER 3-ARM Y-STAR CHASSIS -->
+    <!-- Left Curved Under-Arch Flank (Tucked seamlessly under left arm inner curve) -->
+    <path d="M 118 196
+             L 124 218
+             C 228 254, 314 312, 356 404
+             L 380 392
+             L 330 240
+             Z"
+          fill="url(#cp965FlankUnderArch)" stroke="#14171d" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Right Curved Under-Arch Flank (Tucked seamlessly under right arm inner curve) -->
+    <path d="M 802 196
+             L 796 218
+             C 692 254, 606 312, 564 404
+             L 540 392
+             L 590 240
+             Z"
+          fill="url(#cp965FlankUnderArch)" stroke="#14171d" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Main 3-Arm Y-Shaped Star Outer Gunmetal Bezel Frame -->
+    <path d="M 460 146
+             C 492 146, 526 136, 560 116
+             L 702 36
+             Q 718 27, 728 44
+             L 804 176
+             Q 814 193, 796 203
+             L 624 302
+             C 584 325, 564 362, 564 412
+             L 564 774
+             Q 564 798, 540 798
+             L 380 798
+             Q 356 798, 356 774
+             L 356 412
+             C 356 362, 336 325, 296 302
+             L 124 203
+             Q 106 193, 116 176
+             L 192 44
+             Q 202 27, 218 36
+             L 360 116
+             C 394 136, 428 146, 460 146
+             Z"
+          fill="url(#cp965GunmetalFrame)" stroke="#47505e" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Subtle Rim Specular Highlight Around Outer Gunmetal Frame -->
+    <path d="M 460 150
+             C 492 150, 526 140, 561 120
+             L 702 40
+             Q 716 32, 724 47
+             L 799 177
+             Q 807 191, 792 200
+             L 621 299
+             C 580 323, 560 361, 560 412
+             L 560 773
+             Q 560 794, 539 794
+             L 381 794
+             Q 360 794, 360 773
+             L 360 412
+             C 360 361, 340 323, 299 299
+             L 128 200
+             Q 113 191, 121 177
+             L 196 47
+             Q 204 32, 218 40
+             L 359 120
+             C 394 140, 428 150, 460 150
+             Z"
+          fill="none" stroke="#94a3b8" stroke-opacity="0.28" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- 2. SEAMLESS WOVEN ACOUSTIC FABRIC 3-ARM STAR UPPER DECK               -->
+    <!-- ===================================================================== -->
+    <g id="acoustic-fabric-deck">
+      <!-- Continuous Charcoal Acoustic Mesh Surface Spanning All 3 Arms -->
+      <path id="fabric-contour"
+            d="M 460 154
+               C 492 154, 527 144, 562 124
+               L 701 45
+               Q 714 38, 721 51
+               L 794 177
+               Q 801 190, 788 197
+               L 617 296
+               C 576 320, 556 359, 556 410
+               L 556 436
+               L 364 436
+               L 364 410
+               C 364 359, 344 320, 303 296
+               L 132 197
+               Q 119 190, 126 177
+               L 199 51
+               Q 206 38, 219 45
+               L 358 124
+               C 393 144, 428 154, 460 154
+               Z"
+            fill="url(#cp965FabricDeck)" stroke="#111318" stroke-width="1.5"/>
+
+      <!-- Woven Acoustic Fabric Texture Overlay -->
+      <path d="M 460 154
+               C 492 154, 527 144, 562 124
+               L 701 45
+               Q 714 38, 721 51
+               L 794 177
+               Q 801 190, 788 197
+               L 617 296
+               C 576 320, 556 359, 556 410
+               L 556 436
+               L 364 436
+               L 364 410
+               C 364 359, 344 320, 303 296
+               L 132 197
+               Q 119 190, 126 177
+               L 199 51
+               Q 206 38, 219 45
+               L 358 124
+               C 393 144, 428 154, 460 154
+               Z"
+            fill="url(#cp965WovenFabric)"/>
+
+      <!-- Subtle 3-Way Sculpted Pyramid Ridge Lines Meeting at Center Apex (460, 268) -->
+      <!-- Left Facet Subtle Shading -->
+      <path d="M 460 268 L 460 154 C 428 154, 393 144, 358 124 L 219 45 Q 206 38, 199 51 L 162 114 L 460 268 Z"
+            fill="url(#cp965LeftFacetShade)"/>
+      <!-- Right Facet Subtle Shading -->
+      <path d="M 460 268 L 460 154 C 492 154, 527 144, 562 124 L 701 45 Q 714 38, 721 51 L 758 114 L 460 268 Z"
+            fill="url(#cp965RightFacetShade)"/>
+
+      <!-- Soft Architectural Contour Ridges from Center Apex (460, 268) to the 3 Arms -->
+      <line x1="460" y1="268" x2="460" y2="154" stroke="#475060" stroke-width="1.2" stroke-opacity="0.28"/>
+      <line x1="460" y1="268" x2="162" y2="114" stroke="#475060" stroke-width="1.4" stroke-opacity="0.32"/>
+      <line x1="460" y1="268" x2="758" y2="114" stroke="#475060" stroke-width="1.4" stroke-opacity="0.25"/>
+      <line x1="460" y1="268" x2="460" y2="434" stroke="#475060" stroke-width="1.5" stroke-opacity="0.22"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 3. ARM-TIP MICROPHONE PINHOLES & 3 CAPACITIVE TOUCH-MUTE BUTTONS      -->
+    <!-- ===================================================================== -->
+    <!-- Left Arm Tip Microphone Acoustic Pinhole Slots on Perimeter Rim -->
+    <g transform="translate(158, 114) rotate(-60)">
+      <rect x="-36" y="-4" width="8" height="3" rx="1.5" fill="#090b0e" stroke="#475569" stroke-width="0.6"/>
+      <rect x="28" y="-4" width="8" height="3" rx="1.5" fill="#090b0e" stroke="#475569" stroke-width="0.6"/>
+    </g>
+
+    <!-- Right Arm Tip Microphone Acoustic Pinhole Slots on Perimeter Rim -->
+    <g transform="translate(762, 114) rotate(60)">
+      <rect x="-36" y="-4" width="8" height="3" rx="1.5" fill="#090b0e" stroke="#475569" stroke-width="0.6"/>
+      <rect x="28" y="-4" width="8" height="3" rx="1.5" fill="#090b0e" stroke="#475569" stroke-width="0.6"/>
+    </g>
+
+    <!-- Upper-Left Arm Capacitive Touch-Mute Key (Integrated into Acoustic Fabric) -->
+    <g id="touch-mute-left" transform="translate(226, 152) rotate(-60)" cursor="pointer">
+      <circle cx="0" cy="0" r="19" fill="url(#cp965MutePadGrad)" stroke="#383e4c" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="15.5" fill="none" stroke="#64748b" stroke-width="0.9" stroke-opacity="0.55"/>
+      <!-- Crisp Microphone-Slash Icon -->
+      <g stroke="#cbd5e1" stroke-width="1.5" fill="none" stroke-linecap="round" filter="url(#cp965MuteGlow)">
+        <rect x="-2.2" y="-7" width="4.4" height="8" rx="2.2"/>
+        <path d="M -5 -1 A 5 5 0 0 0 5 -1 M 0 4 V 7 M -3.2 7 H 3.2"/>
+        <line x1="-6" y1="5.5" x2="6" y2="-5.5" stroke="#ef4444" stroke-width="1.6"/>
+      </g>
+    </g>
+
+    <!-- Upper-Right Arm Capacitive Touch-Mute Key (Integrated into Acoustic Fabric) -->
+    <g id="touch-mute-right" transform="translate(694, 152) rotate(60)" cursor="pointer">
+      <circle cx="0" cy="0" r="19" fill="url(#cp965MutePadGrad)" stroke="#383e4c" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="15.5" fill="none" stroke="#64748b" stroke-width="0.9" stroke-opacity="0.55"/>
+      <!-- Crisp Microphone-Slash Icon -->
+      <g stroke="#cbd5e1" stroke-width="1.5" fill="none" stroke-linecap="round" filter="url(#cp965MuteGlow)">
+        <rect x="-2.2" y="-7" width="4.4" height="8" rx="2.2"/>
+        <path d="M -5 -1 A 5 5 0 0 0 5 -1 M 0 4 V 7 M -3.2 7 H 3.2"/>
+        <line x1="-6" y1="5.5" x2="6" y2="-5.5" stroke="#ef4444" stroke-width="1.6"/>
+      </g>
+    </g>
+
+    <!-- Top-Center / Rear Capacitive Touch-Mute Key Near Upper Apex -->
+    <g id="touch-mute-center" transform="translate(460, 198)" cursor="pointer">
+      <circle cx="0" cy="0" r="17" fill="url(#cp965MutePadGrad)" stroke="#383e4c" stroke-width="1.1"/>
+      <circle cx="0" cy="0" r="13.8" fill="none" stroke="#64748b" stroke-width="0.8" stroke-opacity="0.5"/>
+      <g stroke="#cbd5e1" stroke-width="1.4" fill="none" stroke-linecap="round" filter="url(#cp965MuteGlow)">
+        <rect x="-2" y="-6.2" width="4" height="7.2" rx="2"/>
+        <path d="M -4.5 -1 A 4.5 4.5 0 0 0 4.5 -1 M 0 3.5 V 6.2 M -2.8 6.2 H 2.8"/>
+        <line x1="-5.2" y1="4.8" x2="5.2" y2="-4.8" stroke="#ef4444" stroke-width="1.5"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 4. BOTTOM-CENTER ARM: GLOSSY BLACK 5.0" (720x1280) TOUCHSCREEN MODULE -->
+    <!--    (Rule 3: Clean Uniform Display Bezel — Zero Diagonal Glare)        -->
+    <!-- ===================================================================== -->
+    <g id="bottom-display-arm">
+      <!-- Outer Glossy Black Glass Bezel (x=362..558, y=432..790) -->
+      <path d="M 364 432
+               L 556 432
+               L 558 770
+               Q 558 790, 538 790
+               L 382 790
+               Q 362 790, 362 770
+               Z"
+            fill="url(#cp965GlassBezel)" stroke="#2e3440" stroke-width="1.5"/>
+
+      <!-- Top Transition Seam Between Acoustic Fabric Deck & Glass Bezel -->
+      <line x1="364" y1="432" x2="556" y2="432" stroke="#090b0f" stroke-width="2"/>
+      <line x1="364" y1="433.5" x2="556" y2="433.5" stroke="#475569" stroke-width="0.8" stroke-opacity="0.5"/>
+
+      <!-- Crisp White Yealink Wordmark Centered Above LCD (Matches Reference Photo) -->
+      <text x="460" y="454" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="middle" letter-spacing="0.5">Yealink</text>
+
+      <!-- Active 5.0-Inch Portrait Capacitive Touchscreen (x=378..542, y=464..742, 164x278) -->
+      <g id="lcd-screen" transform="translate(378, 464)">
+        <!-- LCD Panel Background -->
+        <rect x="0" y="0" width="164" height="278" rx="3" fill="url(#cp965LcdBg)" stroke="#1e293b" stroke-width="1"/>
+        <rect x="0" y="0" width="164" height="278" rx="3" fill="url(#cp965WaveGlow)"/>
+
+        <!-- Subtle Concentric Acoustic Wave Ribbons on Right Side of Wallpaper (Matches CP965 UI) -->
+        <g fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1.1">
+          <path d="M 164 38 C 110 74, 102 156, 164 214"/>
+          <path d="M 164 52 C 118 84, 112 152, 164 200"/>
+          <path d="M 164 66 C 126 94, 122 148, 164 186"/>
+          <path d="M 164 80 C 134 104, 132 144, 164 172"/>
+        </g>
+
+        <!-- Top Status Bar (y=0..18) -->
+        <g id="status-bar" transform="translate(8, 5)">
+          <!-- Left: Green Registered Account Badge -->
+          <circle cx="5" cy="5.5" r="3.5" fill="#22c55e"/>
+          <circle cx="5" cy="4.2" r="1.2" fill="#ffffff"/>
+          <path d="M 2.8 7.8 C 2.8 6.2, 7.2 6.2, 7.2 7.8" fill="#ffffff"/>
+          <text x="12" y="8" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="6.8" font-weight="600">6055</text>
+
+          <!-- Right: Green Status Indicator + 23:59 Mini Clock -->
+          <rect x="116" y="2.5" width="9" height="5.5" rx="1" fill="#22c55e"/>
+          <text x="148" y="8" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="6.8" font-weight="600" text-anchor="end">23:59</text>
+        </g>
+
+        <!-- Main Digital Clock & Date Header (23:59 / Tuesday, March 3) -->
+        <text x="82" y="56" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="31" font-weight="300" text-anchor="middle" letter-spacing="1">23:59</text>
+        <text x="82" y="70" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="500" text-anchor="middle" letter-spacing="0.2">Tuesday, March 3</text>
+
+        <!-- =============================================================== -->
+        <!-- 4 CIRCULAR TRANSLUCENT LAUNCHER BUTTONS (2x2 GRID)              -->
+        <!-- Top Row: Call (Green Handset), Bluetooth (Cyan Rune)            -->
+        <!-- Bottom Row: History (Purple Clock), Directory (Gold Contact)    -->
+        <!-- =============================================================== -->
+        <!-- 1. Top-Left: Call Launcher Button -->
+        <g id="btn-call" transform="translate(47, 126)" cursor="pointer">
+          <circle cx="0" cy="0" r="22" fill="#1e3a5f" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <circle cx="0" cy="0" r="18" fill="#0f2942" fill-opacity="0.5"/>
+          <!-- Rule 5: Recognizable Green Off-Hook Handset Receiver Icon -->
+          <g transform="rotate(-38)">
+            <path d="M -6.5 1.5 C -4.5 -3.8, 4.5 -3.8, 6.5 1.5" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round"/>
+            <rect x="-8.2" y="0.4" width="3.8" height="4.2" rx="1.1" fill="#34d399"/>
+            <rect x="4.4" y="0.4" width="3.8" height="4.2" rx="1.1" fill="#34d399"/>
+          </g>
+          <text x="0" y="33" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7.8" font-weight="600" text-anchor="middle">Call</text>
+        </g>
+
+        <!-- 2. Top-Right: Bluetooth Launcher Button -->
+        <g id="btn-bluetooth" transform="translate(117, 126)" cursor="pointer">
+          <circle cx="0" cy="0" r="22" fill="#1e3a5f" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <circle cx="0" cy="0" r="18" fill="#0f2942" fill-opacity="0.5"/>
+          <!-- Crisp Cyan Bluetooth Rune Icon -->
+          <polyline points="-4,-5 4,4 0,8.5 0,-8.5 4,-4 -4,5" fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="0" y="33" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7.8" font-weight="600" text-anchor="middle">Bluetooth</text>
+        </g>
+
+        <!-- 3. Bottom-Left: History Launcher Button -->
+        <g id="btn-history" transform="translate(47, 194)" cursor="pointer">
+          <circle cx="0" cy="0" r="22" fill="#252447" fill-opacity="0.7" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1"/>
+          <circle cx="0" cy="0" r="18" fill="#181732" fill-opacity="0.55"/>
+          <!-- History Clock + Counter-Clockwise Arrow Icon -->
+          <path d="M -7 -2.5 A 7.5 7.5 0 1 1 -5.2 5.2" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round"/>
+          <polyline points="-8.5,-0.5 -7,-3.5 -4,-1.5" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <polyline points="0,-4 0,0.5 3.2,2.2" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="0" y="33" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7.8" font-weight="600" text-anchor="middle">History</text>
+        </g>
+
+        <!-- 4. Bottom-Right: Directory Launcher Button -->
+        <g id="btn-directory" transform="translate(117, 194)" cursor="pointer">
+          <circle cx="0" cy="0" r="22" fill="#362f28" fill-opacity="0.7" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1"/>
+          <circle cx="0" cy="0" r="18" fill="#241f1a" fill-opacity="0.55"/>
+          <!-- Warm Gold Contact / Person Silhouette Icon -->
+          <circle cx="0" cy="-3" r="3.6" fill="none" stroke="#fbbf24" stroke-width="1.6"/>
+          <path d="M -6.5 6.8 C -6.5 2.2, 6.5 2.2, 6.5 6.8" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round"/>
+          <text x="0" y="33" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7.8" font-weight="600" text-anchor="middle">Directory</text>
+        </g>
+
+        <!-- Bottom-Left & Bottom-Right Soft Pill Badges Inside Screen (DND & More) -->
+        <g id="screen-bottom-pills" transform="translate(0, 248)" font-family="Inter, system-ui, sans-serif" font-size="6.8" font-weight="600" fill="#cbd5e1">
+          <!-- Left Pill: DND -->
+          <g transform="translate(14, 0)" cursor="pointer">
+            <rect x="0" y="0" width="38" height="14" rx="7" fill="#1e293b" fill-opacity="0.85" stroke="#475569" stroke-width="0.7"/>
+            <circle cx="8" cy="7" r="3" fill="none" stroke="#94a3b8" stroke-width="1"/>
+            <line x1="6.2" y1="7" x2="9.8" y2="7" stroke="#94a3b8" stroke-width="1"/>
+            <text x="23" y="9.5" text-anchor="middle">DND</text>
+          </g>
+          <!-- Right Pill: More / Settings -->
+          <g transform="translate(112, 0)" cursor="pointer">
+            <rect x="0" y="0" width="38" height="14" rx="7" fill="#1e293b" fill-opacity="0.85" stroke="#475569" stroke-width="0.7"/>
+            <circle cx="13" cy="7" r="1.2" fill="#cbd5e1"/>
+            <circle cx="19" cy="7" r="1.2" fill="#cbd5e1"/>
+            <circle cx="25" cy="7" r="1.2" fill="#cbd5e1"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 5. CAPACITIVE TOUCH CONTROL BAR ON LOWER BLACK GLASS CHIN         -->
+      <!--    Left: Volume Down (Speaker -) | Center: Home Circle | Right: + -->
+      <!-- ================================================================= -->
+      <g id="capacitive-touch-chin" transform="translate(378, 764)">
+        <!-- Left: Volume Down (Speaker Cone + Minus) -->
+        <g id="btn-vol-down" transform="translate(26, 0)" cursor="pointer">
+          <polygon points="-7,-2.8 -4,-2.8 0,-6.2 0,6.2 -4,2.8 -7,2.8" fill="#e2e8f0"/>
+          <line x1="2.8" y1="0" x2="7.5" y2="0" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+
+        <!-- Center: Android Home Circle Key -->
+        <g id="btn-home" transform="translate(82, 0)" cursor="pointer">
+          <circle cx="0" cy="0" r="6.2" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>
+        </g>
+
+        <!-- Right: Volume Up (Speaker Cone + Plus) -->
+        <g id="btn-vol-up" transform="translate(138, 0)" cursor="pointer">
+          <polygon points="-7.5,-2.8 -4.5,-2.8 -0.5,-6.2 -0.5,6.2 -4.5,2.8 -7.5,2.8" fill="#e2e8f0"/>
+          <line x1="2.2" y1="0" x2="7.2" y2="0" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="4.7" y1="-2.5" x2="4.7" y2="2.5" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- Bottom Bezel Edge Microphone Pinhole -->
+      <rect x="455" y="784" width="10" height="3" rx="1.5" fill="#050608" stroke="#334155" stroke-width="0.6"/>
+    </g>
+
+  </g>
+</svg>

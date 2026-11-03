@@ -1,0 +1,498 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="gbx20-title gbx20-desc">
+  <title id="gbx20-title">Grandstream GBX20 Extension Module</title>
+  <desc id="gbx20-desc">Front-view hardware vector diagram of the Grandstream GBX20 Extension Module featuring a sleek two-tone vertical chassis with an upper satin-black display bezel, horizontal brushed-silver trim bar, lower gunmetal-grey deck, 4.3-inch (272x480) color LCD showing 20 contact/BLF rows and a 2-page indicator bar, 20 dual-color LED programmable keys (10 left, 10 right) with horizontal-entry bezel pointers aligned to each LCD row midpoint, and 2 lower rectangular page navigation keys.</desc>
+
+  <defs>
+    <!-- Outer Gunmetal Metallic Frame Gradient -->
+    <linearGradient id="gbxOuterFrameGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b9098"/>
+      <stop offset="50%" stop-color="#70757d"/>
+      <stop offset="100%" stop-color="#585c63"/>
+    </linearGradient>
+
+    <!-- Clean Uniform Upper Satin-Black Display Faceplate Gradient (Zero Studio Glare Polygons or 8-bit Banding) -->
+    <linearGradient id="gbxUpperBezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13161a"/>
+      <stop offset="100%" stop-color="#111317"/>
+    </linearGradient>
+
+    <!-- Brushed-Silver Horizontal Divider Trim Bar -->
+    <linearGradient id="gbxSilverTrimGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="22%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="78%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+
+    <!-- Clean Uniform Lower Gunmetal-Grey Deck Gradient -->
+    <linearGradient id="gbxLowerDeckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c8087"/>
+      <stop offset="55%" stop-color="#6c7077"/>
+      <stop offset="100%" stop-color="#5c6066"/>
+    </linearGradient>
+
+    <!-- Programmable Pill Key Vertical Gradient -->
+    <linearGradient id="gbxPillKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#767a82"/>
+      <stop offset="50%" stop-color="#61656c"/>
+      <stop offset="100%" stop-color="#4d5057"/>
+    </linearGradient>
+
+    <!-- Lower Rectangular Page Key Cap Gradient -->
+    <linearGradient id="gbxPageKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#878b93"/>
+      <stop offset="45%" stop-color="#696d74"/>
+      <stop offset="100%" stop-color="#50545a"/>
+    </linearGradient>
+
+    <!-- 4.3" Vertical Color LCD Dark Slate Background -->
+    <linearGradient id="gbxLcdBgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#222831"/>
+      <stop offset="50%" stop-color="#1d222a"/>
+      <stop offset="100%" stop-color="#171b22"/>
+    </linearGradient>
+
+    <!-- Subtle Drop Shadows & LED Glows -->
+    <filter id="gbxChassisShadow" x="-10%" y="-6%" width="120%" height="116%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <filter id="gbxLedGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Reusable LCD Status Icons -->
+    <!-- Cyan Handset + Arrow Icon (Left column rows 1, 10) -->
+    <g id="icon-cyan-transfer">
+      <path d="M -4 -4 C -5.5 -2, -5.5 2, -4 4 C -3 5, -1.5 4.5, -1.5 3.2 L -2.5 1.8 C -3 1.2, -3 -1.2, -2.5 -1.8 L -1.5 -3.2 C -1.5 -4.5, -3 -5, -4 -4 Z" fill="#38bdf8"/>
+      <path d="M 0.5 0 H 4.5 M 2.5 -2.2 L 0.2 0 L 2.5 2.2" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Green Off-Hook Handset Icon (Left column row 2) -->
+    <g id="icon-green-handset">
+      <path d="M -5 1 C -3 -2.5, 3 -2.5, 5 1" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round"/>
+      <rect x="-6" y="0.5" width="2.8" height="3" rx="0.8" fill="#22c55e"/>
+      <rect x="3.2" y="0.5" width="2.8" height="3" rx="0.8" fill="#22c55e"/>
+    </g>
+
+    <!-- Cyan Handset Icon (Right column rows 1, 2, 5) -->
+    <g id="icon-cyan-handset">
+      <g transform="rotate(-35)">
+        <path d="M -4.5 0.5 C -2.5 -2.5, 2.5 -2.5, 4.5 0.5" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round"/>
+        <rect x="-5.5" y="0" width="2.5" height="2.8" rx="0.7" fill="#38bdf8"/>
+        <rect x="3" y="0" width="2.5" height="2.8" rx="0.7" fill="#38bdf8"/>
+      </g>
+    </g>
+
+    <!-- Green Online Contact Avatar Icon -->
+    <g id="icon-user-green">
+      <circle cx="0" cy="-2.5" r="2.4" fill="#22c55e"/>
+      <path d="M -4.5 4.5 C -4.5 1.5, 4.5 1.5, 4.5 4.5 Z" fill="#22c55e"/>
+    </g>
+
+    <!-- Orange/Red Busy Contact Avatar Icon -->
+    <g id="icon-user-orange">
+      <circle cx="0" cy="-2.5" r="2.4" fill="#f97316"/>
+      <path d="M -4.5 4.5 C -4.5 1.5, 4.5 1.5, 4.5 4.5 Z" fill="#f97316"/>
+    </g>
+
+    <!-- Grey/White Offline Contact Avatar Icon -->
+    <g id="icon-user-grey">
+      <circle cx="0" cy="-2.5" r="2.4" fill="#cbd5e1"/>
+      <path d="M -4.5 4.5 C -4.5 1.5, 4.5 1.5, 4.5 4.5 Z" fill="#cbd5e1"/>
+    </g>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- GRANDSTREAM GBX20 EXTENSION MODULE CHASSIS (x=230..690, y=60..780)      -->
+  <!-- ======================================================================= -->
+  <g id="gbx20-chassis" filter="url(#gbxChassisShadow)">
+
+    <!-- 1. OUTER METALLIC GUNMETAL ENCLOSURE RIM -->
+    <rect x="230" y="60" width="460" height="720" rx="18"
+          fill="url(#gbxOuterFrameGrad)" stroke="#474b52" stroke-width="1.6"/>
+    <rect x="232" y="62" width="456" height="716" rx="16.5"
+          fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1"/>
+
+    <!-- 2. UPPER SATIN-BLACK DISPLAY BEZEL (x=236..684, y=66..560) -->
+    <path d="M 250 66
+             L 670 66
+             Q 684 66 684 80
+             L 684 560
+             L 236 560
+             L 236 80
+             Q 236 66 250 66 Z"
+          fill="url(#gbxUpperBezelGrad)" stroke="#090a0c" stroke-width="1.2"/>
+
+    <!-- Subtle Inner Rim Highlight on Upper Black Bezel -->
+    <path d="M 250 67.5
+             L 670 67.5
+             Q 682.5 67.5 682.5 80
+             L 682.5 558.5
+             L 237.5 558.5
+             L 237.5 80
+             Q 237.5 67.5 250 67.5 Z"
+          fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- 3. HORIZONTAL BRUSHED-SILVER TRIM BAR (y=560..565.5) -->
+    <rect x="236" y="560" width="448" height="5.5" fill="url(#gbxSilverTrimGrad)"/>
+    <line x1="236" y1="560" x2="684" y2="560" stroke="#050608" stroke-width="0.9"/>
+    <line x1="236" y1="565.5" x2="684" y2="565.5" stroke="#474b52" stroke-width="0.9"/>
+
+    <!-- 4. LOWER GUNMETAL-GREY CHIN DECK (x=236..684, y=565.5..774) -->
+    <path d="M 236 565.5
+             L 684 565.5
+             L 684 760
+             Q 684 774 670 774
+             L 250 774
+             Q 236 774 236 760 Z"
+          fill="url(#gbxLowerDeckGrad)" stroke="#4d5158" stroke-width="1"/>
+
+    <!-- ===================================================================== -->
+    <!-- 5. CENTER 4.3" VERTICAL (272x480) COLOR LCD SCREEN (x=348..572)       -->
+    <!--    10 Rows (y=148..478, 33px each) + Bottom Page Bar (y=478..500)     -->
+    <!-- ===================================================================== -->
+    <!--
+      Exact vertical midpoints of the 10 LCD VPK rows in global SVG coordinates:
+        Row 1 (y=148..181): y_mid = 164.5
+        Row 2 (y=181..214): y_mid = 197.5
+        Row 3 (y=214..247): y_mid = 230.5
+        Row 4 (y=247..280): y_mid = 263.5
+        Row 5 (y=280..313): y_mid = 296.5
+        Row 6 (y=313..346): y_mid = 329.5
+        Row 7 (y=346..379): y_mid = 362.5
+        Row 8 (y=379..412): y_mid = 395.5
+        Row 9 (y=412..445): y_mid = 428.5
+        Row 10 (y=445..478): y_mid = 461.5
+    -->
+    <g id="lcd-screen" transform="translate(348, 148)">
+      <!-- Deep Recessed LCD Bezel Frame -->
+      <rect x="-3" y="-3" width="230" height="358" rx="3" fill="#06080b" stroke="#282d35" stroke-width="1.2"/>
+      <!-- Active 272x480 Vertical Color LCD Viewport (224 x 352) -->
+      <rect x="0" y="0" width="224" height="352" fill="url(#gbxLcdBgGrad)"/>
+
+      <!-- Subtle Alternating Row Shading & Grid Dividers -->
+      <g fill="#ffffff" fill-opacity="0.03">
+        <rect x="0" y="0"   width="224" height="33"/>
+        <rect x="0" y="66"  width="224" height="33"/>
+        <rect x="0" y="132" width="224" height="33"/>
+        <rect x="0" y="198" width="224" height="33"/>
+        <rect x="0" y="264" width="224" height="33"/>
+      </g>
+
+      <!-- Horizontal Row Divider Lines (y = 33, 66, ..., 330) -->
+      <g stroke="#333b48" stroke-width="0.9">
+        <line x1="0" y1="33"  x2="224" y2="33"/>
+        <line x1="0" y1="66"  x2="224" y2="66"/>
+        <line x1="0" y1="99"  x2="224" y2="99"/>
+        <line x1="0" y1="132" x2="224" y2="132"/>
+        <line x1="0" y1="165" x2="224" y2="165"/>
+        <line x1="0" y1="198" x2="224" y2="198"/>
+        <line x1="0" y1="231" x2="224" y2="231"/>
+        <line x1="0" y1="264" x2="224" y2="264"/>
+        <line x1="0" y1="297" x2="224" y2="297"/>
+        <line x1="0" y1="330" x2="224" y2="330"/>
+        <!-- Vertical Center Column Divider -->
+        <line x1="112" y1="0" x2="112" y2="330"/>
+      </g>
+
+      <!-- LEFT 10 VIRTUAL KEY LABELS (VPK 1 - VPK 10) -->
+      <g id="lcd-vpk-left" font-family="Inter, system-ui, sans-serif" font-size="10.2" font-weight="600" fill="#f1f5f9">
+        <!-- Row 1 (mid=16.5): Steven -->
+        <g transform="translate(0, 0)">
+          <use href="#icon-cyan-transfer" x="12" y="16.5"/>
+          <text x="23" y="20">Steven</text>
+        </g>
+        <!-- Row 2 (mid=49.5): Kristina -->
+        <g transform="translate(0, 33)">
+          <use href="#icon-green-handset" x="12" y="16.5"/>
+          <text x="23" y="20">Kristina</text>
+        </g>
+        <!-- Row 3 (mid=82.5): Emily Wang -->
+        <g transform="translate(0, 66)">
+          <use href="#icon-user-orange" x="12" y="16.5"/>
+          <text x="23" y="20">Emily Wang</text>
+        </g>
+        <!-- Row 4 (mid=115.5): Cristiano Ro -->
+        <g transform="translate(0, 99)">
+          <use href="#icon-user-grey" x="12" y="16.5"/>
+          <text x="23" y="20">Cristiano Ro</text>
+        </g>
+        <!-- Row 5 (mid=148.5): Larissa -->
+        <g transform="translate(0, 132)">
+          <use href="#icon-user-green" x="12" y="16.5"/>
+          <text x="23" y="20">Larissa</text>
+        </g>
+        <!-- Row 6 (mid=181.5): Lvy -->
+        <g transform="translate(0, 165)">
+          <use href="#icon-user-green" x="12" y="16.5"/>
+          <text x="23" y="20">Lvy</text>
+        </g>
+        <!-- Row 7 (mid=214.5): Sophia -->
+        <g transform="translate(0, 198)">
+          <use href="#icon-user-orange" x="12" y="16.5"/>
+          <text x="23" y="20">Sophia</text>
+        </g>
+        <!-- Row 8 (mid=247.5): Bella -->
+        <g transform="translate(0, 231)">
+          <use href="#icon-user-green" x="12" y="16.5"/>
+          <text x="23" y="20">Bella</text>
+        </g>
+        <!-- Row 9 (mid=280.5): Gwendolyn -->
+        <g transform="translate(0, 264)">
+          <use href="#icon-user-grey" x="12" y="16.5"/>
+          <text x="23" y="20">Gwendolyn</text>
+        </g>
+        <!-- Row 10 (mid=313.5): Alex -->
+        <g transform="translate(0, 297)">
+          <use href="#icon-cyan-transfer" x="12" y="16.5"/>
+          <text x="23" y="20">Alex</text>
+        </g>
+      </g>
+
+      <!-- RIGHT 10 VIRTUAL KEY LABELS (VPK 11 - VPK 20) -->
+      <g id="lcd-vpk-right" font-family="Inter, system-ui, sans-serif" font-size="10.2" font-weight="600" fill="#f1f5f9" text-anchor="end">
+        <!-- Row 1 (mid=16.5): Helen Smith -->
+        <g transform="translate(112, 0)">
+          <text x="89" y="20">Helen Smith</text>
+          <use href="#icon-cyan-handset" x="100" y="16.5"/>
+        </g>
+        <!-- Row 2 (mid=49.5): Johnson -->
+        <g transform="translate(112, 33)">
+          <text x="89" y="20">Johnson</text>
+          <use href="#icon-cyan-handset" x="100" y="16.5"/>
+        </g>
+        <!-- Row 3 (mid=82.5): Justin -->
+        <g transform="translate(112, 66)">
+          <text x="89" y="20">Justin</text>
+          <use href="#icon-user-green" x="100" y="16.5"/>
+        </g>
+        <!-- Row 4 (mid=115.5): Eve -->
+        <g transform="translate(112, 99)">
+          <text x="89" y="20">Eve</text>
+          <use href="#icon-user-orange" x="100" y="16.5"/>
+        </g>
+        <!-- Row 5 (mid=148.5): Anne -->
+        <g transform="translate(112, 132)">
+          <text x="89" y="20">Anne</text>
+          <use href="#icon-cyan-handset" x="100" y="16.5"/>
+        </g>
+        <!-- Row 6 (mid=181.5): Karen -->
+        <g transform="translate(112, 165)">
+          <text x="89" y="20">Karen</text>
+          <use href="#icon-user-orange" x="100" y="16.5"/>
+        </g>
+        <!-- Row 7 (mid=214.5): David Beckh -->
+        <g transform="translate(112, 198)">
+          <text x="89" y="20">David Beckh</text>
+          <use href="#icon-user-orange" x="100" y="16.5"/>
+        </g>
+        <!-- Row 8 (mid=247.5): 370256 -->
+        <g transform="translate(112, 231)">
+          <text x="89" y="20">370256</text>
+          <use href="#icon-user-green" x="100" y="16.5"/>
+        </g>
+        <!-- Row 9 (mid=280.5): Amanda -->
+        <g transform="translate(112, 264)">
+          <text x="89" y="20">Amanda</text>
+          <use href="#icon-user-orange" x="100" y="16.5"/>
+        </g>
+        <!-- Row 10 (mid=313.5): Betty -->
+        <g transform="translate(112, 297)">
+          <text x="89" y="20">Betty</text>
+          <use href="#icon-user-grey" x="100" y="16.5"/>
+        </g>
+      </g>
+
+      <!-- Bottom Page Status Bar (y=330..352) -->
+      <rect x="0" y="330" width="224" height="22" fill="#12161c"/>
+      <!-- Left Page Triangle -->
+      <polygon points="8,341 13,337.5 13,344.5" fill="#cbd5e1"/>
+      <!-- Center Page Badges [1] 2 -->
+      <rect x="99" y="334.5" width="12" height="13" rx="2" fill="#f8fafc"/>
+      <text x="105" y="344.2" fill="#0f172a" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="800" text-anchor="middle">1</text>
+      <text x="119" y="344.2" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">2</text>
+      <!-- Right Page Triangle -->
+      <polygon points="216,341 211,337.5 211,344.5" fill="#cbd5e1"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. LEFT 10 DUAL-COLOR LED PROGRAMMABLE KEYS (physical-key-1..10)      -->
+    <!--    Uniform 33px Pitch + Horizontal-Entry Bezel Pointers at Row Mid    -->
+    <!-- ===================================================================== -->
+    <g id="left-physical-keys">
+      <!-- Key 1 (LCD Row 1 mid y=164.5) -->
+      <g id="physical-key-1" data-key-index="1" cursor="pointer">
+        <rect x="256" y="150.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="158" width="13" height="4" rx="2" fill="#22c55e" filter="url(#gbxLedGlow)"/>
+        <polyline points="312,160 319,164.5 344,164.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Key 2 (LCD Row 2 mid y=197.5) -->
+      <g id="physical-key-2" data-key-index="2" cursor="pointer">
+        <rect x="256" y="183.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="191" width="13" height="4" rx="2" fill="#22c55e" filter="url(#gbxLedGlow)"/>
+        <polyline points="312,193 319,197.5 344,197.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Key 3 (LCD Row 3 mid y=230.5) -->
+      <g id="physical-key-3" data-key-index="3" cursor="pointer">
+        <rect x="256" y="216.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="224" width="13" height="4" rx="2" fill="#94a3b8"/>
+        <polyline points="312,226 319,230.5 344,230.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Key 4 (LCD Row 4 mid y=263.5) -->
+      <g id="physical-key-4" data-key-index="4" cursor="pointer">
+        <rect x="256" y="249.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="257" width="13" height="4" rx="2" fill="#94a3b8"/>
+        <polyline points="312,259 319,263.5 344,263.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Key 5 (LCD Row 5 mid y=296.5) -->
+      <g id="physical-key-5" data-key-index="5" cursor="pointer">
+        <rect x="256" y="282.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="290" width="13" height="4" rx="2" fill="#94a3b8"/>
+        <polyline points="312,292 319,296.5 344,296.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Key 6 (LCD Row 6 mid y=329.5) -->
+      <g id="physical-key-6" data-key-index="6" cursor="pointer">
+        <rect x="256" y="315.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="323" width="13" height="4" rx="2" fill="#94a3b8"/>
+        <polyline points="312,325 319,329.5 344,329.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Key 7 (LCD Row 7 mid y=362.5) -->
+      <g id="physical-key-7" data-key-index="7" cursor="pointer">
+        <rect x="256" y="348.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="356" width="13" height="4" rx="2" fill="#94a3b8"/>
+        <polyline points="312,358 319,362.5 344,362.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Key 8 (LCD Row 8 mid y=395.5) -->
+      <g id="physical-key-8" data-key-index="8" cursor="pointer">
+        <rect x="256" y="381.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="389" width="13" height="4" rx="2" fill="#94a3b8"/>
+        <polyline points="312,391 319,395.5 344,395.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Key 9 (LCD Row 9 mid y=428.5) -->
+      <g id="physical-key-9" data-key-index="9" cursor="pointer">
+        <rect x="256" y="414.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="422" width="13" height="4" rx="2" fill="#94a3b8"/>
+        <polyline points="312,424 319,428.5 344,428.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Key 10 (LCD Row 10 mid y=461.5) -->
+      <g id="physical-key-10" data-key-index="10" cursor="pointer">
+        <rect x="256" y="447.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="290" y="455" width="13" height="4" rx="2" fill="#94a3b8"/>
+        <polyline points="312,457 319,461.5 344,461.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 7. RIGHT 10 DUAL-COLOR LED PROGRAMMABLE KEYS (physical-key-11..20)    -->
+    <!--    Uniform 33px Pitch + Horizontal-Entry Bezel Pointers at Row Mid    -->
+    <!-- ===================================================================== -->
+    <g id="right-physical-keys">
+      <!-- Key 11 (LCD Row 1 mid y=164.5) -->
+      <g id="physical-key-11" data-key-index="11" cursor="pointer">
+        <polyline points="576,164.5 601,164.5 608,160" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="150.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="158" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+
+      <!-- Key 12 (LCD Row 2 mid y=197.5) -->
+      <g id="physical-key-12" data-key-index="12" cursor="pointer">
+        <polyline points="576,197.5 601,197.5 608,193" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="183.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="191" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+
+      <!-- Key 13 (LCD Row 3 mid y=230.5) -->
+      <g id="physical-key-13" data-key-index="13" cursor="pointer">
+        <polyline points="576,230.5 601,230.5 608,226" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="216.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="224" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+
+      <!-- Key 14 (LCD Row 4 mid y=263.5) -->
+      <g id="physical-key-14" data-key-index="14" cursor="pointer">
+        <polyline points="576,263.5 601,263.5 608,259" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="249.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="257" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+
+      <!-- Key 15 (LCD Row 5 mid y=296.5) -->
+      <g id="physical-key-15" data-key-index="15" cursor="pointer">
+        <polyline points="576,296.5 601,296.5 608,292" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="282.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="290" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+
+      <!-- Key 16 (LCD Row 6 mid y=329.5) -->
+      <g id="physical-key-16" data-key-index="16" cursor="pointer">
+        <polyline points="576,329.5 601,329.5 608,325" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="315.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="323" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+
+      <!-- Key 17 (LCD Row 7 mid y=362.5) -->
+      <g id="physical-key-17" data-key-index="17" cursor="pointer">
+        <polyline points="576,362.5 601,362.5 608,358" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="348.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="356" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+
+      <!-- Key 18 (LCD Row 8 mid y=395.5) -->
+      <g id="physical-key-18" data-key-index="18" cursor="pointer">
+        <polyline points="576,395.5 601,395.5 608,391" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="381.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="389" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+
+      <!-- Key 19 (LCD Row 9 mid y=428.5) -->
+      <g id="physical-key-19" data-key-index="19" cursor="pointer">
+        <polyline points="576,428.5 601,428.5 608,424" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="414.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="422" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+
+      <!-- Key 20 (LCD Row 10 mid y=461.5) -->
+      <g id="physical-key-20" data-key-index="20" cursor="pointer">
+        <polyline points="576,461.5 601,461.5 608,457" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="612" y="447.5" width="52" height="19" rx="9.5" fill="url(#gbxPillKeyGrad)" stroke="#08090b" stroke-width="1.3"/>
+        <rect x="617" y="455" width="13" height="4" rx="2" fill="#94a3b8"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 8. LOWER DECK PAGE NAVIGATION KEYS (page-key-1 Left, page-key-2 Right)-->
+    <!-- ===================================================================== -->
+    <g id="page-keys" transform="translate(0, 656)">
+      <!-- Left Page Key (page-key-1) -->
+      <g id="page-key-1" data-key-id="page_left" transform="translate(384, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="32" rx="6" fill="#181a1f" stroke="#474b52" stroke-width="1"/>
+        <rect x="0" y="0" width="56" height="28" rx="4.5" fill="url(#gbxPageKeyGrad)" stroke="#26292e" stroke-width="1.2"/>
+        <rect x="1" y="1" width="54" height="26" rx="3.8" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+        <polygon points="22,14 32,8.5 32,19.5" fill="#f8fafc"/>
+      </g>
+
+      <!-- Right Page Key (page-key-2) -->
+      <g id="page-key-2" data-key-id="page_right" transform="translate(480, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="32" rx="6" fill="#181a1f" stroke="#474b52" stroke-width="1"/>
+        <rect x="0" y="0" width="56" height="28" rx="4.5" fill="url(#gbxPageKeyGrad)" stroke="#26292e" stroke-width="1.2"/>
+        <rect x="1" y="1" width="54" height="26" rx="3.8" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="0.8"/>
+        <polygon points="34,14 24,8.5 24,19.5" fill="#f8fafc"/>
+      </g>
+    </g>
+
+  </g>
+</svg>

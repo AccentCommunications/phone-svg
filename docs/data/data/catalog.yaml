@@ -1,0 +1,2719 @@
+vendors:
+  Polycom:
+    vendor: Polycom
+    ouis:
+      - "00:04:f2"
+      - "64:16:7f"
+      - "00:e0:75"
+      - "48:25:67"
+    default_model: "VVX 450"
+    device_type: IP_PHONE
+    config_format: XML
+    content_type: application/xml
+    user_agent_regexes:
+      - 'Polycom[A-Za-z0-9_-]*-([A-Za-z0-9_]+)-UA/(?P<firmware>[0-9.]+)'
+      - 'PolyEdge-(?P<model>[A-Za-z0-9_-]+)-UA/(?P<firmware>[0-9.]+)'
+      - 'FileTransport PolycomSoundPointIP-(?P<model>[A-Za-z0-9_]+)'
+    boot_filename_regexes:
+      - '^(?P<mac>[0-9a-fA-F]{12})\.cfg$'
+      - '^(?P<mac>[0-9a-fA-F]{12})-phone\.cfg$'
+      - '^(?P<mac>[0-9a-fA-F]{12})-directory\.xml$'
+      - '^000000000000\.cfg$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 6
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "bg.color.bm.1.name"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "6.4.5"
+      VVX:
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 12
+        wallpaper_param_key: "bg.color.bm.1.name"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "5.9.4"
+      Edge-E:
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 12
+        wifi: true
+        bluetooth: true
+        wallpaper_param_key: "bg.color.bm.1.name"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "8.1.3"
+      Trio:
+        device_type: CONFERENCE
+        lcd_resolution: "720x1280"
+        pages_count: 1
+        keys_per_page: 0
+        wifi: true
+        bluetooth: true
+        wallpaper_param_key: "bg.color.bm.1.name"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "7.2.4"
+    models:
+      VVX 450:
+        model_id: vvx-450
+        name: "VVX 450"
+        family: VVX
+        max_lines: 12
+        programmable_keys: 24
+        max_expansion_modules: 2
+        supports_sidecar: true
+        max_sidecars: 2
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 12
+        poe: true
+        wifi: false
+        bluetooth: true
+        has_screen: true
+        default_firmware: "5.9.4"
+      VVX 250:
+        model_id: vvx-250
+        name: "VVX 250"
+        family: VVX
+        max_lines: 4
+        programmable_keys: 8
+        max_expansion_modules: 0
+        lcd_resolution: "320x240"
+        pages_count: 2
+        keys_per_page: 4
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        default_firmware: "5.9.4"
+      VVX 350:
+        model_id: vvx-350
+        name: "VVX 350"
+        family: VVX
+        max_lines: 6
+        programmable_keys: 12
+        max_expansion_modules: 0
+        lcd_resolution: "320x240"
+        pages_count: 2
+        keys_per_page: 6
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        default_firmware: "5.9.4"
+      VVX 150:
+        model_id: vvx-150
+        name: "VVX 150"
+        family: VVX
+        max_lines: 2
+        programmable_keys: 4
+        max_expansion_modules: 0
+        lcd_resolution: "132x64"
+        pages_count: 2
+        keys_per_page: 2
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        default_firmware: "5.9.4"
+      Edge E220:
+        model_id: edge-e220
+        name: "Edge E220"
+        family: Edge-E
+        max_lines: 4
+        programmable_keys: 16
+        max_expansion_modules: 0
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 4
+        bluetooth: true
+        wifi: false
+      Edge E350:
+        model_id: edge-e350
+        name: "Edge E350"
+        family: Edge-E
+        max_lines: 8
+        programmable_keys: 32
+        max_expansion_modules: 0
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 8
+        wifi: true
+        bluetooth: true
+      Edge E450:
+        model_id: edge-e450
+        name: "Edge E450"
+        family: Edge-E
+        max_lines: 8
+        programmable_keys: 44
+        max_expansion_modules: 2
+        supports_sidecar: true
+        max_sidecars: 2
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 11
+        wifi: true
+        bluetooth: true
+      Edge E550:
+        model_id: edge-e550
+        name: "Edge E550"
+        family: Edge-E
+        max_lines: 12
+        programmable_keys: 48
+        max_expansion_modules: 2
+        supports_sidecar: true
+        max_sidecars: 2
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 12
+        wifi: true
+        bluetooth: true
+      Trio C60:
+        model_id: trio-c60
+        name: "Trio C60"
+        family: Trio
+        device_type: CONFERENCE
+        max_lines: 3
+        programmable_keys: 6
+        max_expansion_modules: 0
+        lcd_resolution: "720x1280"
+        pages_count: 1
+        keys_per_page: 6
+        poe: true
+        wifi: true
+        bluetooth: true
+        has_screen: true
+        default_firmware: "7.2.4"
+      SoundPoint IP 335:
+        model_id: spip-335
+        name: "SoundPoint IP 335"
+        family: SoundPoint
+        max_lines: 2
+        programmable_keys: 2
+        max_expansion_modules: 0
+        lcd_resolution: "102x33"
+        pages_count: 1
+        keys_per_page: 2
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        default_firmware: "4.0.10"
+        lifecycle_status: EOL
+        eol_date: "2021-12-31"
+        recommended_replacement: "VVX 250"
+      Trio 8800:
+        model_id: trio-8800
+        name: "Trio 8800"
+        family: Trio
+        device_type: IP_PHONE
+        max_lines: 1
+        programmable_keys: 0
+        max_expansion_modules: 0
+        lcd_resolution: "720x1280"
+        pages_count: 1
+        keys_per_page: 0
+        poe: true
+        wifi: true
+        bluetooth: true
+        has_screen: true
+        default_firmware: "5.9.5"
+
+  Yealink:
+    vendor: Yealink
+    ouis:
+      - "00:15:65"
+      - "80:5e:c0"
+      - "24:9a:d8"
+    default_model: "T46U"
+    device_type: IP_PHONE
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Yealink SIP-(?P<model>[A-Za-z0-9]+) (?P<firmware>[0-9.]+) (?P<mac>[0-9a-fA-F:]{12,17})'
+      - 'Yealink (?P<model>[A-Za-z0-9]+) (?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^(?P<mac>[0-9a-fA-F]{12})\.cfg$'
+      - '^y0000000000(?P<family>[0-9]{2})\.cfg$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "480x272"
+        pages_count: 3
+        keys_per_page: 9
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "phone_setting.backgrounds"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "108.86.0.70"
+      T3x:
+        lcd_resolution: "320x240"
+        pages_count: 2
+        keys_per_page: 4
+        default_firmware: "124.86.0.40"
+      T4xU:
+        lcd_resolution: "480x272"
+        pages_count: 3
+        keys_per_page: 9
+        supports_sidecar: true
+        max_sidecars: 3
+        wifi: true
+        bluetooth: true
+        default_firmware: "66.86.0.15"
+      T5xW:
+        lcd_resolution: "800x480"
+        pages_count: 3
+        keys_per_page: 9
+        supports_sidecar: true
+        max_sidecars: 3
+        wifi: true
+        bluetooth: true
+        default_firmware: "96.86.0.20"
+      DECT:
+        device_type: DECT
+        has_screen: false
+        lcd_resolution: "240x320"
+        pages_count: 1
+        keys_per_page: 0
+        default_firmware: "146.85.0.20"
+      Conference:
+        device_type: CONFERENCE
+        lcd_resolution: "720x1280"
+        pages_count: 1
+        keys_per_page: 0
+        wifi: true
+        bluetooth: true
+        default_firmware: "73.86.0.35"
+    models:
+      T31P:
+        model_id: t31p
+        name: "T31P"
+        family: T3x
+        max_lines: 2
+        programmable_keys: 2
+        max_expansion_modules: 0
+        lcd_resolution: "132x64"
+        pages_count: 1
+        keys_per_page: 2
+      T33G:
+        model_id: t33g
+        name: "T33G"
+        family: T3x
+        max_lines: 4
+        programmable_keys: 12
+        max_expansion_modules: 0
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 3
+        default_firmware: "124.86.0.40"
+      T43U:
+        model_id: t43u
+        name: "T43U"
+        family: T4xU
+        max_lines: 12
+        programmable_keys: 21
+        max_expansion_modules: 3
+        lcd_resolution: "360x160"
+        pages_count: 3
+        keys_per_page: 7
+        default_firmware: "66.86.0.15"
+      T46U:
+        model_id: t46u
+        name: "T46U"
+        family: T4xU
+        max_lines: 16
+        programmable_keys: 27
+        max_expansion_modules: 3
+        lcd_resolution: "480x272"
+        pages_count: 3
+        keys_per_page: 9
+        default_firmware: "66.86.0.15"
+      T48U:
+        model_id: t48u
+        name: "T48U"
+        family: T4xU
+        max_lines: 16
+        programmable_keys: 29
+        max_expansion_modules: 3
+        lcd_resolution: "800x480"
+        pages_count: 3
+        keys_per_page: 10
+        default_firmware: "66.86.0.15"
+      T54W:
+        model_id: t54w
+        name: "T54W"
+        family: T5xW
+        max_lines: 16
+        programmable_keys: 27
+        max_expansion_modules: 3
+        lcd_resolution: "480x272"
+        pages_count: 3
+        keys_per_page: 9
+        default_firmware: "96.86.0.20"
+      T57W:
+        model_id: t57w
+        name: "T57W"
+        family: T5xW
+        max_lines: 16
+        programmable_keys: 29
+        max_expansion_modules: 3
+        lcd_resolution: "800x480"
+        pages_count: 3
+        keys_per_page: 10
+      T58W:
+        model_id: t58w
+        name: "T58W"
+        family: T5xW
+        max_lines: 16
+        programmable_keys: 27
+        max_expansion_modules: 3
+        lcd_resolution: "1024x600"
+        pages_count: 3
+        keys_per_page: 9
+      W70B:
+        model_id: w70b
+        name: "W70B"
+        family: DECT
+        device_type: DECT
+        max_lines: 10
+        programmable_keys: 0
+        max_expansion_modules: 0
+        has_screen: false
+      W90DM:
+        model_id: w90dm
+        name: "W90DM"
+        family: DECT
+        device_type: DECT
+        max_lines: 250
+        programmable_keys: 0
+        max_expansion_modules: 0
+        has_screen: false
+      CP960:
+        model_id: cp960
+        name: "CP960"
+        family: Conference
+        device_type: IP_PHONE
+        max_lines: 1
+        programmable_keys: 0
+        max_expansion_modules: 0
+        lcd_resolution: "720x1280"
+        default_firmware: "73.86.0.35"
+      CP965:
+        model_id: cp965
+        name: "CP965"
+        family: Conference
+        device_type: CONFERENCE
+        max_lines: 1
+        programmable_keys: 0
+        max_expansion_modules: 0
+        lcd_resolution: "720x1280"
+        default_firmware: "143.86.0.15"
+
+  Cisco:
+    vendor: Cisco
+    ouis:
+      - "00:11:22"
+      - "00:1d:a2"
+      - "00:08:21"
+      - "00:1a:e2"
+      - "00:1b:54"
+      - "00:27:0d"
+      - "bc:16:65"
+      - "cc:d5:39"
+    default_model: "SPA112"
+    device_type: ATA_FAX
+    config_format: XML
+    content_type: application/xml
+    user_agent_regexes:
+      - 'Cisco/SPA(?P<model>[0-9A-Za-z]+)-(?P<firmware>[0-9.]+) \((?P<mac>[0-9a-fA-F]{12})\)'
+      - 'Cisco-CP-(?P<model>[0-9A-Za-z-]+)/(?P<firmware>[0-9.]+)'
+      - 'Cisco-CP-(?P<model>[0-9A-Za-z-]+)'
+    boot_filename_regexes:
+      - '^(?:spa|SEP)?(?P<mac>[0-9a-fA-F]{12})\.(?:xml|cnf\.xml|cfg)$'
+      - '^spa(?P<model>[0-9A-Za-z]+)\.cfg$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "480x272"
+        pages_count: 2
+        keys_per_page: 5
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "Background_Picture_Download_URL"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "11.3.7"
+      SPA-ATA:
+        device_type: ATA_FAX
+        poe: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        default_firmware: "1.4.1"
+      SPA-Phone:
+        lcd_resolution: "128x64"
+        pages_count: 1
+        keys_per_page: 4
+        supports_sidecar: true
+        max_sidecars: 2
+        default_firmware: "7.6.2"
+      Cisco-MPP:
+        lcd_resolution: "800x480"
+        pages_count: 2
+        keys_per_page: 10
+        default_firmware: "11.3.7"
+      Cisco-9800:
+        lcd_resolution: "480x272"
+        pages_count: 3
+        keys_per_page: 10
+        supports_sidecar: true
+        max_sidecars: 3
+        default_firmware: "3.1.1"
+      Legacy-SIP:
+        lcd_resolution: "320x222"
+        pages_count: 1
+        keys_per_page: 2
+        default_firmware: "8.12.0"
+        lifecycle_status: EOL
+        eol_date: "2018-10-31"
+        recommended_replacement: "CP-8841"
+    models:
+      SPA112:
+        model_id: spa112
+        name: "SPA112"
+        family: SPA-ATA
+        device_type: ATA_FAX
+        max_lines: 2
+        programmable_keys: 0
+        max_expansion_modules: 0
+        poe: false
+        has_screen: false
+        default_firmware: "1.4.1"
+        lifecycle_status: EOL
+        eol_date: "2020-05-31"
+        recommended_replacement: "Grandstream HT802"
+      SPA122:
+        model_id: spa122
+        name: "SPA122"
+        family: SPA-ATA
+        device_type: ATA_FAX
+        max_lines: 2
+        programmable_keys: 0
+        max_expansion_modules: 0
+        poe: false
+        has_screen: false
+        default_firmware: "1.4.1"
+        lifecycle_status: EOL
+        eol_date: "2020-05-31"
+        recommended_replacement: "Grandstream HT802"
+      SPA504G:
+        model_id: spa504g
+        name: "SPA504G"
+        aliases: ["SPA 504G"]
+        family: SPA-Phone
+        device_type: IP_PHONE
+        max_lines: 4
+        programmable_keys: 4
+        max_expansion_modules: 1
+        poe: true
+        has_screen: true
+        default_firmware: "7.6.2"
+        lifecycle_status: EOL
+        eol_date: "2019-11-30"
+        recommended_replacement: "Yealink T46U"
+      SPA 504G:
+        model_id: spa-504g
+        name: "SPA 504G"
+        family: SPA-Phone
+        max_lines: 4
+        programmable_keys: 4
+        max_expansion_modules: 1
+      SPA 525G2:
+        model_id: spa-525g2
+        name: "SPA 525G2"
+        aliases: ["SPA525G2"]
+        family: SPA-Phone
+        max_lines: 5
+        programmable_keys: 5
+        max_expansion_modules: 2
+        lcd_resolution: "320x240"
+        wifi: true
+        bluetooth: true
+        default_firmware: "7.6.2"
+      ATA 191:
+        model_id: ata-191
+        name: "ATA 191"
+        aliases: ["ATA191"]
+        family: SPA-ATA
+        device_type: ATA_FAX
+        max_lines: 2
+        programmable_keys: 0
+        default_firmware: "11.2.1"
+      ATA 192:
+        model_id: ata-192
+        name: "ATA 192"
+        aliases: ["ATA192"]
+        family: SPA-ATA
+        device_type: ATA_FAX
+        max_lines: 2
+        programmable_keys: 0
+        default_firmware: "11.2.1"
+      MPP 6851:
+        model_id: mpp-6851
+        name: "MPP 6851"
+        aliases: ["CP-6851", "6851"]
+        family: Cisco-MPP
+        max_lines: 4
+        programmable_keys: 4
+        lcd_resolution: "396x162"
+      MPP 7821:
+        model_id: mpp-7821
+        name: "MPP 7821"
+        aliases: ["CP-7821", "7821"]
+        family: Cisco-MPP
+        max_lines: 2
+        programmable_keys: 2
+        lcd_resolution: "396x162"
+      CP-7841:
+        model_id: cp-7841
+        name: "CP-7841"
+        aliases: ["MPP 7841", "7841"]
+        family: Cisco-MPP
+        max_lines: 4
+        programmable_keys: 4
+        max_expansion_modules: 0
+        lcd_resolution: "396x162"
+        default_firmware: "11.3.7"
+      MPP 7841:
+        model_id: mpp-7841
+        name: "MPP 7841"
+        family: Cisco-MPP
+        max_lines: 4
+        programmable_keys: 4
+        lcd_resolution: "396x162"
+      CP-8841:
+        model_id: cp-8841
+        name: "CP-8841"
+        aliases: ["MPP 8841", "8841"]
+        family: Cisco-MPP
+        max_lines: 10
+        programmable_keys: 10
+        max_expansion_modules: 2
+        supports_sidecar: true
+        max_sidecars: 2
+        lcd_resolution: "800x480"
+        default_firmware: "11.3.7"
+      MPP 8841:
+        model_id: mpp-8841
+        name: "MPP 8841"
+        family: Cisco-MPP
+        max_lines: 10
+        programmable_keys: 10
+        max_expansion_modules: 2
+        supports_sidecar: true
+        max_sidecars: 2
+      MPP 8851:
+        model_id: mpp-8851
+        name: "MPP 8851"
+        aliases: ["CP-8851", "8851"]
+        family: Cisco-MPP
+        max_lines: 10
+        programmable_keys: 10
+        max_expansion_modules: 2
+        supports_sidecar: true
+        max_sidecars: 2
+        bluetooth: true
+      MPP 8861:
+        model_id: mpp-8861
+        name: "MPP 8861"
+        aliases: ["CP-8861", "8861"]
+        family: Cisco-MPP
+        max_lines: 10
+        programmable_keys: 10
+        max_expansion_modules: 3
+        supports_sidecar: true
+        max_sidecars: 3
+        wifi: true
+        bluetooth: true
+      MPP 8865:
+        model_id: mpp-8865
+        name: "MPP 8865"
+        aliases: ["CP-8865", "8865"]
+        family: Cisco-MPP
+        max_lines: 10
+        programmable_keys: 10
+        max_expansion_modules: 3
+        supports_sidecar: true
+        max_sidecars: 3
+        wifi: true
+        bluetooth: true
+      MPP 9841:
+        model_id: mpp-9841
+        name: "MPP 9841"
+        aliases: ["CP-9841", "DP-9841", "9841"]
+        family: Cisco-9800
+        max_lines: 4
+        programmable_keys: 8
+        lcd_resolution: "384x160"
+      MPP 9851:
+        model_id: mpp-9851
+        name: "MPP 9851"
+        aliases: ["CP-9851", "DP-9851", "9851"]
+        family: Cisco-9800
+        max_lines: 8
+        programmable_keys: 16
+        supports_sidecar: true
+        max_sidecars: 2
+        lcd_resolution: "480x272"
+      MPP 9861:
+        model_id: mpp-9861
+        name: "MPP 9861"
+        aliases: ["CP-9861", "DP-9861", "9861"]
+        family: Cisco-9800
+        max_lines: 10
+        programmable_keys: 20
+        supports_sidecar: true
+        max_sidecars: 3
+        lcd_resolution: "480x272"
+        wifi: true
+        bluetooth: true
+      7940G:
+        model_id: cisco-7940g
+        name: "7940G"
+        aliases: ["CP-7940G"]
+        family: Legacy-SIP
+        max_lines: 2
+        programmable_keys: 2
+      7960G:
+        model_id: cisco-7960g
+        name: "7960G"
+        aliases: ["CP-7960G"]
+        family: Legacy-SIP
+        max_lines: 6
+        programmable_keys: 6
+      7945G:
+        model_id: cisco-7945g
+        name: "7945G"
+        aliases: ["CP-7945G"]
+        family: Legacy-SIP
+        max_lines: 2
+        programmable_keys: 2
+        lcd_resolution: "320x240"
+      7965G:
+        model_id: cisco-7965g
+        name: "7965G"
+        aliases: ["CP-7965G"]
+        family: Legacy-SIP
+        max_lines: 6
+        programmable_keys: 6
+        lcd_resolution: "320x240"
+
+  Grandstream:
+    vendor: Grandstream
+    ouis:
+      - "00:0b:82"
+      - "c0:74:ad"
+    default_model: "HT802"
+    device_type: ATA_FAX
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Grandstream (?P<model>[A-Za-z0-9]+) (?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^cfg(?P<mac>[0-9a-fA-F]{12})(?:\.xml)?$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 10
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "P2916"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "1.0.9.10"
+      HT80x:
+        device_type: ATA_FAX
+        poe: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        default_firmware: "1.0.35"
+      GXP16xx:
+        lcd_resolution: "132x48"
+        pages_count: 1
+        keys_per_page: 3
+        default_firmware: "1.0.7.50"
+      GXP21xx:
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 12
+        supports_sidecar: true
+        max_sidecars: 4
+        bluetooth: true
+        default_firmware: "1.0.11"
+      GRP26xx:
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 10
+        wifi: true
+        bluetooth: true
+        default_firmware: "1.0.5"
+      DP75x:
+        device_type: DECT
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        default_firmware: "1.0.19"
+    models:
+      HT801:
+        model_id: ht801
+        name: "HT801"
+        family: HT80x
+        device_type: ATA_FAX
+        max_lines: 1
+        programmable_keys: 0
+      HT802:
+        model_id: ht802
+        name: "HT802"
+        family: HT80x
+        device_type: ATA_FAX
+        max_lines: 2
+        programmable_keys: 0
+      HT814:
+        model_id: ht814
+        name: "HT814"
+        family: HT80x
+        device_type: ATA_FAX
+        max_lines: 4
+        programmable_keys: 0
+      HT818:
+        model_id: ht818
+        name: "HT818"
+        family: HT80x
+        device_type: ATA_FAX
+        max_lines: 8
+        programmable_keys: 0
+      GXP1625:
+        model_id: gxp1625
+        name: "GXP1625"
+        family: GXP16xx
+        max_lines: 2
+        programmable_keys: 2
+      GXP1630:
+        model_id: gxp1630
+        name: "GXP1630"
+        family: GXP16xx
+        max_lines: 3
+        programmable_keys: 11
+      GXP2135:
+        model_id: gxp2135
+        name: "GXP2135"
+        family: GXP21xx
+        max_lines: 8
+        programmable_keys: 32
+        lcd_resolution: "320x240"
+      GXP2160:
+        model_id: gxp2160
+        name: "GXP2160"
+        family: GXP21xx
+        max_lines: 6
+        programmable_keys: 24
+        lcd_resolution: "480x272"
+      GXP2170:
+        model_id: gxp2170
+        name: "GXP2170"
+        family: GXP21xx
+        max_lines: 12
+        programmable_keys: 48
+        max_expansion_modules: 4
+        wifi: false
+      GRP2612:
+        model_id: grp2612
+        name: "GRP2612"
+        family: GRP26xx
+        max_lines: 4
+        programmable_keys: 16
+        lcd_resolution: "320x240"
+      GRP2613:
+        model_id: grp2613
+        name: "GRP2613"
+        family: GRP26xx
+        max_lines: 6
+        programmable_keys: 24
+        lcd_resolution: "320x240"
+      GRP2614:
+        model_id: grp2614
+        name: "GRP2614"
+        family: GRP26xx
+        max_lines: 4
+        programmable_keys: 16
+        bluetooth: false
+      GRP2615:
+        model_id: grp2615
+        name: "GRP2615"
+        family: GRP26xx
+        max_lines: 10
+        programmable_keys: 40
+        max_expansion_modules: 1
+        supports_sidecar: true
+        max_sidecars: 1
+      GRP2616:
+        model_id: grp2616
+        name: "GRP2616"
+        family: GRP26xx
+        max_lines: 6
+        programmable_keys: 48
+      GRP2624:
+        model_id: grp2624
+        name: "GRP2624"
+        family: GRP26xx
+        max_lines: 8
+        programmable_keys: 32
+      GRP2634:
+        model_id: grp2634
+        name: "GRP2634"
+        family: GRP26xx
+        max_lines: 8
+        programmable_keys: 32
+      GRP2670:
+        model_id: grp2670
+        name: "GRP2670"
+        family: GRP26xx
+        max_lines: 12
+        programmable_keys: 64
+        lcd_resolution: "1280x800"
+      DP750:
+        model_id: dp750
+        name: "DP750"
+        family: DP75x
+        device_type: DECT
+        max_lines: 10
+        programmable_keys: 0
+      DP752:
+        model_id: dp752
+        name: "DP752"
+        family: DP75x
+        device_type: DECT
+        max_lines: 10
+        programmable_keys: 0
+      GDS3710:
+        model_id: gds3710
+        name: "GDS3710"
+        family: Intercom
+        device_type: INTERCOM
+        max_lines: 4
+        programmable_keys: 1
+        has_screen: false
+        lcd_resolution: "none"
+
+  Snom:
+    vendor: Snom
+    ouis:
+      - "00:04:13"
+    default_model: "D785"
+    device_type: IP_PHONE
+    config_format: XML
+    content_type: application/xml
+    user_agent_regexes:
+      - 'snom(?P<model>[A-Za-z0-9]+)-(?P<firmware>[0-9.]+)'
+      - 'snom(?P<model>[A-Za-z0-9]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^snom(?P<mac>[0-9a-fA-F]{12})\.xml$'
+      - '^snom\.xml$'
+      - '^snom(?P<model>[A-Za-z0-9]+)\.xml$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 6
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "custom_bg_image_url"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "10.1.84.15"
+      D-Series:
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 6
+      D8xx:
+        lcd_resolution: "800x480"
+        pages_count: 4
+        keys_per_page: 8
+        wifi: true
+        bluetooth: true
+        supports_sidecar: true
+        max_sidecars: 3
+        default_firmware: "10.1.169.13"
+      M-Series:
+        device_type: DECT
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        default_firmware: "05.00.0001"
+    models:
+      D385:
+        model_id: snom-d385
+        name: "D385"
+        family: D-Series
+        max_lines: 12
+        programmable_keys: 48
+        max_expansion_modules: 3
+        supports_sidecar: true
+        max_sidecars: 3
+        bluetooth: true
+      D717:
+        model_id: snom-d717
+        name: "D717"
+        family: D-Series
+        max_lines: 6
+        programmable_keys: 18
+        lcd_resolution: "320x240"
+      D735:
+        model_id: snom-d735
+        name: "D735"
+        family: D-Series
+        max_lines: 8
+        programmable_keys: 32
+        lcd_resolution: "320x240"
+      D785:
+        model_id: snom-d785
+        name: "D785"
+        family: D-Series
+        max_lines: 12
+        programmable_keys: 24
+        max_expansion_modules: 3
+        supports_sidecar: true
+        max_sidecars: 3
+        bluetooth: true
+      D862:
+        model_id: snom-d862
+        name: "D862"
+        family: D8xx
+        max_lines: 12
+        programmable_keys: 32
+        wifi: false
+      D865:
+        model_id: snom-d865
+        name: "D865"
+        family: D8xx
+        max_lines: 12
+        programmable_keys: 40
+        wifi: true
+        bluetooth: true
+      M900:
+        model_id: snom-m900
+        name: "M900"
+        family: M-Series
+        device_type: DECT
+        max_lines: 10
+        programmable_keys: 0
+
+  Fanvil:
+    vendor: Fanvil
+    ouis:
+      - "00:a8:59"
+      - "0c:38:bb"
+      - "f0:5c:19"
+    default_model: "X4U"
+    device_type: IP_PHONE
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Fanvil (?P<model>[A-Za-z0-9]+) (?P<firmware>[0-9.]+)'
+      - 'Fanvil-(?P<model>[A-Za-z0-9]+)'
+    boot_filename_regexes:
+      - '^(?P<mac>[0-9a-fA-F]{12})\.cfg$'
+      - '^fanvil\.cfg$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "480x272"
+        pages_count: 5
+        keys_per_page: 6
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "Wallpaper URL"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "2.4.12"
+      X-Series:
+        lcd_resolution: "320x240"
+        pages_count: 5
+        keys_per_page: 6
+      V-Series:
+        lcd_resolution: "480x272"
+        pages_count: 5
+        keys_per_page: 9
+        wifi: true
+        bluetooth: true
+        default_firmware: "2.12.2"
+      Intercom:
+        device_type: INTERCOM
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 1
+        default_firmware: "2.4.0"
+      Paging:
+        device_type: PAGING_ADAPTER
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        default_firmware: "2.4.0"
+    models:
+      X3U:
+        model_id: fanvil-x3u
+        name: "X3U"
+        family: X-Series
+        max_lines: 6
+        programmable_keys: 9
+      X4U:
+        model_id: fanvil-x4u
+        name: "X4U"
+        family: X-Series
+        max_lines: 12
+        programmable_keys: 30
+      X5U:
+        model_id: fanvil-x5u
+        name: "X5U"
+        family: X-Series
+        max_lines: 16
+        programmable_keys: 30
+        bluetooth: true
+      X6U:
+        model_id: fanvil-x6u
+        name: "X6U"
+        family: X-Series
+        max_lines: 20
+        programmable_keys: 60
+        lcd_resolution: "480x272"
+        wifi: true
+        bluetooth: true
+      X7:
+        model_id: fanvil-x7
+        name: "X7"
+        family: X-Series
+        max_lines: 20
+        programmable_keys: 60
+        lcd_resolution: "800x480"
+        wifi: true
+        bluetooth: true
+      X210:
+        model_id: fanvil-x210
+        name: "X210"
+        family: X-Series
+        max_lines: 20
+        programmable_keys: 106
+        lcd_resolution: "480x272"
+        wifi: true
+        bluetooth: true
+      V62:
+        model_id: fanvil-v62
+        name: "V62"
+        family: V-Series
+        max_lines: 6
+        programmable_keys: 21
+        lcd_resolution: "320x240"
+      V64:
+        model_id: fanvil-v64
+        name: "V64"
+        family: V-Series
+        max_lines: 12
+        programmable_keys: 21
+        lcd_resolution: "320x240"
+      V65:
+        model_id: fanvil-v65
+        name: "V65"
+        family: V-Series
+        max_lines: 20
+        programmable_keys: 45
+        lcd_resolution: "480x272"
+      V67:
+        model_id: fanvil-v67
+        name: "V67"
+        family: V-Series
+        max_lines: 20
+        programmable_keys: 112
+        lcd_resolution: "1024x600"
+      i10V:
+        model_id: fanvil-i10v
+        name: "i10V"
+        family: Intercom
+        device_type: IP_PHONE
+        max_lines: 1
+        programmable_keys: 1
+      i16S:
+        model_id: fanvil-i16s
+        name: "i16S"
+        family: Intercom
+        max_lines: 2
+        programmable_keys: 1
+      i31S:
+        model_id: fanvil-i31s
+        name: "i31S"
+        family: Intercom
+        max_lines: 2
+        programmable_keys: 2
+      PA2:
+        model_id: fanvil-pa2
+        name: "PA2"
+        family: Paging
+        max_lines: 2
+        programmable_keys: 0
+      PA3:
+        model_id: fanvil-pa3
+        name: "PA3"
+        family: Paging
+        max_lines: 2
+        programmable_keys: 2
+
+  Gigaset:
+    vendor: Gigaset
+    ouis:
+      - "7c:2f:80"
+      - "00:21:04"
+    default_model: "N510 IP Pro"
+    device_type: DECT
+    config_format: XML
+    content_type: application/xml
+    user_agent_regexes:
+      - 'Gigaset (?P<model>[A-Za-z0-9 ]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^master_(?P<mac>[0-9a-fA-F]{12})\.xml$'
+      - '^(?P<mac>[0-9a-fA-F]{12})\.xml$'
+    family_defaults:
+      _default:
+        device_type: DECT
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "screensaver_url"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "2.48.0"
+      Maxwell:
+        device_type: IP_PHONE
+        has_screen: true
+        lcd_resolution: "480x272"
+        pages_count: 3
+        keys_per_page: 8
+        supports_sidecar: true
+        max_sidecars: 3
+        default_firmware: "2.42.0"
+    models:
+      N510 IP Pro:
+        model_id: gigaset-n510
+        name: "N510 IP Pro"
+        aliases: ["N510 IP PRO"]
+        family: DECT-Pro
+        device_type: DECT
+        max_lines: 4
+        programmable_keys: 0
+        default_firmware: "42.257"
+        lifecycle_status: DEPRECATED
+        eol_date: "2024-06-30"
+        recommended_replacement: "N670 IP Pro"
+      N670 IP Pro:
+        model_id: gigaset-n670
+        name: "N670 IP Pro"
+        aliases: ["N670 IP PRO"]
+        family: DECT-Pro
+        device_type: DECT
+        max_lines: 8
+        programmable_keys: 0
+        default_firmware: "2.48.0"
+      N870 IP Pro:
+        model_id: gigaset-n870
+        name: "N870 IP Pro"
+        aliases: ["N870 IP PRO"]
+        family: DECT-Pro
+        device_type: DECT
+        max_lines: 60
+        programmable_keys: 0
+        default_firmware: "2.48.0"
+      Maxwell Basic:
+        model_id: gigaset-maxwell-basic
+        name: "Maxwell Basic"
+        family: Maxwell
+        max_lines: 4
+        programmable_keys: 4
+        lcd_resolution: "128x48"
+        supports_sidecar: false
+        max_sidecars: 0
+      Maxwell 3:
+        model_id: gigaset-maxwell-3
+        name: "Maxwell 3"
+        family: Maxwell
+        max_lines: 6
+        programmable_keys: 8
+        lcd_resolution: "320x240"
+      Maxwell 4:
+        model_id: gigaset-maxwell-4
+        name: "Maxwell 4"
+        family: Maxwell
+        max_lines: 6
+        programmable_keys: 24
+        lcd_resolution: "480x272"
+
+  Algo:
+    vendor: Algo
+    ouis:
+      - "00:22:ee"
+    default_model: "8180"
+    device_type: IP_PHONE
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Algo-(?P<model>[0-9]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^algo_(?P<mac>[0-9a-fA-F]{12})\.conf$'
+      - '^(?P<mac>[0-9a-fA-F]{12})\.conf$'
+      - '^algo\.conf$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        supports_sidecar: false
+        max_sidecars: 0
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "4.2.1"
+    models:
+      "8180":
+        model_id: algo-8180
+        name: "8180"
+        aliases: ["8180 SIP Speaker"]
+        family: SIP-Audio-Alerter
+        max_lines: 2
+        programmable_keys: 0
+      "8186":
+        model_id: algo-8186
+        name: "8186"
+        aliases: ["8186 SIP Horn"]
+        family: SIP-Audio-Alerter
+        max_lines: 2
+        programmable_keys: 0
+      "8188":
+        model_id: algo-8188
+        name: "8188"
+        aliases: ["8188 Ceiling Speaker"]
+        family: SIP-Audio-Alerter
+        max_lines: 2
+        programmable_keys: 0
+      "8198":
+        model_id: algo-8198
+        name: "8198"
+        aliases: ["8198 PoE+ Ceiling Speaker"]
+        family: SIP-Audio-Alerter
+        max_lines: 2
+        programmable_keys: 0
+      "8301":
+        model_id: algo-8301
+        name: "8301"
+        aliases: ["8301 Paging Adapter"]
+        family: Paging-Adapter
+        max_lines: 2
+        programmable_keys: 0
+      "8028":
+        model_id: algo-8028
+        name: "8028"
+        aliases: ["8028 Intercom"]
+        family: SIP-Doorphone
+        max_lines: 1
+        programmable_keys: 1
+      "8039":
+        model_id: algo-8039
+        name: "8039"
+        aliases: ["8039 Video Intercom"]
+        family: SIP-Doorphone
+        max_lines: 1
+        programmable_keys: 1
+      "8128":
+        model_id: algo-8128
+        name: "8128"
+        aliases: ["8128 Strobe"]
+        family: SIP-Strobe
+        max_lines: 1
+        programmable_keys: 0
+      "8138":
+        model_id: algo-8138
+        name: "8138"
+        aliases: ["8138 Multicolor Strobe"]
+        family: SIP-Strobe
+        max_lines: 1
+        programmable_keys: 0
+
+  Mitel:
+    vendor: Mitel
+    ouis:
+      - "08:00:0f"
+      - "00:08:5d"
+    default_model: "6867i"
+    device_type: IP_PHONE
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Aastra(?P<model>[0-9A-Za-z]+)/(?P<firmware>[0-9.]+)'
+      - 'Mitel (?P<model>[0-9A-Za-z]+) (?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^(?P<mac>[0-9a-fA-F]{12})\.cfg$'
+      - '^aastra\.cfg$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 6
+        supports_sidecar: true
+        max_sidecars: 3
+        wallpaper_param_key: "background image"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "6.3.0"
+      6800i:
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 6
+      6900w:
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 12
+        wifi: true
+        bluetooth: true
+        default_firmware: "6.4.0"
+    models:
+      6863i:
+        model_id: mitel-6863i
+        name: "6863i"
+        family: 6800i
+        max_lines: 2
+        programmable_keys: 3
+        supports_sidecar: false
+        max_sidecars: 0
+        lcd_resolution: "128x48"
+      6865i:
+        model_id: mitel-6865i
+        name: "6865i"
+        family: 6800i
+        max_lines: 9
+        programmable_keys: 8
+        lcd_resolution: "128x48"
+      6867i:
+        model_id: mitel-6867i
+        name: "6867i"
+        family: 6800i
+        max_lines: 9
+        programmable_keys: 20
+        lcd_resolution: "320x240"
+      6869i:
+        model_id: mitel-6869i
+        name: "6869i"
+        family: 6800i
+        max_lines: 12
+        programmable_keys: 44
+        lcd_resolution: "480x272"
+      6873i:
+        model_id: mitel-6873i
+        name: "6873i"
+        family: 6800i
+        max_lines: 24
+        programmable_keys: 48
+        lcd_resolution: "800x480"
+        bluetooth: true
+      "6910":
+        model_id: mitel-6910
+        name: "6910"
+        family: 6900w
+        max_lines: 8
+        programmable_keys: 8
+        wifi: false
+        bluetooth: false
+        lcd_resolution: "320x240"
+      6920w:
+        model_id: mitel-6920w
+        name: "6920w"
+        aliases: ["6920"]
+        family: 6900w
+        max_lines: 18
+        programmable_keys: 18
+        lcd_resolution: "320x240"
+      6930w:
+        model_id: mitel-6930w
+        name: "6930w"
+        aliases: ["6930"]
+        family: 6900w
+        max_lines: 24
+        programmable_keys: 44
+        lcd_resolution: "480x272"
+      6940w:
+        model_id: mitel-6940w
+        name: "6940w"
+        aliases: ["6940"]
+        family: 6900w
+        max_lines: 24
+        programmable_keys: 96
+        lcd_resolution: "800x480"
+      "6905":
+        model_id: mitel-6905
+        name: "6905"
+        family: 6900w
+        max_lines: 3
+        programmable_keys: 3
+        wifi: false
+        bluetooth: false
+        lcd_resolution: "128x48"
+      "6915":
+        model_id: mitel-6915
+        name: "6915"
+        family: 6900w
+        max_lines: 10
+        programmable_keys: 10
+        wifi: false
+        bluetooth: false
+        lcd_resolution: "320x240"
+      "6920":
+        model_id: mitel-6920
+        name: "6920"
+        family: 6900w
+        max_lines: 18
+        programmable_keys: 18
+        wifi: false
+        bluetooth: false
+        lcd_resolution: "320x240"
+      "6930":
+        model_id: mitel-6930
+        name: "6930"
+        family: 6900w
+        max_lines: 24
+        programmable_keys: 44
+        wifi: false
+        bluetooth: true
+        lcd_resolution: "480x272"
+      "6940":
+        model_id: mitel-6940
+        name: "6940"
+        family: 6900w
+        max_lines: 24
+        programmable_keys: 96
+        wifi: false
+        bluetooth: true
+        lcd_resolution: "800x480"
+      "6970":
+        model_id: mitel-6970
+        name: "6970"
+        family: 6900w
+        device_type: CONFERENCE
+        max_lines: 8
+        programmable_keys: 24
+        lcd_resolution: "1280x720"
+
+  Avaya:
+    vendor: Avaya
+    ouis:
+      - "00:1b:4f"
+      - "00:04:0d"
+      - "c8:1f:ea"
+    default_model: "J179"
+    device_type: IP_PHONE
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Avaya (?P<model>J[0-9]+) IP Phone (?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^46xxsettings\.txt$'
+      - '^(?P<mac>[0-9a-fA-F]{12})\.txt$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "320x240"
+        pages_count: 3
+        keys_per_page: 8
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "BACKGROUND_IMAGE"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "4.1.0.0"
+      J-Series:
+        lcd_resolution: "320x240"
+        pages_count: 3
+        keys_per_page: 8
+    models:
+      J129:
+        model_id: avaya-j129
+        name: "J129"
+        family: J-Series
+        max_lines: 2
+        programmable_keys: 3
+        lcd_resolution: "128x32"
+        pages_count: 1
+        keys_per_page: 3
+      J139:
+        model_id: avaya-j139
+        name: "J139"
+        family: J-Series
+        max_lines: 4
+        programmable_keys: 12
+        lcd_resolution: "320x240"
+        pages_count: 3
+        keys_per_page: 4
+      J159:
+        model_id: avaya-j159
+        name: "J159"
+        family: J-Series
+        max_lines: 12
+        programmable_keys: 48
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 12
+        wifi: true
+      J169:
+        model_id: avaya-j169
+        name: "J169"
+        family: J-Series
+        max_lines: 8
+        programmable_keys: 24
+        supports_sidecar: true
+        max_sidecars: 3
+        lcd_resolution: "320x240"
+      J179:
+        model_id: avaya-j179
+        name: "J179"
+        family: J-Series
+        max_lines: 8
+        programmable_keys: 24
+        supports_sidecar: true
+        max_sidecars: 3
+        wifi: true
+        bluetooth: true
+        lcd_resolution: "320x240"
+      J189:
+        model_id: avaya-j189
+        name: "J189"
+        family: J-Series
+        max_lines: 16
+        programmable_keys: 48
+        supports_sidecar: true
+        max_sidecars: 2
+        wifi: true
+        bluetooth: true
+        lcd_resolution: "480x272"
+      K155:
+        model_id: avaya-k155
+        name: "K155"
+        family: Vantage
+        max_lines: 12
+        programmable_keys: 36
+        wifi: true
+        bluetooth: true
+        lcd_resolution: "800x480"
+      K175:
+        model_id: avaya-k175
+        name: "K175"
+        family: Vantage
+        max_lines: 16
+        programmable_keys: 48
+        wifi: true
+        bluetooth: true
+        lcd_resolution: "1280x800"
+      B179:
+        model_id: avaya-b179
+        name: "B179"
+        family: B-Series
+        device_type: CONFERENCE
+        max_lines: 2
+        programmable_keys: 5
+        lcd_resolution: "128x64"
+      B199:
+        model_id: avaya-b199
+        name: "B199"
+        family: B-Series
+        device_type: CONFERENCE
+        max_lines: 4
+        programmable_keys: 12
+        bluetooth: true
+        lcd_resolution: "720x1280"
+
+  Alcatel:
+    vendor: Alcatel
+    ouis:
+      - "00:80:9f"
+      - "d8:84:66"
+    default_model: "M5"
+    device_type: IP_PHONE
+    config_format: XML
+    content_type: application/xml
+    user_agent_regexes:
+      - 'ALE (?P<model>[A-Za-z0-9]+) (?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^config\.(?P<mac>[0-9a-fA-F]{12})\.xml$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "320x240"
+        pages_count: 3
+        keys_per_page: 8
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "Setting.WallpaperUrl"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "2.14.0"
+      Myriad:
+        supports_sidecar: true
+        max_sidecars: 3
+        bluetooth: true
+      Halo:
+        lcd_resolution: "132x64"
+        pages_count: 2
+        keys_per_page: 3
+    models:
+      M3:
+        model_id: ale-m3
+        name: "M3"
+        aliases: ["Myriad M3"]
+        family: Myriad
+        max_lines: 8
+        programmable_keys: 20
+        lcd_resolution: "240x120"
+      M5:
+        model_id: ale-m5
+        name: "M5"
+        aliases: ["Myriad M5"]
+        family: Myriad
+        max_lines: 8
+        programmable_keys: 28
+        lcd_resolution: "320x240"
+      M7:
+        model_id: ale-m7
+        name: "M7"
+        aliases: ["Myriad M7"]
+        family: Myriad
+        max_lines: 12
+        programmable_keys: 40
+        lcd_resolution: "480x272"
+        wifi: true
+      M8:
+        model_id: ale-m8
+        name: "M8"
+        aliases: ["Myriad M8"]
+        family: Myriad
+        max_lines: 20
+        programmable_keys: 72
+        lcd_resolution: "800x480"
+        wifi: true
+      H2P:
+        model_id: ale-h2p
+        name: "H2P"
+        aliases: ["Halo H2P"]
+        family: Halo
+        max_lines: 2
+        programmable_keys: 2
+      H3G:
+        model_id: ale-h3g
+        name: "H3G"
+        aliases: ["Halo H3G"]
+        family: Halo
+        max_lines: 3
+        programmable_keys: 6
+      H6:
+        model_id: ale-h6
+        name: "H6"
+        aliases: ["Halo H6"]
+        family: Halo
+        max_lines: 4
+        programmable_keys: 12
+        lcd_resolution: "320x240"
+      8028s:
+        model_id: ale-8028s
+        name: "8028s"
+        family: DeskPhone
+        max_lines: 4
+        programmable_keys: 12
+        lcd_resolution: "240x64"
+      8058s:
+        model_id: ale-8058s
+        name: "8058s"
+        family: DeskPhone
+        max_lines: 6
+        programmable_keys: 24
+        lcd_resolution: "480x272"
+      8068s:
+        model_id: ale-8068s
+        name: "8068s"
+        family: DeskPhone
+        max_lines: 8
+        programmable_keys: 40
+        bluetooth: true
+        lcd_resolution: "480x272"
+      8078s:
+        model_id: ale-8078s
+        name: "8078s"
+        family: DeskPhone
+        max_lines: 12
+        programmable_keys: 64
+        bluetooth: true
+        lcd_resolution: "800x480"
+
+  Htek:
+    vendor: Htek
+    ouis:
+      - "00:1f:c1"
+    default_model: "UC924"
+    device_type: IP_PHONE
+    config_format: XML
+    content_type: application/xml
+    user_agent_regexes:
+      - 'Htek (?P<model>UC[0-9A-Za-z]+) (?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^cfg(?P<mac>[0-9a-fA-F]{12})\.xml$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 7
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "P20000"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "2.0.4.6"
+    models:
+      UC902:
+        model_id: htek-uc902
+        name: "UC902"
+        family: UC9xx
+        max_lines: 2
+        programmable_keys: 2
+        lcd_resolution: "132x48"
+        pages_count: 1
+        keys_per_page: 2
+      UC903:
+        model_id: htek-uc903
+        name: "UC903"
+        family: UC9xx
+        max_lines: 3
+        programmable_keys: 6
+        lcd_resolution: "192x64"
+        pages_count: 2
+        keys_per_page: 3
+      UC912G:
+        model_id: htek-uc912g
+        name: "UC912G"
+        family: UC9xx
+        max_lines: 4
+        programmable_keys: 12
+        lcd_resolution: "192x64"
+        pages_count: 3
+        keys_per_page: 4
+      UC923:
+        model_id: htek-uc923
+        name: "UC923"
+        family: UC9xx
+        max_lines: 6
+        programmable_keys: 20
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 5
+      UC924:
+        model_id: htek-uc924
+        name: "UC924"
+        family: UC9xx
+        max_lines: 12
+        programmable_keys: 28
+        supports_sidecar: true
+        max_sidecars: 6
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 7
+      UC926E:
+        model_id: htek-uc926e
+        name: "UC926E"
+        family: UC9xx
+        max_lines: 16
+        programmable_keys: 36
+        supports_sidecar: true
+        max_sidecars: 6
+        wifi: true
+        bluetooth: true
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 9
+      UC921E:
+        model_id: htek-uc921e
+        name: "UC921E"
+        family: UC9xx
+        max_lines: 4
+        programmable_keys: 12
+        wifi: true
+        bluetooth: true
+        lcd_resolution: "320x240"
+      UC924E:
+        model_id: htek-uc924e
+        name: "UC924E"
+        family: UC9xx
+        max_lines: 12
+        programmable_keys: 28
+        supports_sidecar: true
+        max_sidecars: 6
+        wifi: true
+        bluetooth: true
+        lcd_resolution: "320x240"
+      UC926:
+        model_id: htek-uc926
+        name: "UC926"
+        family: UC9xx
+        max_lines: 16
+        programmable_keys: 36
+        supports_sidecar: true
+        max_sidecars: 6
+        lcd_resolution: "480x272"
+
+  AudioCodes:
+    vendor: AudioCodes
+    ouis:
+      - "00:90:8f"
+    default_model: "445HD"
+    device_type: IP_PHONE
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'AUDC-IPPhone-(?P<model>[0-9A-Za-z]+)/(?P<firmware>[0-9.]+)'
+      - 'AudioCodes (?P<model>MP-[0-9]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^(?P<mac>[0-9a-fA-F]{12})\.cfg$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "480x272"
+        pages_count: 2
+        keys_per_page: 6
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "personal_settings/background_url"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "3.4.8"
+      MediaPack:
+        device_type: GATEWAY
+        poe: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        default_firmware: "6.60A.362"
+    models:
+      405HD:
+        model_id: audiocodes-405hd
+        name: "405HD"
+        family: 400HD
+        max_lines: 2
+        programmable_keys: 4
+        lcd_resolution: "132x64"
+      420HD:
+        model_id: audiocodes-420hd
+        name: "420HD"
+        family: 400HD
+        max_lines: 2
+        programmable_keys: 4
+        lcd_resolution: "128x48"
+      430HD:
+        model_id: audiocodes-430hd
+        name: "430HD"
+        family: 400HD
+        max_lines: 6
+        programmable_keys: 12
+        lcd_resolution: "132x64"
+      440HD:
+        model_id: audiocodes-440hd
+        name: "440HD"
+        family: 400HD
+        max_lines: 6
+        programmable_keys: 12
+        lcd_resolution: "132x64"
+      445HD:
+        model_id: audiocodes-445hd
+        name: "445HD"
+        family: 400HD
+        max_lines: 12
+        programmable_keys: 24
+        supports_sidecar: true
+        max_sidecars: 1
+        lcd_resolution: "480x272"
+        bluetooth: true
+      450HD:
+        model_id: audiocodes-450hd
+        name: "450HD"
+        family: 400HD
+        max_lines: 8
+        programmable_keys: 24
+        supports_sidecar: true
+        max_sidecars: 1
+        lcd_resolution: "800x480"
+        wifi: true
+        bluetooth: true
+      C450HD:
+        model_id: audiocodes-c450hd
+        name: "C450HD"
+        family: 400HD
+        max_lines: 8
+        programmable_keys: 24
+        lcd_resolution: "800x480"
+        wifi: true
+        bluetooth: true
+      MP-112:
+        model_id: audiocodes-mp-112
+        name: "MP-112"
+        family: MediaPack
+        device_type: GATEWAY
+        max_lines: 2
+        programmable_keys: 0
+      MP-114:
+        model_id: audiocodes-mp-114
+        name: "MP-114"
+        family: MediaPack
+        device_type: GATEWAY
+        max_lines: 4
+        programmable_keys: 0
+      MP-118:
+        model_id: audiocodes-mp-118
+        name: "MP-118"
+        family: MediaPack
+        device_type: GATEWAY
+        max_lines: 8
+        programmable_keys: 0
+      MP-124:
+        model_id: audiocodes-mp-124
+        name: "MP-124"
+        family: MediaPack
+        device_type: GATEWAY
+        max_lines: 24
+        programmable_keys: 0
+      MP-1288:
+        model_id: audiocodes-mp-1288
+        name: "MP-1288"
+        family: MediaPack
+        device_type: GATEWAY
+        max_lines: 288
+        programmable_keys: 0
+
+  Patton:
+    vendor: Patton
+    ouis:
+      - "00:a0:ba"
+    default_model: "SN4114"
+    device_type: GATEWAY
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Patton (?P<model>SN[0-9]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^sn_(?P<mac>[0-9a-fA-F]{12})\.cfg$'
+    family_defaults:
+      _default:
+        device_type: GATEWAY
+        poe: false
+        wifi: false
+        bluetooth: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        supports_sidecar: false
+        max_sidecars: 0
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "3.22.2"
+    models:
+      SN4112:
+        model_id: patton-sn4112
+        name: "SN4112"
+        family: SmartNode
+        max_lines: 2
+        programmable_keys: 0
+      SN4114:
+        model_id: patton-sn4114
+        name: "SN4114"
+        family: SmartNode
+        max_lines: 4
+        programmable_keys: 0
+      SN4116:
+        model_id: patton-sn4116
+        name: "SN4116"
+        family: SmartNode
+        max_lines: 6
+        programmable_keys: 0
+      SN4118:
+        model_id: patton-sn4118
+        name: "SN4118"
+        family: SmartNode
+        max_lines: 8
+        programmable_keys: 0
+      SN4141:
+        model_id: patton-sn4141
+        name: "SN4141"
+        family: SmartNode
+        max_lines: 8
+        programmable_keys: 0
+      SN4316:
+        model_id: patton-sn4316
+        name: "SN4316"
+        family: SmartNode
+        max_lines: 16
+        programmable_keys: 0
+      SN4324:
+        model_id: patton-sn4324
+        name: "SN4324"
+        family: SmartNode
+        max_lines: 24
+        programmable_keys: 0
+      SN4332:
+        model_id: patton-sn4332
+        name: "SN4332"
+        family: SmartNode
+        max_lines: 32
+        programmable_keys: 0
+      SN4638:
+        model_id: patton-sn4638
+        name: "SN4638"
+        family: SmartNode
+        max_lines: 8
+        programmable_keys: 0
+      SN4970:
+        model_id: patton-sn4970
+        name: "SN4970"
+        family: SmartNode
+        max_lines: 120
+        programmable_keys: 0
+
+  2N:
+    vendor: 2N
+    ouis:
+      - "7c:1e:b3"
+      - "00:0c:ee"
+    default_model: "IP Verso"
+    device_type: INTERCOM
+    config_format: XML
+    content_type: application/xml
+    user_agent_regexes:
+      - '2N (?P<model>IP [A-Za-z]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^2n_(?P<mac>[0-9a-fA-F]{12})\.xml$'
+    family_defaults:
+      _default:
+        device_type: INTERCOM
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 2
+        supports_sidecar: false
+        max_sidecars: 0
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "2.41.0"
+    models:
+      IP Verso:
+        model_id: 2n-ip-verso
+        name: "IP Verso"
+        family: Intercom
+        max_lines: 2
+        programmable_keys: 6
+        bluetooth: true
+      IP Solo:
+        model_id: 2n-ip-solo
+        name: "IP Solo"
+        family: Intercom
+        max_lines: 1
+        programmable_keys: 1
+      IP Force:
+        model_id: 2n-ip-force
+        name: "IP Force"
+        family: Intercom
+        max_lines: 2
+        programmable_keys: 4
+      IP Uni:
+        model_id: 2n-ip-uni
+        name: "IP Uni"
+        family: Intercom
+        max_lines: 1
+        programmable_keys: 2
+      IP Base:
+        model_id: 2n-ip-base
+        name: "IP Base"
+        family: Intercom
+        max_lines: 1
+        programmable_keys: 2
+      IP Style:
+        model_id: 2n-ip-style
+        name: "IP Style"
+        family: Intercom
+        max_lines: 4
+        programmable_keys: 12
+        has_screen: true
+        lcd_resolution: "1280x800"
+      IP Vario:
+        model_id: 2n-ip-vario
+        name: "IP Vario"
+        family: Intercom
+        max_lines: 2
+        programmable_keys: 6
+      IP Safety:
+        model_id: 2n-ip-safety
+        name: "IP Safety"
+        family: Intercom
+        max_lines: 1
+        programmable_keys: 1
+
+  CyberData:
+    vendor: CyberData
+    ouis:
+      - "00:20:f7"
+    default_model: "011394 Ceiling Speaker"
+    device_type: PAGING_ADAPTER
+    config_format: XML
+    content_type: application/xml
+    user_agent_regexes:
+      - 'CyberData-(?P<model>[0-9]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^cyberdata_(?P<mac>[0-9a-fA-F]{12})\.xml$'
+    family_defaults:
+      _default:
+        device_type: PAGING_ADAPTER
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+        supports_sidecar: false
+        max_sidecars: 0
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "21.1.0"
+    models:
+      011394 Ceiling Speaker:
+        model_id: cyberdata-011394
+        name: "011394 Ceiling Speaker"
+        aliases: ["011394"]
+        family: Speaker
+        max_lines: 2
+        programmable_keys: 0
+      011457 Intercom:
+        model_id: cyberdata-011457
+        name: "011457 Intercom"
+        aliases: ["011457"]
+        family: Intercom
+        device_type: INTERCOM
+        max_lines: 1
+        programmable_keys: 1
+      011233 Paging Server:
+        model_id: cyberdata-011233
+        name: "011233 Paging Server"
+        aliases: ["011233"]
+        family: Paging
+        max_lines: 4
+        programmable_keys: 0
+      011186 Outdoor Intercom:
+        model_id: cyberdata-011186
+        name: "011186 Outdoor Intercom"
+        aliases: ["011186"]
+        family: Intercom
+        device_type: INTERCOM
+        max_lines: 1
+        programmable_keys: 1
+      011393 Wall Speaker:
+        model_id: cyberdata-011393
+        name: "011393 Wall Speaker"
+        aliases: ["011393"]
+        family: Speaker
+        max_lines: 2
+        programmable_keys: 0
+      011488 Strobe:
+        model_id: cyberdata-011488
+        name: "011488 Strobe"
+        aliases: ["011488"]
+        family: Strobe
+        max_lines: 1
+        programmable_keys: 0
+
+  Panasonic:
+    vendor: Panasonic
+    ouis:
+      - "00:80:f0"
+      - "08:00:23"
+      - "b4:2e:99"
+    default_model: "KX-HDV230"
+    device_type: IP_PHONE
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Panasonic_(?P<model>KX-[A-Za-z0-9]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^Config(?P<mac>[0-9a-fA-F]{12})\.cfg$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "320x240"
+        pages_count: 2
+        keys_per_page: 12
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "WALLPAPER_URL"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "11.65"
+      DECT:
+        device_type: DECT
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 0
+    models:
+      KX-HDV100:
+        model_id: panasonic-kx-hdv100
+        name: "KX-HDV100"
+        family: HDV
+        max_lines: 1
+        programmable_keys: 2
+        poe: false
+        lcd_resolution: "132x64"
+      KX-HDV130:
+        model_id: panasonic-kx-hdv130
+        name: "KX-HDV130"
+        family: HDV
+        max_lines: 2
+        programmable_keys: 2
+        lcd_resolution: "132x64"
+      KX-HDV230:
+        model_id: panasonic-kx-hdv230
+        name: "KX-HDV230"
+        family: HDV
+        max_lines: 6
+        programmable_keys: 24
+        supports_sidecar: true
+        max_sidecars: 5
+      KX-HDV330:
+        model_id: panasonic-kx-hdv330
+        name: "KX-HDV330"
+        family: HDV
+        max_lines: 12
+        programmable_keys: 24
+        supports_sidecar: true
+        max_sidecars: 5
+        lcd_resolution: "480x272"
+        wifi: true
+        bluetooth: true
+      KX-HDV430:
+        model_id: panasonic-kx-hdv430
+        name: "KX-HDV430"
+        family: HDV
+        max_lines: 16
+        programmable_keys: 24
+        supports_sidecar: true
+        max_sidecars: 5
+        lcd_resolution: "480x272"
+        wifi: true
+        bluetooth: true
+      KX-TGP600:
+        model_id: panasonic-kx-tgp600
+        name: "KX-TGP600"
+        family: DECT
+        device_type: DECT
+        max_lines: 8
+        programmable_keys: 0
+      KX-TGP700:
+        model_id: panasonic-kx-tgp700
+        name: "KX-TGP700"
+        family: DECT
+        device_type: DECT
+        max_lines: 16
+        programmable_keys: 0
+      KX-UT123:
+        model_id: panasonic-kx-ut123
+        name: "KX-UT123"
+        family: UT
+        max_lines: 3
+        programmable_keys: 3
+        lcd_resolution: "242x55"
+      KX-UT136:
+        model_id: panasonic-kx-ut136
+        name: "KX-UT136"
+        family: UT
+        max_lines: 6
+        programmable_keys: 24
+        lcd_resolution: "242x109"
+
+  Cetis:
+    vendor: Cetis
+    ouis:
+      - "00:1c:97"
+    default_model: "Teledex M Series"
+    device_type: HOSPITALITY
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Cetis-(?P<model>[A-Za-z0-9_-]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^cetis_(?P<mac>[0-9a-fA-F]{12})\.cfg$'
+    family_defaults:
+      _default:
+        device_type: HOSPITALITY
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 10
+        supports_sidecar: false
+        max_sidecars: 0
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "3.0.4"
+    models:
+      Teledex M Series:
+        model_id: cetis-teledex-m
+        name: "Teledex M Series"
+        family: Teledex
+        max_lines: 2
+        programmable_keys: 10
+        bluetooth: true
+      Teledex I Series:
+        model_id: cetis-teledex-i
+        name: "Teledex I Series"
+        family: Teledex
+        max_lines: 2
+        programmable_keys: 10
+      Teledex E Series:
+        model_id: cetis-teledex-e
+        name: "Teledex E Series"
+        family: Teledex
+        max_lines: 2
+        programmable_keys: 8
+      TeleMatrix 3300:
+        model_id: cetis-telematrix-3300
+        name: "TeleMatrix 3300"
+        family: TeleMatrix
+        max_lines: 2
+        programmable_keys: 10
+      TeleMatrix 9600:
+        model_id: cetis-telematrix-9600
+        name: "TeleMatrix 9600"
+        family: TeleMatrix
+        max_lines: 2
+        programmable_keys: 10
+        wifi: true
+      Scitec Aegis:
+        model_id: cetis-scitec-aegis
+        name: "Scitec Aegis"
+        family: Scitec
+        max_lines: 1
+        programmable_keys: 5
+
+  Sangoma:
+    vendor: Sangoma
+    ouis:
+      - "00:50:58"
+      - "00:19:15"
+    default_model: "P330"
+    device_type: IP_PHONE
+    config_format: XML
+    content_type: application/xml
+    user_agent_regexes:
+      - 'Sangoma (?P<model>[DSP][0-9]+) (?P<firmware>[0-9.]+)'
+      - 'Digium (?P<model>D[0-9]+) (?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^sangoma_(?P<mac>[0-9a-fA-F]{12})\.xml$'
+    family_defaults:
+      _default:
+        device_type: IP_PHONE
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: true
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 6
+        supports_sidecar: false
+        max_sidecars: 0
+        wallpaper_param_key: "display.wallpaper_url"
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "4.18.2"
+      D-Series:
+        lcd_resolution: "320x240"
+        pages_count: 4
+        keys_per_page: 5
+        default_firmware: "2.9.15"
+      P-Series:
+        lcd_resolution: "480x272"
+        pages_count: 4
+        keys_per_page: 6
+        supports_sidecar: true
+        max_sidecars: 2
+        default_firmware: "4.18.2"
+    models:
+      D40:
+        model_id: sangoma-d40
+        name: "D40"
+        family: D-Series
+        max_lines: 2
+        programmable_keys: 2
+        lcd_resolution: "128x64"
+      D50:
+        model_id: sangoma-d50
+        name: "D50"
+        family: D-Series
+        max_lines: 4
+        programmable_keys: 10
+        lcd_resolution: "128x64"
+      D60:
+        model_id: sangoma-d60
+        name: "D60"
+        family: D-Series
+        max_lines: 2
+        programmable_keys: 2
+      D62:
+        model_id: sangoma-d62
+        name: "D62"
+        family: D-Series
+        max_lines: 2
+        programmable_keys: 2
+      D65:
+        model_id: sangoma-d65
+        name: "D65"
+        family: D-Series
+        max_lines: 6
+        programmable_keys: 40
+        supports_sidecar: true
+        max_sidecars: 6
+        bluetooth: true
+      D80:
+        model_id: sangoma-d80
+        name: "D80"
+        family: D-Series
+        max_lines: 6
+        programmable_keys: 100
+        lcd_resolution: "800x1280"
+        bluetooth: true
+      P310:
+        model_id: sangoma-p310
+        name: "P310"
+        family: P-Series
+        max_lines: 2
+        programmable_keys: 2
+        lcd_resolution: "320x240"
+        supports_sidecar: false
+        max_sidecars: 0
+      P315:
+        model_id: sangoma-p315
+        name: "P315"
+        family: P-Series
+        max_lines: 2
+        programmable_keys: 2
+        lcd_resolution: "320x240"
+        supports_sidecar: false
+        max_sidecars: 0
+      P320:
+        model_id: sangoma-p320
+        name: "P320"
+        family: P-Series
+        max_lines: 4
+        programmable_keys: 16
+        lcd_resolution: "480x272"
+      P325:
+        model_id: sangoma-p325
+        name: "P325"
+        family: P-Series
+        max_lines: 6
+        programmable_keys: 24
+        lcd_resolution: "480x272"
+      P330:
+        model_id: sangoma-p330
+        name: "P330"
+        family: P-Series
+        max_lines: 12
+        programmable_keys: 48
+        lcd_resolution: "480x272"
+        wifi: true
+        bluetooth: true
+      P370:
+        model_id: sangoma-p370
+        name: "P370"
+        family: P-Series
+        max_lines: 16
+        programmable_keys: 64
+        lcd_resolution: "1280x800"
+        wifi: true
+        bluetooth: true
+      S305:
+        model_id: sangoma-s305
+        name: "S305"
+        family: S-Series
+        max_lines: 2
+        programmable_keys: 4
+        lcd_resolution: "192x64"
+      S505:
+        model_id: sangoma-s505
+        name: "S505"
+        family: S-Series
+        max_lines: 4
+        programmable_keys: 28
+        lcd_resolution: "320x240"
+      S705:
+        model_id: sangoma-s705
+        name: "S705"
+        family: S-Series
+        max_lines: 6
+        programmable_keys: 45
+        supports_sidecar: true
+        max_sidecars: 5
+        wifi: true
+        bluetooth: true
+        lcd_resolution: "480x272"
+
+  Zenitel:
+    vendor: Zenitel
+    ouis:
+      - "00:13:f8"
+    default_model: "TCIS-1"
+    device_type: INTERCOM
+    config_format: CFG
+    content_type: text/plain
+    user_agent_regexes:
+      - 'Zenitel-(?P<model>T[A-Za-z0-9-]+)/(?P<firmware>[0-9.]+)'
+    boot_filename_regexes:
+      - '^zenitel_(?P<mac>[0-9a-fA-F]{12})\.cfg$'
+    family_defaults:
+      _default:
+        device_type: INTERCOM
+        poe: true
+        wifi: false
+        bluetooth: false
+        has_screen: false
+        lcd_resolution: "none"
+        pages_count: 1
+        keys_per_page: 1
+        supports_sidecar: false
+        max_sidecars: 0
+        blf_pickup_code_prefix: "*8"
+        default_firmware: "7.3.3.1"
+    models:
+      TCIS-1:
+        model_id: zenitel-tcis-1
+        name: "TCIS-1"
+        family: Turbine
+        max_lines: 1
+        programmable_keys: 1
+      TCIS-2:
+        model_id: zenitel-tcis-2
+        name: "TCIS-2"
+        family: Turbine
+        max_lines: 1
+        programmable_keys: 1
+      TCIS-3:
+        model_id: zenitel-tcis-3
+        name: "TCIS-3"
+        family: Turbine
+        max_lines: 1
+        programmable_keys: 1
+      TCIS-4:
+        model_id: zenitel-tcis-4
+        name: "TCIS-4"
+        family: Turbine
+        max_lines: 1
+        programmable_keys: 2
+      TCIS-5:
+        model_id: zenitel-tcis-5
+        name: "TCIS-5"
+        family: Turbine
+        max_lines: 1
+        programmable_keys: 2
+      TCIS-6:
+        model_id: zenitel-tcis-6
+        name: "TCIS-6"
+        family: Turbine
+        max_lines: 2
+        programmable_keys: 4
+        has_screen: true
+        lcd_resolution: "128x64"
+      TCIV-3:
+        model_id: zenitel-tciv-3
+        name: "TCIV-3"
+        family: TurbineVideo
+        max_lines: 1
+        programmable_keys: 1
+      TCIV-6:
+        model_id: zenitel-tciv-6
+        name: "TCIV-6"
+        family: TurbineVideo
+        max_lines: 2
+        programmable_keys: 4
+        has_screen: true
+        lcd_resolution: "128x64"
+      TKIS-2:
+        model_id: zenitel-tkis-2
+        name: "TKIS-2"
+        family: Kit
+        max_lines: 1
+        programmable_keys: 2

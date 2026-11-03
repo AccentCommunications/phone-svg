@@ -1,0 +1,543 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="t58w-cam-title t58w-cam-desc">
+  <title id="t58w-cam-title">Yealink SIP-T58W Pro with Camera (CAM50 + BTH58 Cordless Handset)</title>
+  <desc id="t58w-cam-desc">Front-view hardware-accurate vector diagram of the Yealink SIP-T58W Pro with Camera Smart Business Video IP Phone featuring an adjustable raised 7-inch (1024x600) capacitive Android touchscreen display module with top-mounted Yealink CAM50 2MP HD camera pod (multi-coated lens, privacy shutter ring, and green status LED), connected via a central silver-grey hinge neck to the main chassis deck with the cordless Yealink BTH58 Bluetooth HD handset (featuring top Bluetooth icon, green status LED bar, and bottom HD dot-matrix emblem), left-side Hold, Transfer, Message, and Volume rocker keys, center 12 ergonomic squircle numeric keypad buttons, right-side Headset, Mute, Redial, and wide Speakerphone keys, and a brushed silver metallic bottom accent strip.</desc>
+
+  <defs>
+    <!-- Matte Charcoal Slate Base Chassis Gradients -->
+    <linearGradient id="t58CamBaseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#353b45"/>
+      <stop offset="86%" stop-color="#252a32"/>
+      <stop offset="100%" stop-color="#191c22"/>
+    </linearGradient>
+
+    <linearGradient id="t58CamCradleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#323842"/>
+      <stop offset="100%" stop-color="#1d2128"/>
+    </linearGradient>
+
+    <!-- Signature T5-Series Brushed Silver Metallic Chin Trim Strip -->
+    <linearGradient id="t58CamSilverStrip" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="18%" stop-color="#e2e8f0"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="72%" stop-color="#f8fafc"/>
+      <stop offset="88%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+
+    <!-- Clean Uniform Raised Piano-Black Display Bezel (No Studio Glare) -->
+    <linearGradient id="t58CamBezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14171d"/>
+      <stop offset="100%" stop-color="#0d0f14"/>
+    </linearGradient>
+
+    <!-- Brushed Silver-Grey Central Hinge Neck (Authentic T58W Neck Color) -->
+    <linearGradient id="t58CamHingeNeckGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="25%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="78%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+
+    <!-- Angular BTH58 Cordless Handset Back Gradients -->
+    <linearGradient id="t58CamHandsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d2127"/>
+      <stop offset="12%" stop-color="#3b424d"/>
+      <stop offset="22%" stop-color="#2e343d"/>
+      <stop offset="50%" stop-color="#282d35"/>
+      <stop offset="78%" stop-color="#2e343d"/>
+      <stop offset="88%" stop-color="#3b424d"/>
+      <stop offset="100%" stop-color="#1d2127"/>
+    </linearGradient>
+
+    <linearGradient id="t58CamHandsetSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.1"/>
+      <stop offset="8%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="92%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Physical Button Gradients (Clean Vertical Linear Gradients) -->
+    <linearGradient id="t58CamDialKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#b8c2ce"/>
+    </linearGradient>
+
+    <linearGradient id="t58CamFuncKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#414854"/>
+      <stop offset="100%" stop-color="#282d35"/>
+    </linearGradient>
+
+    <!-- Yealink Signature T58W Pro Blue-Horizon 7" Capacitive Touch Wallpaper -->
+    <linearGradient id="t58CamTouchSkyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="42%" stop-color="#38bdf8"/>
+      <stop offset="78%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+
+    <linearGradient id="t58CamTouchWaveDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2952"/>
+      <stop offset="60%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+
+    <linearGradient id="t58CamTouchWaveMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e40af" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <!-- CAM50 Multi-Coated Camera Lens Radial Gradient -->
+    <radialGradient id="t58CamLensGrad" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="30%" stop-color="#0f172a"/>
+      <stop offset="75%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </radialGradient>
+
+    <!-- Subtle Drop Shadows -->
+    <filter id="t58CamChassisShadow" x="-8%" y="-8%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="t58CamHandsetShadow" x="-15%" y="-5%" width="135%" height="114%">
+      <feDropShadow dx="4" dy="9" stdDeviation="7.5" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+
+    <filter id="t58CamFloatingBezelShadow" x="-6%" y="-6%" width="114%" height="118%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.58"/>
+    </filter>
+
+    <clipPath id="t58CamScreenClip">
+      <rect x="0" y="0" width="416" height="244" rx="2"/>
+    </clipPath>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- YEALINK SIP-T58W PRO WITH CAMERA HARDWARE CHASSIS                       -->
+  <!-- ======================================================================= -->
+  <g filter="url(#t58CamChassisShadow)">
+
+    <!-- 1. CENTRAL ADJUSTABLE DISPLAY HINGE NECK (Silver-Grey Collar) -->
+    <rect x="492" y="392" width="224" height="24" fill="url(#t58CamHingeNeckGrad)" stroke="#475569" stroke-width="1.2"/>
+    <line x1="492" y1="397" x2="716" y2="397" stroke="#0f172a" stroke-width="1.5" stroke-opacity="0.5"/>
+    <line x1="492" y1="411" x2="716" y2="411" stroke="#334155" stroke-width="1.2"/>
+
+    <!-- 2. MAIN LOWER KEYPAD CHASSIS DECK (y=412..784) -->
+    <path d="M 340 412
+             L 818 412
+             Q 842 412 842 436
+             L 842 758
+             Q 842 784 814 784
+             L 340 784
+             Z"
+          fill="url(#t58CamBaseGrad)" stroke="#474f5c" stroke-width="1.5"/>
+
+    <!-- 3. LEFT HANDSET CRADLE TOWER SECTION (Stepped High at y=164) -->
+    <path d="M 118 164
+             L 328 164
+             Q 348 164 348 184
+             L 348 784
+             L 118 784
+             Q 90 784 90 756
+             L 90 192
+             Q 90 164 118 164
+             Z"
+          fill="url(#t58CamCradleGrad)" stroke="#474f5c" stroke-width="1.5"/>
+
+    <!-- Signature T5-Series Brushed Silver Metallic Front Accent Strip (y=728..756) -->
+    <rect x="91" y="728" width="750" height="28" fill="url(#t58CamSilverStrip)"/>
+    <line x1="91" y1="728" x2="841" y2="728" stroke="#181b20" stroke-width="1.5"/>
+    <line x1="91" y1="756" x2="841" y2="756" stroke="#14171c" stroke-width="2"/>
+
+    <!-- Dark Bottom Base Lip Below Silver Strip (y=756..784) -->
+    <path d="M 91 756
+             L 841 756
+             L 841 758
+             Q 841 783 814 783
+             L 118 783
+             Q 91 783 91 756
+             Z"
+          fill="#15181e"/>
+
+    <!-- Vertical Cradle Seam & Bevel Highlight (at x=348) -->
+    <line x1="348" y1="184" x2="348" y2="728" stroke="#15181e" stroke-width="2.8"/>
+    <line x1="350.5" y1="413" x2="350.5" y2="728" stroke="#49515f" stroke-width="1" stroke-opacity="0.65"/>
+
+    <!-- Recessed Handset Cradle Well Rim -->
+    <rect x="108" y="178" width="212" height="538" rx="14" fill="#15181e" stroke="#2c313a" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- 4. ON-HOOK CORDLESS BTH58 BLUETOOTH HANDSET (Zero Coiled Cord)        -->
+    <!-- ===================================================================== -->
+    <g id="handset" filter="url(#t58CamHandsetShadow)">
+      <!-- Angular T5-Series BTH58 Cordless Handset Silhouette with Chamfered Corners -->
+      <path d="M 152 130
+               L 276 130
+               L 304 156
+               L 298 678
+               L 274 704
+               L 154 704
+               L 130 678
+               L 124 156
+               Z"
+            fill="url(#t58CamHandsetGrad)" stroke="#4c5462" stroke-width="1.5" stroke-linejoin="round"/>
+
+      <path d="M 152 130
+               L 276 130
+               L 304 156
+               L 298 678
+               L 274 704
+               L 154 704
+               L 130 678
+               L 124 156
+               Z"
+            fill="url(#t58CamHandsetSheen)" stroke-linejoin="round"/>
+
+      <!-- Crisp Angular Chamfer Facet Lines Along Left & Right Edges of BTH58 Handset -->
+      <polyline points="154,132 144,162 148,672 156,702"
+                fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.6" stroke-linejoin="round"/>
+      <polyline points="274,132 284,162 280,672 272,702"
+                fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.6" stroke-linejoin="round"/>
+
+      <!-- BTH58 Wireless Bluetooth Handset Emblem & Green Status LED Bar Near Top -->
+      <g id="bth58-indicator" transform="translate(214, 158)">
+        <circle cx="0" cy="-1.5" r="7" fill="#0ea5e9" fill-opacity="0.16"/>
+        <polyline points="-2.5,-4.5 2.5,0.5 0,3.5 0,-7.5 2.5,-4.5 -2.5,0.5" fill="none" stroke="#38bdf8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="-1.6" y="10" width="3.2" height="9" rx="1.6" fill="#22c55e"/>
+      </g>
+
+      <!-- Yealink HD Dot-Cluster Emblem Near Bottom of BTH58 Handset Back -->
+      <g transform="translate(214, 608)">
+        <text x="-4" y="5" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="15.5" font-weight="800" text-anchor="middle" letter-spacing="0.6">HD</text>
+        <!-- Iconic Yealink Dot-Matrix Fan Above Right of HD -->
+        <g fill="#94a3b8" opacity="0.85">
+          <circle cx="13" cy="-6" r="1.1"/>
+          <circle cx="16" cy="-4" r="1.1"/>
+          <circle cx="17" cy="-1" r="1.1"/>
+          <circle cx="15" cy="-9" r="0.9"/>
+          <circle cx="19" cy="-6.5" r="0.9"/>
+          <circle cx="20.5" cy="-2.5" r="0.9"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. RAISED FLOATING 7" CAPACITIVE TOUCHSCREEN MODULE (x=372..836)      -->
+    <!--    + TOP-MOUNTED YEALINK CAM50 2MP HD VIDEO CAMERA MODULE             -->
+    <!-- ===================================================================== -->
+    <g id="display-module" filter="url(#t58CamFloatingBezelShadow)">
+      <!-- Top-Mounted Yealink CAM50 2MP HD Camera Module Centered on Top Bezel -->
+      <g id="cam50-module" transform="translate(550, 14)">
+        <!-- Camera Neck Bracket -->
+        <rect x="34" y="36" width="40" height="10" fill="#181c24" stroke="#334155" stroke-width="1"/>
+        <!-- Main CAM50 Rectangular Housing Pod -->
+        <rect x="0" y="0" width="108" height="38" rx="9" fill="url(#t58CamBezelGrad)" stroke="#475569" stroke-width="1.5"/>
+        <rect x="1.5" y="1.5" width="105" height="35" rx="7.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+        <!-- Privacy Shutter Slider Ring & Multi-Coated Glass Lens -->
+        <circle cx="54" cy="19" r="13.5" fill="#1e293b" stroke="#64748b" stroke-width="1.3"/>
+        <circle cx="54" cy="19" r="9" fill="url(#t58CamLensGrad)" stroke="#0f172a" stroke-width="1"/>
+        <circle cx="51" cy="16" r="2.2" fill="#ffffff" fill-opacity="0.72"/>
+        <circle cx="56.5" cy="21.5" r="1" fill="#38bdf8" fill-opacity="0.55"/>
+        <!-- Camera Activity Green LED Indicator (Right of Lens) -->
+        <circle cx="80" cy="19" r="2.4" fill="#22c55e"/>
+        <!-- Privacy Shutter Gear Tab on Top Edge -->
+        <rect x="46" y="-2.5" width="16" height="3" rx="1.2" fill="#475569"/>
+      </g>
+
+      <!-- Clean Uniform Piano-Black Raised 7" Display Tablet Bezel (x=372..836, y=58..396) -->
+      <rect x="372" y="58" width="464" height="338" rx="14" fill="url(#t58CamBezelGrad)" stroke="#383f4b" stroke-width="1.8"/>
+      <rect x="374" y="60" width="460" height="334" rx="12.5" fill="none" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1"/>
+
+      <!-- Top-Right Red MWI / Status LED Lens on Top Bezel Edge (Authentic T58W Detail) -->
+      <rect x="774" y="57.5" width="18" height="4" rx="1.8" fill="#ef4444" stroke="#7f1d1d" stroke-width="0.6"/>
+
+      <!-- Yealink Metallic White Wordmark Centered Above 7" Touchscreen -->
+      <text x="604" y="92" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" text-anchor="middle" letter-spacing="0.4">Yealink</text>
+
+      <!-- ================================================================= -->
+      <!-- CENTER 7-INCH (1024x600) CAPACITIVE TOUCHSCREEN (416 x 244)       -->
+      <!-- ================================================================= -->
+      <g id="lcd-screen" transform="translate(396, 108)">
+        <!-- Deep Recessed Screen Frame -->
+        <rect x="-2" y="-2" width="420" height="248" rx="3" fill="#05070b" stroke="#262c36" stroke-width="1.2"/>
+
+        <!-- Active 7" Capacitive Touchscreen Canvas (416 x 244) -->
+        <g clip-path="url(#t58CamScreenClip)">
+          <rect x="0" y="0" width="416" height="244" fill="url(#t58CamTouchSkyGrad)"/>
+
+          <!-- Authentic Yealink T58W Pro Flowing Blue Mountain Wave Wallpaper -->
+          <path d="M 0 148 Q 110 156 235 186 T 416 218 L 416 244 L 0 244 Z" fill="url(#t58CamTouchWaveMid)"/>
+          <path d="M 0 156 Q 130 172 260 206 T 416 232 L 416 244 L 0 244 Z" fill="url(#t58CamTouchWaveDark)"/>
+          <path d="M 0 155 Q 135 170 275 208" fill="none" stroke="#bae6fd" stroke-width="1.2" stroke-opacity="0.55"/>
+
+          <!-- Top Android Status Bar (y=0..22) -->
+          <rect x="0" y="0" width="416" height="22" fill="#0f172a" fill-opacity="0.22"/>
+          <!-- Registered Account SIP User (Top Left: "Dai Jiang v") -->
+          <g transform="translate(10, 6)">
+            <rect x="0" y="1" width="9" height="8" rx="1.5" fill="#22c55e"/>
+            <path d="M 2.5 5 L 4.2 6.8 L 7 3.2" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+            <text x="14" y="8.5" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="600">Dai Jiang</text>
+            <polygon points="56,4.5 60,4.5 58,7.5" fill="#e2e8f0"/>
+          </g>
+
+          <!-- Top-Right Status Icons (Bluetooth & Wi-Fi) -->
+          <g transform="translate(382, 6)" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Bluetooth Icon -->
+            <polyline points="2,2.5 6,6.5 4,8.5 4,0.5 6,2.5 2,6.5"/>
+            <!-- Wi-Fi Arcs -->
+            <path d="M 13 7 A 3 3 0 0 1 17 7"/>
+            <path d="M 11.5 5 A 5.5 5.5 0 0 1 18.5 5"/>
+            <circle cx="15" cy="8.5" r="0.8" fill="#ffffff" stroke="none"/>
+          </g>
+
+          <!-- Center Large Digital Clock & Date Widget (20:36 / Tue Dec 22) -->
+          <text x="178" y="82" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="38" font-weight="300" text-anchor="middle" letter-spacing="0.8">20:36</text>
+          <text x="178" y="102" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="500" text-anchor="middle" letter-spacing="0.3">Tue Dec 22</text>
+
+          <!-- Page Indicator Dots Above Dock -->
+          <g transform="translate(178, 192)">
+            <circle cx="-8" cy="0" r="2" fill="#ffffff"/>
+            <circle cx="0" cy="0" r="2" fill="#ffffff" fill-opacity="0.45"/>
+            <circle cx="8" cy="0" r="2" fill="#ffffff" fill-opacity="0.45"/>
+          </g>
+
+          <!-- Bottom App Launcher Dock (Green Phone, Blue Contacts, Orange Redial/Call Log) -->
+          <g id="touch-launcher-dock" transform="translate(116, 202)">
+            <!-- Green Phone App Tile -->
+            <g transform="translate(0, 0)" cursor="pointer">
+              <rect x="0" y="0" width="28" height="28" rx="6" fill="#22c55e"/>
+              <path d="M 9.5 10.5 C 9 14, 13.5 18.5, 17 18 L 19 16 L 16.5 14 L 15 15.5 C 13.2 14.8, 12.2 13.8, 11.5 12 L 13 10.5 L 11 8 Z" fill="#ffffff"/>
+            </g>
+            <!-- Blue Directory / Contacts App Tile -->
+            <g transform="translate(48, 0)" cursor="pointer">
+              <rect x="0" y="0" width="28" height="28" rx="6" fill="#0ea5e9"/>
+              <circle cx="14" cy="10.5" r="3.5" fill="#ffffff"/>
+              <path d="M 8 20.5 C 8 16.5, 20 16.5, 20 20.5 Z" fill="#ffffff"/>
+            </g>
+            <!-- Amber/Orange Call History / Redial Tile -->
+            <g transform="translate(96, 0)" cursor="pointer">
+              <rect x="0" y="0" width="28" height="28" rx="6" fill="#f59e0b"/>
+              <path d="M 9.5 10.5 C 9 14, 13.5 18.5, 17 18 L 19 16 L 16.5 14 L 15 15.5 C 13.2 14.8, 12.2 13.8, 11.5 12 L 13 10.5 L 11 8 Z" fill="#ffffff"/>
+              <polyline points="15,8.5 19,8.5 19,12.5" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+          </g>
+
+          <!-- Right-Side Floating Translucent Touch DSS / BLF Key Sidebar (5 Touch Keys) -->
+          <g id="touch-dss-sidebar" transform="translate(316, 56)" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="600">
+            <!-- Touch DSS 1: Yvonne Knight -->
+            <g id="touch-key-1" transform="translate(0, 0)" cursor="pointer">
+              <rect x="0" y="0" width="94" height="22" rx="4" fill="#0f172a" fill-opacity="0.26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+              <circle cx="10" cy="11" r="4" fill="#22c55e"/>
+              <text x="18" y="13.5" fill="#ffffff">Yvonne Knight</text>
+            </g>
+            <!-- Touch DSS 2: Noel Blue -->
+            <g id="touch-key-2" transform="translate(0, 26)" cursor="pointer">
+              <rect x="0" y="0" width="94" height="22" rx="4" fill="#0f172a" fill-opacity="0.26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+              <circle cx="10" cy="11" r="4" fill="#22c55e"/>
+              <text x="18" y="13.5" fill="#ffffff">Noel Blue</text>
+            </g>
+            <!-- Touch DSS 3: Elwin Sherill -->
+            <g id="touch-key-3" transform="translate(0, 52)" cursor="pointer">
+              <rect x="0" y="0" width="94" height="22" rx="4" fill="#0f172a" fill-opacity="0.26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+              <circle cx="10" cy="11" r="4" fill="#22c55e"/>
+              <text x="18" y="13.5" fill="#ffffff">Elwin Sherill</text>
+            </g>
+            <!-- Touch DSS 4: Lubomir Pinto -->
+            <g id="touch-key-4" transform="translate(0, 78)" cursor="pointer">
+              <rect x="0" y="0" width="94" height="22" rx="4" fill="#0f172a" fill-opacity="0.26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+              <circle cx="10" cy="11" r="4" fill="#22c55e"/>
+              <text x="18" y="13.5" fill="#ffffff">Lubomir Pinto</text>
+            </g>
+            <!-- Touch DSS 5: More / Expand DSS Page -->
+            <g id="touch-key-5" transform="translate(0, 104)" cursor="pointer">
+              <rect x="0" y="0" width="94" height="22" rx="4" fill="#0f172a" fill-opacity="0.26" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+              <circle cx="10" cy="11" r="4" fill="#38bdf8"/>
+              <text x="18" y="13.5" fill="#e2e8f0">More Keys...</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. MAIN DECK LEFT: HOLD, TRANSFER, MESSAGE & VOLUME ROCKER BAR        -->
+    <!-- ===================================================================== -->
+    <g id="left-function-cluster" transform="translate(384, 516)">
+      <!-- Row 1 Left: Hold Key -->
+      <g id="fn-hold" transform="translate(6, 0)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="41" height="29" rx="7.5" fill="#14171c"/>
+        <rect x="0" y="0" width="38" height="26" rx="6" fill="url(#t58CamFuncKeyGrad)" stroke="#525b6a" stroke-width="1"/>
+        <path d="M 10 15.5 C 10.5 11.5, 16.5 10.5, 19.5 12.5" fill="none" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round"/>
+        <rect x="9" y="14.5" width="3" height="3" rx="0.7" fill="#f8fafc"/>
+        <rect x="22" y="9.5" width="2.2" height="7.5" rx="0.7" fill="#f8fafc"/>
+        <rect x="25.8" y="9.5" width="2.2" height="7.5" rx="0.7" fill="#f8fafc"/>
+      </g>
+
+      <!-- Row 1 Right: Transfer Key (Dual Mini Handsets with Right Arrow →) -->
+      <g id="fn-transfer" transform="translate(56, 0)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="41" height="29" rx="7.5" fill="#14171c"/>
+        <rect x="0" y="0" width="38" height="26" rx="6" fill="url(#t58CamFuncKeyGrad)" stroke="#525b6a" stroke-width="1"/>
+        <!-- Left Mini Handset Receiver -->
+        <path d="M 6 13 C 7 9.8, 12.5 9.8, 13.5 13" fill="none" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round"/>
+        <rect x="5" y="12.5" width="2.6" height="2.8" rx="0.6" fill="#f8fafc"/>
+        <rect x="11.9" y="12.5" width="2.6" height="2.8" rx="0.6" fill="#f8fafc"/>
+        <!-- Center Right Arrow (→) -->
+        <line x1="16" y1="13" x2="20" y2="13" stroke="#f8fafc" stroke-width="1.2" stroke-linecap="round"/>
+        <polygon points="21.8,13 19.3,11.2 19.3,14.8" fill="#f8fafc"/>
+        <!-- Right Mini Handset Receiver -->
+        <path d="M 24 13 C 25 9.8, 30.5 9.8, 31.5 13" fill="none" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round"/>
+        <rect x="23" y="12.5" width="2.6" height="2.8" rx="0.6" fill="#f8fafc"/>
+        <rect x="29.9" y="12.5" width="2.6" height="2.8" rx="0.6" fill="#f8fafc"/>
+      </g>
+
+      <!-- Row 2 Centered: Message / Voicemail Key (Envelope Icon) -->
+      <g id="fn-message" transform="translate(31, 52)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="41" height="29" rx="7.5" fill="#14171c"/>
+        <rect x="0" y="0" width="38" height="26" rx="6" fill="url(#t58CamFuncKeyGrad)" stroke="#525b6a" stroke-width="1"/>
+        <rect x="12" y="8" width="14" height="10" rx="1.4" fill="none" stroke="#f8fafc" stroke-width="1.4"/>
+        <path d="M 12.5 8.5 L 19 13.5 L 25.5 8.5" fill="none" stroke="#f8fafc" stroke-width="1.3"/>
+      </g>
+
+      <!-- Row 3 Full-Width: Volume Rocker Bar (- [wedge] +) -->
+      <g id="volume-bar" transform="translate(0, 108)" cursor="pointer">
+        <rect x="-2" y="-2" width="104" height="26" rx="10" fill="#14171c"/>
+        <rect x="0" y="0" width="100" height="22" rx="8.5" fill="url(#t58CamFuncKeyGrad)" stroke="#525b6a" stroke-width="1"/>
+        <line x1="12" y1="11" x2="20" y2="11" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+        <polygon points="32,14.5 66,14.5 66,7.5" fill="#e2e8f0"/>
+        <line x1="80" y1="11" x2="88" y2="11" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+        <line x1="84" y1="7" x2="84" y2="15" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 7. MAIN DECK CENTER: 12 LARGE ERGONOMIC SQUIRCLE NUMERIC KEYPAD KEYS  -->
+    <!-- ===================================================================== -->
+    <g id="squircle-dialpad" transform="translate(510, 464)" font-family="Inter, system-ui, sans-serif">
+      <!-- Row 1: 1, 2 ABC, 3 DEF -->
+      <g transform="translate(0, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="15" y="24" fill="#0f172a" font-size="19" font-weight="800">1</text>
+      </g>
+      <g transform="translate(64, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="10" y="24" fill="#0f172a" font-size="19" font-weight="800">2</text>
+        <text x="25" y="24" fill="#1e293b" font-size="7.5" font-weight="800" letter-spacing="0.4">ABC</text>
+      </g>
+      <g transform="translate(128, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="10" y="24" fill="#0f172a" font-size="19" font-weight="800">3</text>
+        <text x="25" y="24" fill="#1e293b" font-size="7.5" font-weight="800" letter-spacing="0.4">DEF</text>
+      </g>
+
+      <!-- Row 2: 4 GHI, 5 JKL (with tactile nib), 6 MNO -->
+      <g transform="translate(0, 52)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="10" y="24" fill="#0f172a" font-size="19" font-weight="800">4</text>
+        <text x="25" y="24" fill="#1e293b" font-size="7.5" font-weight="800" letter-spacing="0.4">GHI</text>
+      </g>
+      <g transform="translate(64, 52)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="10" y="24" fill="#0f172a" font-size="19" font-weight="800">5</text>
+        <text x="25" y="24" fill="#1e293b" font-size="7.5" font-weight="800" letter-spacing="0.4">JKL</text>
+        <!-- Tactile Nib on Key 5 -->
+        <circle cx="26" cy="30.5" r="1.4" fill="#475569"/>
+      </g>
+      <g transform="translate(128, 52)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="10" y="24" fill="#0f172a" font-size="19" font-weight="800">6</text>
+        <text x="24" y="24" fill="#1e293b" font-size="7.5" font-weight="800" letter-spacing="0.3">MNO</text>
+      </g>
+
+      <!-- Row 3: 7 PQRS, 8 TUV, 9 WXYZ -->
+      <g transform="translate(0, 104)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="9" y="24" fill="#0f172a" font-size="19" font-weight="800">7</text>
+        <text x="22" y="24" fill="#1e293b" font-size="7" font-weight="800" letter-spacing="0.2">PQRS</text>
+      </g>
+      <g transform="translate(64, 104)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="10" y="24" fill="#0f172a" font-size="19" font-weight="800">8</text>
+        <text x="25" y="24" fill="#1e293b" font-size="7.5" font-weight="800" letter-spacing="0.4">TUV</text>
+      </g>
+      <g transform="translate(128, 104)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="9" y="24" fill="#0f172a" font-size="19" font-weight="800">9</text>
+        <text x="22" y="24" fill="#1e293b" font-size="7" font-weight="800" letter-spacing="0.1">WXYZ</text>
+      </g>
+
+      <!-- Row 4: * ., 0, # SEND -->
+      <g transform="translate(0, 156)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="18" y="29" fill="#0f172a" font-size="25" font-weight="800" text-anchor="middle">*</text>
+        <circle cx="32" cy="23" r="1.5" fill="#1e293b"/>
+      </g>
+      <g transform="translate(64, 156)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="26" y="24" fill="#0f172a" font-size="19" font-weight="800" text-anchor="middle">0</text>
+      </g>
+      <g transform="translate(128, 156)" cursor="pointer">
+        <rect x="-2" y="-2" width="56" height="40" rx="9" fill="#14171c"/>
+        <rect x="0" y="0" width="52" height="36" rx="7.5" fill="url(#t58CamDialKeyGrad)" stroke="#64748b" stroke-width="0.9"/>
+        <text x="12" y="24" fill="#0f172a" font-size="18" font-weight="800">#</text>
+        <text x="24" y="23" fill="#1e293b" font-size="6.5" font-weight="800" letter-spacing="0.2">SEND</text>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 8. MAIN DECK RIGHT: HEADSET, MUTE, REDIAL + WIDE SPEAKERPHONE BAR     -->
+    <!-- ===================================================================== -->
+    <g id="right-function-columns" transform="translate(722, 516)">
+      <!-- Row 1 Left: Headset -->
+      <g id="fn-headset" transform="translate(0, 0)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="43" height="29" rx="7.5" fill="#14171c"/>
+        <rect x="0" y="0" width="40" height="26" rx="6" fill="url(#t58CamFuncKeyGrad)" stroke="#525b6a" stroke-width="1"/>
+        <path d="M 14 15.5 V 12 A 6 6 0 0 1 26 12 V 15.5" fill="none" stroke="#f8fafc" stroke-width="1.6"/>
+        <rect x="12.5" y="13.5" width="3" height="5" rx="1.2" fill="#f8fafc"/>
+        <rect x="24.5" y="13.5" width="3" height="5" rx="1.2" fill="#f8fafc"/>
+      </g>
+
+      <!-- Row 1 Right: Mute -->
+      <g id="fn-mute" transform="translate(54, 0)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="43" height="29" rx="7.5" fill="#14171c"/>
+        <rect x="0" y="0" width="40" height="26" rx="6" fill="url(#t58CamFuncKeyGrad)" stroke="#525b6a" stroke-width="1"/>
+        <rect x="18" y="6.5" width="4" height="7.5" rx="2" fill="none" stroke="#f8fafc" stroke-width="1.4"/>
+        <path d="M 15.5 12 A 4.5 4.5 0 0 0 24.5 12 M 20 16.5 V 19.5 M 17 19.5 H 23" fill="none" stroke="#f8fafc" stroke-width="1.3" stroke-linecap="round"/>
+        <line x1="14" y1="18.5" x2="26" y2="7.5" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Row 2 Centered: Redial -->
+      <g id="fn-redial" transform="translate(27, 52)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="43" height="29" rx="7.5" fill="#14171c"/>
+        <rect x="0" y="0" width="40" height="26" rx="6" fill="url(#t58CamFuncKeyGrad)" stroke="#525b6a" stroke-width="1"/>
+        <path d="M 14.5 11.5 A 5.5 5.5 0 0 1 25 10.5" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+        <polygon points="26,12 23.2,9.2 26.2,8.5" fill="#f8fafc"/>
+        <path d="M 25.5 14.5 A 5.5 5.5 0 0 1 15 15.5" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+        <polygon points="14,14 16.8,16.8 13.8,17.5" fill="#f8fafc"/>
+      </g>
+
+      <!-- Row 3 Full-Width Span: Speakerphone Key -->
+      <g id="fn-speakerphone" transform="translate(0, 106)" cursor="pointer">
+        <rect x="-1.5" y="-1.5" width="97" height="29" rx="8.5" fill="#14171c"/>
+        <rect x="0" y="0" width="94" height="26" rx="7" fill="url(#t58CamFuncKeyGrad)" stroke="#525b6a" stroke-width="1"/>
+        <polygon points="38,11 42,11 46.5,7 46.5,19 42,15 38,15" fill="#f8fafc"/>
+        <path d="M 49.5 10 C 52 12, 52 14, 49.5 16" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M 52.5 7.5 C 56 11, 56 15, 52.5 18.5" fill="none" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round"/>
+      </g>
+    </g>
+
+  </g>
+</svg>

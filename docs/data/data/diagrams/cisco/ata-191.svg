@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 920 840" role="img" aria-labelledby="ata-191-title ata-191-desc"><title id="ata-191-title">Cisco ATA 191</title><desc id="ata-191-desc">Cisco ATA 191 native vector hardware diagram. 0 physical line and session keys; no display or dialpad; two FXS ports, status lamps and problem-report button.</desc>
+<defs>
+<linearGradient id="ata-191-body" x2="0" y2="1"><stop stop-color="#42464b"/><stop offset="1" stop-color="#202328"/></linearGradient>
+<linearGradient id="ata-191-key" x2="0" y2="1"><stop stop-color="#555c62"/><stop offset="1" stop-color="#30363c"/></linearGradient>
+<linearGradient id="ata-191-hand" x2="0" y2="1"><stop stop-color="#484e54"/><stop offset="1" stop-color="#20252a"/></linearGradient>
+<linearGradient id="ata-191-silver" x2="0" y2="1"><stop stop-color="#c7cccf"/><stop offset="1" stop-color="#8c959b"/></linearGradient>
+<linearGradient id="ata-191-lcd" x2="0" y2="1"><stop stop-color="#34647c"/><stop offset="1" stop-color="#142d45"/></linearGradient>
+</defs>
+<path d="M166 234 Q166 210 194 208 L728 208 Q758 208 765 240 L794 602 Q797 638 763 650 L181 650 Q147 646 151 613 Z" fill="url(#ata-191-body)" stroke="#11171b" stroke-width="3" />
+<path d="M151 613 Q463 632 794 602 L790 641 Q781 668 750 668 H184 Q153 667 151 641 Z" fill="#161b20" stroke="#11171b" stroke-width="2" />
+<path d="M180 241 H728 M185 247 H723" fill="none" stroke="#657078" stroke-width="1" />
+<rect x="205" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="233" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="261" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="289" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="317" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="345" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="373" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="401" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="429" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="457" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="485" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="513" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="541" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="569" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<rect x="597" y="267" width="15" height="3" rx="1" fill="#12181b" />
+<text x="360" y="431" fill="#abb4bd" font-family="Arial,sans-serif" font-size="58" >cisco</text>
+<text x="358" y="470" fill="#8b979f" font-family="Arial,sans-serif" font-size="20" >ATA 191</text>
+<rect x="694" y="320" width="19" height="8" rx="4" fill="#66b587" id="led-1"/>
+<text x="648" y="328" fill="#dae0e4" font-family="Arial,sans-serif" font-size="12" text-anchor="end">Power</text>
+<rect x="694" y="374" width="19" height="8" rx="4" fill="#66b587" id="led-2"/>
+<text x="648" y="382" fill="#dae0e4" font-family="Arial,sans-serif" font-size="12" text-anchor="end">Network</text>
+<rect x="694" y="428" width="19" height="8" rx="4" fill="#66b587" id="led-3"/>
+<text x="648" y="436" fill="#dae0e4" font-family="Arial,sans-serif" font-size="12" text-anchor="end">Phone 1</text>
+<rect x="694" y="482" width="19" height="8" rx="4" fill="#66b587" id="led-4"/>
+<text x="648" y="490" fill="#dae0e4" font-family="Arial,sans-serif" font-size="12" text-anchor="end">Phone 2</text>
+<g id="physical-key-1">
+<rect x="683" y="548" width="37" height="29" rx="6" fill="url(#ata-191-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="701.5" y="563.95" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">PRT</text>
+</g>
+<rect x="696" y="553" width="10" height="3" rx="1" fill="#688d67" id="led-5"/>
+<text x="195" y="724" fill="#89939a" font-family="Arial,sans-serif" font-size="12" >REAR CONNECTIONS</text>
+<rect x="195" y="744" width="65" height="38" rx="3" fill="#252d31" id="port-1"/>
+<rect x="203" y="751" width="49" height="21" rx="1" fill="#080e12" />
+<rect x="212" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<rect x="219" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<rect x="226" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<rect x="233" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<text x="227.5" y="801" fill="#87939b" font-family="Arial,sans-serif" font-size="10" text-anchor="middle">PHONE 1</text>
+<rect x="280" y="744" width="65" height="38" rx="3" fill="#252d31" id="port-2"/>
+<rect x="288" y="751" width="49" height="21" rx="1" fill="#080e12" />
+<rect x="297" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<rect x="304" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<rect x="311" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<rect x="318" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<text x="312.5" y="801" fill="#87939b" font-family="Arial,sans-serif" font-size="10" text-anchor="middle">PHONE 2</text>
+<rect x="365" y="744" width="80" height="38" rx="3" fill="#252d31" id="port-3"/>
+<rect x="373" y="751" width="64" height="21" rx="1" fill="#080e12" />
+<rect x="382" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<rect x="389" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<rect x="396" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<rect x="403" y="752" width="3" height="7" rx="0" fill="#b5ac7a" />
+<text x="405.0" y="801" fill="#87939b" font-family="Arial,sans-serif" font-size="10" text-anchor="middle">NETWORK</text>
+<rect x="465" y="750" width="24" height="24" rx="12" fill="#11191c" id="power-port"/>
+<text x="477" y="801" fill="#87939b" font-family="Arial,sans-serif" font-size="10" text-anchor="middle">DC</text>
+</svg>

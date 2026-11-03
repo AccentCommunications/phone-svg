@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<device>
+  <deviceProtocol>SIP</deviceProtocol>
+  <devicePool>
+    <callManagerGroup>
+      <members>
+        <member priority="0">
+          <callManager>
+            <ports>
+              <sipPort>{{ sip_port }}</sipPort>
+            </ports>
+            <processNodeName>{{ sip_server }}</processNodeName>
+          </callManager>
+        </member>
+      </members>
+    </callManagerGroup>
+  </devicePool>
+  <sipProfile>
+    <sipLines>
+      <line button="1">
+        <featureID>9</featureID>
+        <featureLabel>{{ sip_username }}</featureLabel>
+        <name>{{ sip_username }}</name>
+        <authName>{{ sip_username }}</authName>
+        <authPassword>{{ sip_password }}</authPassword>
+      </line>
+    </sipLines>
+  </sipProfile>
+</device>

@@ -1,0 +1,89 @@
+#!version:1.0.0.1
+# Yealink Configuration Artifact - {{ model }} ({{ mac }}) Rev #{{ revision }}
+account.1.enable = 1
+account.1.label = {{ sip_username }}
+account.1.auth_name = {{ sip_username }}
+account.1.user_name = {{ sip_username }}
+account.1.password = {{ sip_password }}
+account.1.sip_server.1.address = {{ sip_server }}
+account.1.sip_server.1.port = {{ sip_port }}
+account.1.sip_server.1.transport_type = {{ sip_transport_code | default(2) }}
+features.direct_call_pickup_enable = 1
+features.direct_call_pickup_code = {{ blf_pickup_code_prefix | default('*8') }}
+account.1.dialoginfo_callpickup = 1
+account.1.direct_pickup_code = {{ blf_pickup_code_prefix | default('*8') }}
+{% if rls_uri %}
+sip.rls_uri = {{ rls_uri }}
+account.1.rls_uri = {{ rls_uri }}
+{% endif %}
+{% if wallpaper_url %}
+wallpaper_upload.url = {{ wallpaper_url }}
+phone_setting.backgrounds = Config:{{ wallpaper_url.split('/')[-1] }}
+{% endif %}
+{% if action_url_dnd_on %}
+action_url.dnd_on = {{ action_url_dnd_on }}
+action_url.dnd_off = {{ action_url_dnd_off }}
+action_url.always_fwd_on = {{ action_url_forward_on }}
+action_url.always_fwd_off = {{ action_url_forward_off }}
+{% endif %}
+
+{% if backup_sip_server %}
+# Dual SIP Server Redundancy (DEV-038)
+account.1.sip_server.2.address = {{ backup_sip_server }}
+account.1.sip_server.2.port = {{ backup_sip_port | default(5060) }}
+account.1.sip_server.2.transport_type = {{ backup_sip_transport_code | default(2) }}
+account.1.sip_server.2.expires = {{ failover_timer_seconds | default(30) }}
+{% endif %}
+
+# Security & SRTP
+account.1.srtp_encryption = {% if srtp_mode == 'MANDATORY' %}2{% elif srtp_mode == 'OPTIONAL' %}1{% else %}0{% endif %}
+
+# Network, VLAN & QoS (DEV-038)
+network.vlan.internet_port_enable = {{ 1 if vlan_enabled else 0 }}
+{% if vlan_id %}
+network.vlan.internet_port_vid = {{ vlan_id }}
+network.vlan.internet_port_priority = {{ vlan_priority | default(5) }}
+{% endif %}
+network.qos.audiotclass = {{ rtp_dscp | default(46) }}
+network.qos.signaltclass = {{ sip_dscp | default(24) }}
+
+{% if digit_map %}
+# Dialplan Digit Map
+dialplan.digitmap.rule = {{ digit_map }}
+{% endif %}
+
+# Line Key Definitions
+{% for k in line_keys %}
+linekey.{{ k.key_index }}.type = {{ k.yealink_type }}
+linekey.{{ k.key_index }}.line = 1
+linekey.{{ k.key_index }}.value = {{ k.value }}
+linekey.{{ k.key_index }}.label = {{ k.label }}
+{% if k.extension_id %}
+linekey.{{ k.key_index }}.extension = {{ k.extension_id }}
+{% endif %}
+{% if k.key_type in ('BLF', 'blf_extension', 'PARK_ORBIT', 'park_orbit', 'executive_delegate_toggle') %}
+linekey.{{ k.key_index }}.pickup_value = {{ k.pickup_code or blf_pickup_code_prefix | default('*8') }}
+{% endif %}
+{% endfor %}
+
+{% if expansion_modules %}
+# Expansion Modules / Sidecars (DEV-026)
+{% for exp in expansion_modules %}
+# Unit {{ exp.unit_number }} ({{ exp.module_type }})
+{% for k in exp['keys'] %}
+expansion_module.{{ exp.unit_number }}.key.{{ k.key_index }}.type = {{ k.yealink_type }}
+expansion_module.{{ exp.unit_number }}.key.{{ k.key_index }}.line = 1
+expansion_module.{{ exp.unit_number }}.key.{{ k.key_index }}.value = {{ k.value }}
+expansion_module.{{ exp.unit_number }}.key.{{ k.key_index }}.label = {{ k.label }}
+{% if k.extension_id %}
+expansion_module.{{ exp.unit_number }}.key.{{ k.key_index }}.extension = {{ k.extension_id }}
+{% endif %}
+{% endfor %}
+{% endfor %}
+{% endif %}
+
+{% if directory_url %}
+# Remote Phonebook
+remote_phonebook.data.1.url = {{ directory_url }}
+remote_phonebook.data.1.name = Phoenix Directory
+{% endif %}

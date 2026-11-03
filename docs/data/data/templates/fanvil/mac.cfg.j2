@@ -1,0 +1,41 @@
+<<VOIP CONFIG FILE>>
+Version:2.0000000000
+
+# Basic Network & Server Configuration
+SIP Server 1 : {{ sip_server }}
+SIP Server Port 1 : {{ sip_port }}
+SIP Transport 1 : {{ sip_transport_code }}
+Direct Pickup Code : {{ blf_pickup_code_prefix | default('*8') }}
+{% if rls_uri %}
+RLS URI : {{ rls_uri }}
+{% endif %}
+{% if wallpaper_url %}
+Wallpaper URL : {{ wallpaper_url }}
+{% endif %}
+{% if action_url_dnd_on %}
+Action URL DND On : {{ action_url_dnd_on }}
+Action URL DND Off : {{ action_url_dnd_off }}
+Action URL Forward On : {{ action_url_forward_on }}
+Action URL Forward Off : {{ action_url_forward_off }}
+{% endif %}
+
+# Line 1 Registration
+Line 1 Enable : 1
+Line 1 Display Name : {{ sip_username }}
+Line 1 User Name : {{ sip_username }}
+Line 1 Register Name : {{ sip_username }}
+Line 1 Register Password : {{ sip_password }}
+
+# Audio Invariants
+Line 1 T38 Enable : {{ t38_support_flag }}
+
+# Line Keys (FKeys)
+{% for k in line_keys %}
+Function Key {{ k.key_index }} Type : {{ k.fanvil_type or 1 }}
+Function Key {{ k.key_index }} Value : {{ k.value }}
+Function Key {{ k.key_index }} Title : {{ k.label }}
+{% endfor %}
+
+# Auto-Provisioning & Firmware
+Auto Provision Server : http://{{ sip_server }}/prov/
+Firmware Server : http://{{ sip_server }}/firmware/Fanvil/{{ model }}/

@@ -1,0 +1,441 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="gxv3380-title gxv3380-desc">
+  <title id="gxv3380-title">Grandstream GXV3380 IP Video Phone for Android</title>
+  <desc id="gxv3380-desc">Front-view hardware vector diagram of the Grandstream GXV3380 16-Line HD IP Video Phone featuring a stepped upper silhouette with a gunmetal handset cradle, contoured on-hook HD handset, vertical silver seam, 8-inch 1280x800 IPS color touchscreen tablet bezel, built-in 2MP tilt camera with privacy shutter, top-right green LED indicator, Grandstream Android desktop UI with MPK and telephony dock, and 5 bottom capacitive touch keys.</desc>
+
+  <defs>
+    <!-- Left Handset Cradle Metallic Gunmetal Gradient -->
+    <linearGradient id="cradleDeckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e525a"/>
+      <stop offset="50%" stop-color="#3f434a"/>
+      <stop offset="100%" stop-color="#32353b"/>
+    </linearGradient>
+
+    <!-- Right Tablet Glass Bezel Gradient (Clean Uniform Obsidian Glass, No Glare Polygon) -->
+    <linearGradient id="glassBezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22252b"/>
+      <stop offset="45%" stop-color="#15171c"/>
+      <stop offset="100%" stop-color="#0d0f13"/>
+    </linearGradient>
+
+    <!-- Contoured Sculpted Handset Back Gradients -->
+    <linearGradient id="gxvHandsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#23262b"/>
+      <stop offset="12%" stop-color="#43474f"/>
+      <stop offset="28%" stop-color="#363940"/>
+      <stop offset="50%" stop-color="#2e3137"/>
+      <stop offset="72%" stop-color="#363940"/>
+      <stop offset="88%" stop-color="#43474f"/>
+      <stop offset="100%" stop-color="#202328"/>
+    </linearGradient>
+
+    <linearGradient id="gxvHandsetVertShade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="10%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <!-- 8-Inch IPS Touchscreen Wallpaper Gradient -->
+    <linearGradient id="ipsWallpaperGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2463eb"/>
+      <stop offset="48%" stop-color="#1da1f2"/>
+      <stop offset="100%" stop-color="#00e1ff"/>
+    </linearGradient>
+
+    <!-- App Icon Gradients -->
+    <linearGradient id="iconYellow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="iconBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="iconPurple" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e879f9"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="iconCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="iconTeal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="iconOrange" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="iconGreen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="iconLime" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bef264"/>
+      <stop offset="100%" stop-color="#65a30d"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & Glows -->
+    <filter id="chassisShadow" x="-8%" y="-8%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+
+    <filter id="handsetShadow" x="-15%" y="-5%" width="135%" height="114%">
+      <feDropShadow dx="4" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.62"/>
+    </filter>
+
+    <filter id="ledGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- GRANDSTREAM GXV3380 HARDWARE CHASSIS (Stepped Upper Handset Silhouette) -->
+  <!-- ======================================================================= -->
+  <g filter="url(#chassisShadow)">
+
+    <!-- 1. LEFT METALLIC GUNMETAL HANDSET CRADLE DECK (x=86..298, y=218..738) -->
+    <path d="M 106 218
+             L 298 218
+             L 298 738
+             L 106 738
+             Q 86 738 86 718
+             L 86 238
+             Q 86 218 106 218 Z"
+          fill="url(#cradleDeckGrad)" stroke="#5b606a" stroke-width="1.5"/>
+
+    <!-- Subtle Cradle Recess Well Under Handset -->
+    <rect x="108" y="232" width="166" height="486" rx="14" fill="#23262b" stroke="#383c44" stroke-width="1.2"/>
+
+    <!-- Vertical Silver/White Accent Divider Seam Between Cradle & Tablet Glass -->
+    <rect x="298" y="218" width="4" height="520" fill="#e2e8f0"/>
+    <line x1="297.5" y1="218" x2="297.5" y2="738" stroke="#181a1f" stroke-width="1"/>
+
+    <!-- 2. RIGHT 8-INCH TABLET BLACK GLASS PANEL (x=302..852, y=218..738) -->
+    <path d="M 302 218
+             L 832 218
+             Q 852 218 852 238
+             L 852 718
+             Q 852 738 832 738
+             L 302 738 Z"
+          fill="url(#glassBezelGrad)" stroke="#333740" stroke-width="1.5"/>
+
+    <!-- Inner Glass Bevel Highlight -->
+    <path d="M 304 220
+             L 831 220
+             Q 849 220 849 238
+             L 849 718
+             Q 849 736 831 736
+             L 304 736"
+          fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- Top-Right Green Status / MWI LED Bar on Bezel Edge -->
+    <rect x="758" y="217.5" width="56" height="3.5" rx="1.5" fill="#22c55e" filter="url(#ledGlow)"/>
+
+    <!-- ===================================================================== -->
+    <!-- 3. BUILT-IN 2MP TILT CAMERA WITH PRIVACY SHUTTER (Top Center Bezel)   -->
+    <!-- ===================================================================== -->
+    <g id="camera-module" transform="translate(577, 256)">
+      <!-- Vertical Pill Camera Housing -->
+      <rect x="-12" y="-21" width="24" height="42" rx="12" fill="#464a52" stroke="#26292f" stroke-width="1.2"/>
+      <!-- Camera Lens Aperture -->
+      <circle cx="0" cy="-3" r="6" fill="#181a20" stroke="#32363f" stroke-width="1"/>
+      <circle cx="0" cy="-3" r="2.8" fill="#0f172a"/>
+      <circle cx="-1" cy="-4" r="1" fill="#38bdf8" opacity="0.65"/>
+      <!-- Privacy Shutter Wheel Grip Ridges Below Lens -->
+      <line x1="-5" y1="8" x2="5" y2="8" stroke="#2b2e35" stroke-width="1.2" stroke-linecap="round"/>
+      <line x1="-5" y1="11.5" x2="5" y2="11.5" stroke="#2b2e35" stroke-width="1.2" stroke-linecap="round"/>
+    </g>
+
+    <!-- GRANDSTREAM Two-Tone Wordmark Above Top-Right of Screen -->
+    <text x="822" y="295" font-family="Inter, system-ui, sans-serif" font-size="13.5" text-anchor="end" letter-spacing="1.4">
+      <tspan fill="#f1f5f9" font-weight="800">GRAND</tspan><tspan fill="#7c8594" font-weight="600">STREAM</tspan>
+    </text>
+
+    <!-- ===================================================================== -->
+    <!-- 4. 8-INCH (1280x800) IPS COLOR CAPACITIVE TOUCHSCREEN (x=334..822)    -->
+    <!-- ===================================================================== -->
+    <g id="ips-touchscreen" transform="translate(334, 304)">
+      <!-- Screen Outer Frame -->
+      <rect x="-2" y="-2" width="492" height="314" rx="3" fill="#05070a" stroke="#262a32" stroke-width="1"/>
+      <!-- Active 16:10 IPS LCD Canvas (488 x 310) -->
+      <rect x="0" y="0" width="488" height="310" fill="url(#ipsWallpaperGrad)"/>
+
+      <!-- Subtle Wallpaper Light Waves -->
+      <path d="M 0 270 Q 180 215 488 245 L 488 310 L 0 310 Z" fill="#ffffff" fill-opacity="0.08"/>
+      <path d="M 140 310 Q 300 245 488 265 L 488 310 Z" fill="#38bdf8" fill-opacity="0.16"/>
+
+      <!-- Right-Side Translucent Telephony Dock Bar (x=442..488, y=0..310) -->
+      <rect x="442" y="0" width="46" height="310" fill="#08203e" fill-opacity="0.22"/>
+      <line x1="442" y1="0" x2="442" y2="310" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+
+      <!-- Top Status Bar (Clock & Cast/Screen Status on Right) -->
+      <g id="status-bar" transform="translate(0, 0)" font-family="Inter, system-ui, sans-serif">
+        <!-- Cast / Monitor Status Icon -->
+        <rect x="438" y="6" width="9" height="7" rx="1" fill="none" stroke="#f8fafc" stroke-width="1.1"/>
+        <path d="M 438 11 A 3 3 0 0 1 441 13" fill="none" stroke="#f8fafc" stroke-width="1"/>
+        <text x="480" y="13" fill="#f8fafc" font-size="9.5" font-weight="600" text-anchor="end">11:59</text>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- RIGHT TELEPHONY DOCK ICONS (Dialer, Contacts, Conference, History)-->
+      <!-- ================================================================= -->
+      <g id="right-dock-icons" transform="translate(465, 0)">
+        <!-- 1. Handset Receiver / Dialer Icon (y=64) -->
+        <g id="dock-dialer" transform="translate(0, 64)" cursor="pointer">
+          <path d="M -6 -7 C -8 -5, -7 1, -2 5 C 2 9, 7 10, 9 7 L 6 4 L 3 5.5 C 1 4.5, -2 1.5, -3 -0.5 L -1.5 -3.5 Z"
+                fill="#ffffff"/>
+        </g>
+
+        <!-- 2. Contacts / Directory Person Icon (y=124) -->
+        <g id="dock-contacts" transform="translate(0, 124)" cursor="pointer">
+          <circle cx="0" cy="-4.5" r="4" fill="#ffffff"/>
+          <path d="M -7.5 7 C -7.5 2, 7.5 2, 7.5 7 Z" fill="#ffffff"/>
+        </g>
+
+        <!-- 3. Conference 3-Person Circle Icon (y=184) -->
+        <g id="dock-conference" transform="translate(0, 184)" cursor="pointer">
+          <circle cx="0" cy="1" r="8.5" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-dasharray="9 4"/>
+          <circle cx="0" cy="-7.5" r="2.2" fill="#ffffff"/>
+          <path d="M -4 -3.5 C -4 -5.5, 4 -5.5, 4 -3.5 Z" fill="#ffffff"/>
+          <circle cx="-6.5" cy="3.5" r="2.2" fill="#ffffff"/>
+          <path d="M -10.5 7.5 C -10.5 5.5, -2.5 5.5, -2.5 7.5 Z" fill="#ffffff"/>
+          <circle cx="6.5" cy="3.5" r="2.2" fill="#ffffff"/>
+          <path d="M 2.5 7.5 C 2.5 5.5, 10.5 5.5, 10.5 7.5 Z" fill="#ffffff"/>
+        </g>
+
+        <!-- 4. Call History / Transfer Handset + Arrows Icon (y=244) -->
+        <g id="dock-history" transform="translate(0, 244)" cursor="pointer">
+          <path d="M -6 -5 C -8 -3, -7 2, -2 6 C 2 10, 7 11, 9 8 L 6 5 L 3 6.5 C 1 5.5, -2 2.5, -3 0.5 L -1.5 -2.5 Z"
+                fill="#ffffff"/>
+          <path d="M 1 -6 H 7 M 5 -8 L 7 -6 L 5 -4" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 7 -1 H 1 M 3 -3 L 1 -1 L 3 1" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- ANDROID HOME SCREEN 5x3 APPLICATION & TELEPHONY ICON GRID         -->
+      <!-- ================================================================= -->
+      <g id="app-grid" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="500" fill="#f8fafc" text-anchor="middle">
+
+        <!-- ROW 1 (y=28) -->
+        <!-- 1. File Manager -->
+        <g transform="translate(64, 28)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconYellow)"/>
+          <circle cx="-4" cy="11" r="2.2" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+          <path d="M -2 13 L 6 24" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+          <text x="0" y="50">File Manager</text>
+        </g>
+
+        <!-- 2. MPK (Multi-Purpose Keys / BLF App) -->
+        <g transform="translate(148, 28)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconBlue)"/>
+          <rect x="-10" y="8" width="20" height="20" rx="2.5" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+          <line x1="-6" y1="13" x2="-1" y2="13" stroke="#ffffff" stroke-width="1.6"/>
+          <line x1="1" y1="13" x2="6" y2="13" stroke="#ffffff" stroke-width="1.6"/>
+          <line x1="-6" y1="18" x2="-1" y2="18" stroke="#ffffff" stroke-width="1.6"/>
+          <line x1="1" y1="18" x2="6" y2="18" stroke="#ffffff" stroke-width="1.6"/>
+          <line x1="-6" y1="23" x2="-1" y2="23" stroke="#ffffff" stroke-width="1.6"/>
+          <line x1="1" y1="23" x2="6" y2="23" stroke="#ffffff" stroke-width="1.6"/>
+          <text x="0" y="50">MPK</text>
+        </g>
+
+        <!-- 3. Voicemail -->
+        <g transform="translate(232, 28)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconPurple)"/>
+          <rect x="-11" y="10" width="22" height="14" rx="3" fill="#ffffff"/>
+          <circle cx="-4.5" cy="17" r="2.6" fill="none" stroke="#9333ea" stroke-width="1.5"/>
+          <circle cx="4.5" cy="17" r="2.6" fill="none" stroke="#9333ea" stroke-width="1.5"/>
+          <line x1="-4.5" y1="19.6" x2="4.5" y2="19.6" stroke="#9333ea" stroke-width="1.5"/>
+          <text x="0" y="50">Voicemail</text>
+        </g>
+
+        <!-- 4. GS Market -->
+        <g transform="translate(316, 28)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconCyan)"/>
+          <path d="M -8 10 C -8 17, 8 17, 8 10" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+          <text x="0" y="50">GS Market</text>
+        </g>
+
+        <!-- 5. Settings -->
+        <g transform="translate(400, 28)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconBlue)"/>
+          <circle cx="0" cy="18" r="8" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="4 2.5"/>
+          <circle cx="0" cy="18" r="4" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+          <text x="0" y="50">Settings</text>
+        </g>
+
+        <!-- ROW 2 (y=98) -->
+        <!-- 6. Camera -->
+        <g transform="translate(64, 98)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="#f1f5f9"/>
+          <circle cx="0" cy="18" r="8" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+          <circle cx="0" cy="18" r="3.5" fill="#0ea5e9"/>
+          <circle cx="10" cy="8" r="2" fill="#ef4444"/>
+          <text x="0" y="50">Camera</text>
+        </g>
+
+        <!-- 7. Calculator -->
+        <g transform="translate(148, 98)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconTeal)"/>
+          <text x="-6" y="15" fill="#ffffff" font-size="11" font-weight="700">+</text>
+          <text x="6" y="15" fill="#ffffff" font-size="11" font-weight="700">×</text>
+          <text x="-6" y="27" fill="#ffffff" font-size="11" font-weight="700">−</text>
+          <text x="6" y="27" fill="#ffffff" font-size="11" font-weight="700">÷</text>
+          <text x="0" y="50">Calculator</text>
+        </g>
+
+        <!-- 8. Browser -->
+        <g transform="translate(232, 98)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconCyan)"/>
+          <circle cx="0" cy="18" r="10.5" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+          <ellipse cx="0" cy="18" rx="5.5" ry="10.5" fill="none" stroke="#ffffff" stroke-width="1.3"/>
+          <line x1="-10" y1="18" x2="10" y2="18" stroke="#ffffff" stroke-width="1.3"/>
+          <text x="0" y="50">Browser</text>
+        </g>
+
+        <!-- 9. Recorder -->
+        <g transform="translate(316, 98)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="#f8fafc"/>
+          <circle cx="0" cy="14" r="2.2" fill="#ef4444"/>
+          <circle cx="0" cy="24" r="3.5" fill="#cbd5e1"/>
+          <text x="0" y="50">Recorder</text>
+        </g>
+
+        <!-- 10. SMS -->
+        <g transform="translate(400, 98)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconOrange)"/>
+          <ellipse cx="0" cy="17" rx="10" ry="7.5" fill="#ffffff"/>
+          <polygon points="-4,23 0,27 2,23" fill="#ffffff"/>
+          <text x="0" y="50">SMS</text>
+        </g>
+
+        <!-- ROW 3 (y=168) -->
+        <!-- 11. FTP Server -->
+        <g transform="translate(64, 168)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconGreen)"/>
+          <path d="M -10 11 H -2 L 1 14 H 10 V 25 H -10 Z" fill="#ffffff"/>
+          <text x="0" y="22" fill="#16a34a" font-size="6.5" font-weight="800">FTP</text>
+          <text x="0" y="50">FTP Server</text>
+        </g>
+
+        <!-- 12. BS XSI -->
+        <g transform="translate(148, 168)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconYellow)"/>
+          <text x="0" y="22" fill="#ffffff" font-size="11" font-weight="800">XSI</text>
+          <text x="0" y="50">BS XSI</text>
+        </g>
+
+        <!-- 13. Backup -->
+        <g transform="translate(232, 168)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconLime)"/>
+          <circle cx="0" cy="18" r="9.5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-dasharray="48 10"/>
+          <polyline points="0,13 0,18 4,20" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+          <text x="0" y="50">Backup</text>
+        </g>
+
+        <!-- 14. BS IM&P -->
+        <g transform="translate(316, 168)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="url(#iconBlue)"/>
+          <text x="0" y="22" fill="#ffffff" font-size="11.5" font-weight="800">IM</text>
+          <text x="0" y="50">BS IM&amp;P</text>
+        </g>
+
+        <!-- 15. Detection -->
+        <g transform="translate(400, 168)">
+          <rect x="-18" y="0" width="36" height="36" rx="8" fill="#f8fafc"/>
+          <circle cx="0" cy="18" r="10.5" fill="#0f766e"/>
+          <circle cx="0" cy="18" r="6" fill="none" stroke="#5eead4" stroke-width="1"/>
+          <path d="M 0 18 L 8 12 A 10.5 10.5 0 0 1 10.5 18 Z" fill="#5eead4" opacity="0.65"/>
+          <text x="0" y="50">Detection</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. BOTTOM CAPACITIVE TOUCH KEYS ON BLACK GLASS BEZEL (y=676)          -->
+    <!-- ===================================================================== -->
+    <g id="capacitive-touch-keys" transform="translate(0, 676)" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <!-- 1. Volume Down (x=420) -->
+      <g id="touch-vol-down" transform="translate(420, 0)" cursor="pointer">
+        <polygon points="-7,-3 -3,-3 2,-7.5 2,7.5 -3,3 -7,3"/>
+        <path d="M 5.5 -2.5 C 7 -1, 7 1, 5.5 2.5"/>
+      </g>
+
+      <!-- 2. Volume Up (x=502) -->
+      <g id="touch-vol-up" transform="translate(502, 0)" cursor="pointer">
+        <polygon points="-9,-3 -5,-3 0,-7.5 0,7.5 -5,3 -9,3"/>
+        <path d="M 3.5 -2.5 C 5 -1, 5 1, 3.5 2.5"/>
+        <path d="M 6 -5 C 8.5 -2, 8.5 2, 6 5"/>
+        <path d="M 8.5 -7.5 C 12 -3.5, 12 3.5, 8.5 7.5"/>
+      </g>
+
+      <!-- 3. Home Key (x=584) -->
+      <g id="touch-home" transform="translate(584, 0)" cursor="pointer">
+        <path d="M -9 1 L 0 -7 L 9 1"/>
+        <path d="M -6 -1.5 V 7 H 6 V -1.5"/>
+      </g>
+
+      <!-- 4. Menu / Recent Apps Key (x=666) -->
+      <g id="touch-menu" transform="translate(666, 0)" cursor="pointer">
+        <path d="M -8 -2.5 V -5 H 8"/>
+        <line x1="-5.5" y1="-1.5" x2="8" y2="-1.5"/>
+        <line x1="-5.5" y1="2" x2="8" y2="2"/>
+        <line x1="-8" y1="5.5" x2="8" y2="5.5"/>
+      </g>
+
+      <!-- 5. Back Key (x=748) -->
+      <g id="touch-back" transform="translate(748, 0)" cursor="pointer">
+        <path d="M -6 -2 H 4 A 4.5 4.5 0 0 1 4 7 H -5"/>
+        <polyline points="-2.5,-5 -6.5,-2 -2.5,1"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. ON-HOOK SCULPTED HD HANDSET (Smooth Contoured Back, No Cord)       -->
+    <!-- ===================================================================== -->
+    <g id="handset" filter="url(#handsetShadow)">
+      <!-- Outer Contoured Handset Body Rising Above Cradle Top (y=114..716) -->
+      <path d="M 190 114
+               L 254 114
+               Q 274 114 275 134
+               C 276 225, 267 325, 267 416
+               C 267 508, 273 610, 272 696
+               Q 272 716 252 716
+               L 130 716
+               Q 110 716 110 696
+               C 109 610, 115 508, 115 416
+               C 115 325, 106 225, 107 134
+               Q 108 114 128 114 Z"
+            fill="url(#gxvHandsetGrad)" stroke="#4c5058" stroke-width="1.5"/>
+
+      <path d="M 190 114
+               L 254 114
+               Q 274 114 275 134
+               C 276 225, 267 325, 267 416
+               C 267 508, 273 610, 272 696
+               Q 272 716 252 716
+               L 130 716
+               Q 110 716 110 696
+               C 109 610, 115 508, 115 416
+               C 115 325, 106 225, 107 134
+               Q 108 114 128 114 Z"
+            fill="url(#gxvHandsetVertShade)"/>
+
+      <!-- Longitudinal Chamfer Highlight Ridges Along Left & Right Edges of Handset Back -->
+      <path d="M 124 128 C 125 230, 130 330, 130 416 C 130 505, 125 605, 124 700"
+            fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M 258 128 C 257 230, 252 330, 252 416 C 252 505, 257 605, 258 700"
+            fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1.8" stroke-linecap="round"/>
+
+      <!-- Recessed Dark "HD" Emblem Near Upper Back of Handset (Matches GXV3380 Hardware) -->
+      <text x="191" y="192" fill="#101216" stroke="#4b5058" stroke-width="0.6" font-family="Inter, system-ui, sans-serif" font-size="23" font-weight="900" font-style="italic" text-anchor="middle" letter-spacing="1.2">HD</text>
+    </g>
+
+  </g>
+</svg>

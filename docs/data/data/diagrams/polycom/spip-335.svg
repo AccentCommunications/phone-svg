@@ -1,0 +1,634 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="spip-335-title spip-335-desc">
+  <title id="spip-335-title">Polycom SoundPoint IP 335 HD Voice Desk Phone</title>
+  <desc id="spip-335-desc">Front-view hardware-accurate vector diagram of the Polycom SoundPoint IP 335 2-line HD Voice enterprise desk phone featuring a stepped silhouette with an ergonomic on-hook HD Voice handset on the left, a curved dark-slate main body on the right, an upper brushed-silver display module with the Polycom logo, a recessed 102x33 backlit graphical LCD, 3 oval softkeys with vertical pointer ridges, a brushed-silver 4-way navigation cluster with central tick/select button, Dial and Menu pill keys on the left, Line 1 and Line 2 illuminated pill keys on the right, a 12-button numeric keypad, Hold/Headset/Speakerphone round keys on the right, a coral-red Mute key on the lower left, and a twin-oval volume rocker at the bottom.</desc>
+
+  <defs>
+    <!-- Dark Slate Textured Chassis Gradients -->
+    <linearGradient id="spipBodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#353940"/>
+      <stop offset="48%" stop-color="#2a2d33"/>
+      <stop offset="100%" stop-color="#1e2025"/>
+    </linearGradient>
+
+    <linearGradient id="spipCradleDeckGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#32363d"/>
+      <stop offset="65%" stop-color="#23262b"/>
+      <stop offset="100%" stop-color="#17191d"/>
+    </linearGradient>
+
+    <linearGradient id="spipCradleTrenchGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b0c0e"/>
+      <stop offset="45%" stop-color="#16181c"/>
+      <stop offset="85%" stop-color="#22252b"/>
+      <stop offset="100%" stop-color="#101215"/>
+    </linearGradient>
+
+    <!-- Smooth Contoured Handset Gradients (Rule 2: No Cord, No Earpiece Circles) -->
+    <linearGradient id="spipHandsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#191b1f"/>
+      <stop offset="16%" stop-color="#3a3e46"/>
+      <stop offset="32%" stop-color="#2c3037"/>
+      <stop offset="52%" stop-color="#24272d"/>
+      <stop offset="74%" stop-color="#2d3138"/>
+      <stop offset="88%" stop-color="#383c44"/>
+      <stop offset="100%" stop-color="#16181c"/>
+    </linearGradient>
+
+    <linearGradient id="spipHandsetVerticalSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="7%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="90%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Clean Uniform Brushed-Silver Upper Display Bezel Gradients (Rule 3) -->
+    <linearGradient id="spipSilverBezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4e7ec"/>
+      <stop offset="26%" stop-color="#d5d9e0"/>
+      <stop offset="32%" stop-color="#f1f3f6"/>
+      <stop offset="38%" stop-color="#a8aeb8"/>
+      <stop offset="74%" stop-color="#cfd4dc"/>
+      <stop offset="82%" stop-color="#e8ebf0"/>
+      <stop offset="100%" stop-color="#c4c9d2"/>
+    </linearGradient>
+
+    <linearGradient id="spipSilverRidgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b8bec8"/>
+      <stop offset="45%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#9da4b0"/>
+    </linearGradient>
+
+    <!-- Backlit 102x33 Graphical LCD Gradient -->
+    <linearGradient id="spipLcdBacklightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7c9c8c"/>
+      <stop offset="50%" stop-color="#89aa99"/>
+      <stop offset="100%" stop-color="#739383"/>
+    </linearGradient>
+
+    <!-- Brushed-Silver Navigation Cluster Gradients (Rule 4) -->
+    <linearGradient id="spipNavSilverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#d6dce4"/>
+      <stop offset="100%" stop-color="#aeb6c2"/>
+    </linearGradient>
+
+    <linearGradient id="spipNavCenterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#b8c0cc"/>
+    </linearGradient>
+
+    <!-- Physical Key Gradients (Clean Vertical Linear Gradients - Rule 4) -->
+    <linearGradient id="spipPillKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#737882"/>
+      <stop offset="50%" stop-color="#5a5f68"/>
+      <stop offset="100%" stop-color="#454950"/>
+    </linearGradient>
+
+    <linearGradient id="spipSoftkeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#484c54"/>
+      <stop offset="100%" stop-color="#26292e"/>
+    </linearGradient>
+
+    <linearGradient id="spipDialKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#484d56"/>
+      <stop offset="50%" stop-color="#363a42"/>
+      <stop offset="100%" stop-color="#26292f"/>
+    </linearGradient>
+
+    <linearGradient id="spipRoundFnKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7a808a"/>
+      <stop offset="55%" stop-color="#60656e"/>
+      <stop offset="100%" stop-color="#494d55"/>
+    </linearGradient>
+
+    <linearGradient id="spipMuteRedGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef5350"/>
+      <stop offset="55%" stop-color="#d32f2f"/>
+      <stop offset="100%" stop-color="#9a1b1b"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & LED Glows -->
+    <filter id="spipChassisShadow" x="-10%" y="-8%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+
+    <filter id="spipHandsetShadow" x="-15%" y="-5%" width="138%" height="114%">
+      <feDropShadow dx="5" dy="8" stdDeviation="8" flood-color="#000000" flood-opacity="0.62"/>
+    </filter>
+
+    <filter id="spipLedGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ===================================================================== -->
+  <!-- POLYCOM SOUNDPOINT IP 335 HARDWARE CHASSIS (True Stepped Silhouette)  -->
+  <!-- ===================================================================== -->
+  <g filter="url(#spipChassisShadow)">
+
+    <!-- 1. LEFT HANDSET CRADLE BASE & RECESSED TRENCH (x=122..368, y=224..744) -->
+    <!-- Outer Left Cradle Wing (Steps out behind the handset) -->
+    <path d="M 134 226
+             L 368 226
+             L 368 744
+             L 310 744
+             L 310 712
+             L 128 712
+             Q 120 712 120 702
+             L 126 236
+             Q 126 226 134 226
+             Z"
+          fill="url(#spipCradleDeckGrad)" stroke="#434852" stroke-width="1.5"/>
+
+    <!-- Deep Recessed Cradle Channel Between Handset and Right Main Body -->
+    <rect x="308" y="226" width="60" height="518" fill="url(#spipCradleTrenchGrad)" stroke="#141619" stroke-width="1.2"/>
+
+    <!-- Curved Speakerphone Acoustic Louvers Inside Cradle Trench Wall -->
+    <g fill="none" stroke="#090a0c" stroke-width="3" stroke-linecap="round" opacity="0.85">
+      <path d="M 326 355 C 316 392, 316 436, 326 472"/>
+      <path d="M 334 348 C 323 390, 323 438, 334 480"/>
+      <path d="M 342 342 C 330 388, 330 440, 342 486"/>
+      <path d="M 350 336 C 337 386, 337 442, 350 492"/>
+    </g>
+
+    <!-- Lower Handset Rest Hook Pocket in Cradle -->
+    <rect x="314" y="652" width="46" height="68" rx="6" fill="#0d0f12" stroke="#25282e" stroke-width="1"/>
+
+    <!-- =================================================================== -->
+    <!-- 2. RIGHT MAIN CURVED BODY DECK (Arched Top & Bottom Contours)       -->
+    <!-- =================================================================== -->
+    <path d="M 366 156
+             Q 586 124 806 156
+             Q 816 158 816 170
+             L 822 754
+             Q 822 766 808 769
+             Q 592 802 376 769
+             Q 364 766 364 754
+             L 364 170
+             Q 364 158 366 156
+             Z"
+          fill="url(#spipBodyGrad)" stroke="#484d58" stroke-width="1.6"/>
+
+    <!-- Crisp Inner Bevel Highlight Along Right Body Contour -->
+    <path d="M 368 159
+             Q 586 127 804 159
+             Q 813 161 813 171
+             L 818 752
+             Q 818 763 806 766
+             Q 592 798 378 766
+             Q 367 763 367 752
+             Z"
+          fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.2"/>
+
+    <!-- Vertical Cradle-to-Body Shadow Seam -->
+    <line x1="364" y1="226" x2="364" y2="754" stroke="#0a0b0e" stroke-width="3"/>
+
+    <!-- =================================================================== -->
+    <!-- 3. UPPER BRUSHED-SILVER DISPLAY MODULE & BACKLIT 102x33 LCD         -->
+    <!-- =================================================================== -->
+    <g id="display-module">
+      <!-- Outer Dark Recessed Frame Around Silver Display Module -->
+      <path d="M 432 144
+               Q 586 129 740 144
+               L 740 352
+               L 432 352
+               Z"
+            fill="#14161a" stroke="#454a54" stroke-width="1.2"/>
+
+      <!-- Brushed-Silver Upper Bezel Panel -->
+      <path d="M 435 146
+               Q 586 131 737 146
+               L 737 349
+               L 435 349
+               Z"
+            fill="url(#spipSilverBezelGrad)"/>
+
+      <!-- Subtle Horizontal Sculpted Ridge Above LCD -->
+      <rect x="435" y="191" width="302" height="10" fill="#b4bac4" opacity="0.55"/>
+      <line x1="435" y1="191" x2="737" y2="191" stroke="#ffffff" stroke-width="1.2" stroke-opacity="0.75"/>
+
+      <!-- POLYCOM Official Emblem (Classic Inverted-Triangle Red Pinwheel + POLYCOM Wordmark) -->
+      <g id="polycom-logo" transform="translate(534, 169)">
+        <!-- Classic Polycom Inverted-Triangle Red Pinwheel (9 Mini Triangles, Wider at Top, Pointing Down) -->
+        <g transform="translate(0, -1)" fill="#d32f2f">
+          <!-- Top row: 3 downward-pointing red triangles -->
+          <polygon points="-9,-7 -4,-7 -6.5,-2.5"/>
+          <polygon points="-2.5,-7 2.5,-7 0,-2.5"/>
+          <polygon points="4,-7 9,-7 6.5,-2.5"/>
+          <!-- Middle row: 2 downward-pointing red triangles + 1 center upward triangle -->
+          <polygon points="-6,-1.5 -1,-1.5 -3.5,3"/>
+          <polygon points="-2,-2 2,-2 0,-5.5" fill="#b71c1c"/>
+          <polygon points="1,-1.5 6,-1.5 3.5,3"/>
+          <!-- Bottom apex: 1 downward-pointing red triangle -->
+          <polygon points="-2.5,4 2.5,4 0,8.5"/>
+        </g>
+        <!-- Crisp Dark Slate POLYCOM Wordmark -->
+        <text x="15" y="4.5" fill="#2b303a" font-family="Optima, 'Trebuchet MS', Inter, sans-serif" font-size="14.5" font-weight="700" letter-spacing="1.4">POLYCOM</text>
+      </g>
+
+      <!-- Deep Beveled Recess Frame for 102x33 Graphical LCD (x=439..733, y=202..298) -->
+      <rect x="439" y="202" width="294" height="96" rx="2" fill="#23272e" stroke="#8c939e" stroke-width="1.2"/>
+      <rect x="442" y="205" width="288" height="90" rx="1" fill="#3a443e"/>
+
+      <!-- Active 102x33 Backlit Graphical LCD Screen (x=445..727, y=208..292, 282x84) -->
+      <g id="lcd-screen" transform="translate(445, 208)">
+        <rect x="0" y="0" width="282" height="84" fill="url(#spipLcdBacklightGrad)"/>
+
+        <!-- Subtle Backlit Pixel Grid Shimmer -->
+        <rect x="0" y="0" width="282" height="84" fill="none" stroke="#495e53" stroke-width="1"/>
+
+        <!-- Top Status Bar: Date on Left, Time on Right -->
+        <text x="6" y="12" fill="#18261f" font-family="'Courier New', monospace, sans-serif" font-size="9.5" font-weight="700">Thu, Oct 23</text>
+        <text x="276" y="12" fill="#18261f" font-family="'Courier New', monospace, sans-serif" font-size="9.5" font-weight="700" text-anchor="end">10:48 AM</text>
+        <line x1="4" y1="15.5" x2="278" y2="15.5" stroke="#2c4237" stroke-width="0.8" stroke-opacity="0.55"/>
+
+        <!-- Right-Side Line 1 & Line 2 Graphical Indicators on LCD -->
+        <g transform="translate(208, 20)" fill="#18261f" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700">
+          <!-- Line 1 Indicator -->
+          <rect x="0" y="0" width="68" height="16" rx="2" fill="#18261f" fill-opacity="0.12"/>
+          <path d="M 5 11 C 5 7, 9 5, 13 10" fill="none" stroke="#18261f" stroke-width="1.5" stroke-linecap="round"/>
+          <rect x="4" y="10" width="2.5" height="2.5" fill="#18261f"/>
+          <rect x="11.5" y="9" width="2.5" height="2.5" fill="#18261f"/>
+          <text x="64" y="11.5" text-anchor="end">3351</text>
+
+          <!-- Line 2 Indicator -->
+          <g transform="translate(0, 19)">
+            <rect x="0" y="0" width="68" height="16" rx="2" fill="#18261f" fill-opacity="0.12"/>
+            <path d="M 5 11 C 5 7, 9 5, 13 10" fill="none" stroke="#18261f" stroke-width="1.5" stroke-linecap="round"/>
+            <rect x="4" y="10" width="2.5" height="2.5" fill="#18261f"/>
+            <rect x="11.5" y="9" width="2.5" height="2.5" fill="#18261f"/>
+            <text x="64" y="11.5" text-anchor="end">3352</text>
+          </g>
+        </g>
+
+        <!-- Center Main Display Status -->
+        <text x="12" y="34" fill="#14201a" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="800">Polycom HD Voice</text>
+        <text x="12" y="49" fill="#1e3027" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700">Ext. 3351 - Ready</text>
+
+        <!-- Bottom Softkey Bar on LCD Aligned Above the 3 Physical Softkeys -->
+        <rect x="0" y="66" width="282" height="18" fill="#18261f" fill-opacity="0.16"/>
+        <line x1="0" y1="66" x2="282" y2="66" stroke="#25382e" stroke-width="0.9"/>
+        <line x1="94" y1="66" x2="94" y2="84" stroke="#25382e" stroke-width="0.8" stroke-opacity="0.6"/>
+        <line x1="188" y1="66" x2="188" y2="84" stroke="#25382e" stroke-width="0.8" stroke-opacity="0.6"/>
+        <g fill="#121e18" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="800" text-anchor="middle">
+          <text x="51" y="78.5">NewCall</text>
+          <text x="141" y="78.5">Dir</text>
+          <text x="231" y="78.5">Fwd</text>
+        </g>
+      </g>
+
+      <!-- 3 OVAL SOFTKEYS BELOW LCD WITH SCULPTED SILVER VERTICAL POINTER RIDGES -->
+      <g id="softkeys-row">
+        <!-- Softkey 1 (Left, x=496) -->
+        <g id="softkey-1" transform="translate(496, 300)" cursor="pointer">
+          <!-- Sculpted Vertical Silver Pointer Ridge (From LCD bottom edge to softkey) -->
+          <path d="M -6.5 22 V 6.5 A 6.5 6.5 0 0 1 6.5 6.5 V 22 Z" fill="url(#spipSilverRidgeGrad)" stroke="#8d94a0" stroke-width="1"/>
+          <!-- Recessed Oval Softkey Well & Cap -->
+          <ellipse cx="0" cy="27" rx="23" ry="8.5" fill="#16181c" stroke="#7c838f" stroke-width="0.9"/>
+          <ellipse cx="0" cy="26.5" rx="20.5" ry="6.8" fill="url(#spipSoftkeyGrad)" stroke="#5c626d" stroke-width="0.8"/>
+        </g>
+
+        <!-- Softkey 2 (Center, x=586) -->
+        <g id="softkey-2" transform="translate(586, 300)" cursor="pointer">
+          <path d="M -6.5 22 V 6.5 A 6.5 6.5 0 0 1 6.5 6.5 V 22 Z" fill="url(#spipSilverRidgeGrad)" stroke="#8d94a0" stroke-width="1"/>
+          <ellipse cx="0" cy="27" rx="23" ry="8.5" fill="#16181c" stroke="#7c838f" stroke-width="0.9"/>
+          <ellipse cx="0" cy="26.5" rx="20.5" ry="6.8" fill="url(#spipSoftkeyGrad)" stroke="#5c626d" stroke-width="0.8"/>
+        </g>
+
+        <!-- Softkey 3 (Right, x=676) -->
+        <g id="softkey-3" transform="translate(676, 300)" cursor="pointer">
+          <path d="M -6.5 22 V 6.5 A 6.5 6.5 0 0 1 6.5 6.5 V 22 Z" fill="url(#spipSilverRidgeGrad)" stroke="#8d94a0" stroke-width="1"/>
+          <ellipse cx="0" cy="27" rx="23" ry="8.5" fill="#16181c" stroke="#7c838f" stroke-width="0.9"/>
+          <ellipse cx="0" cy="26.5" rx="20.5" ry="6.8" fill="url(#spipSoftkeyGrad)" stroke="#5c626d" stroke-width="0.8"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- 4. UPPER-MIDDLE CONTROL DECK:                                       -->
+    <!--    LEFT (Dial, Menu), CENTER (4-Way Silver Nav + Tick ✓),           -->
+    <!--    RIGHT (Line 1, Line 2 + Chassis LED Bars)                        -->
+    <!-- =================================================================== -->
+    <g id="upper-control-deck">
+
+      <!-- LEFT PILL KEYS: Dial & Menu -->
+      <!-- Dial Key (x=410..498, y=382..408) -->
+      <g id="fn-dial" transform="translate(410, 382)" cursor="pointer">
+        <path d="M 13 0 H 84 Q 88 0 88 4 V 22 Q 88 26 84 26 H 13 A 13 13 0 0 1 13 0 Z"
+              fill="#15171b" stroke="#383c44" stroke-width="1"/>
+        <path d="M 13 2 H 83 Q 86 2 86 5 V 21 Q 86 24 83 24 H 13 A 11 11 0 0 1 13 2 Z"
+              fill="url(#spipPillKeyGrad)" stroke="#888e99" stroke-width="0.8"/>
+        <text x="14" y="16.5" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">Dial</text>
+      </g>
+
+      <!-- Menu Key (x=410..498, y=428..454) -->
+      <g id="fn-menu" transform="translate(410, 428)" cursor="pointer">
+        <path d="M 13 0 H 84 Q 88 0 88 4 V 22 Q 88 26 84 26 H 13 A 13 13 0 0 1 13 0 Z"
+              fill="#15171b" stroke="#383c44" stroke-width="1"/>
+        <path d="M 13 2 H 83 Q 86 2 86 5 V 21 Q 86 24 83 24 H 13 A 11 11 0 0 1 13 2 Z"
+              fill="url(#spipPillKeyGrad)" stroke="#888e99" stroke-width="0.8"/>
+        <text x="14" y="16.5" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">Menu</text>
+      </g>
+
+      <!-- CENTER BRUSHED-SILVER 4-WAY NAVIGATION CLUSTER WITH CENTRAL TICK (✓) -->
+      <!-- (Follows Rule 4: Slender Crescent/Arc Directional Keys + Recessed Center Button) -->
+      <g id="nav-cluster" transform="translate(586, 418)">
+        <!-- Outer Recessed Sculpted Quatrefoil / Lobed Well -->
+        <circle cx="0" cy="0" r="44" fill="#17191e" stroke="#434852" stroke-width="1.2"/>
+        <circle cx="0" cy="-36" r="13" fill="#17191e"/>
+        <circle cx="0" cy="36" r="13" fill="#17191e"/>
+        <circle cx="-36" cy="0" r="13" fill="#17191e"/>
+        <circle cx="36" cy="0" r="13" fill="#17191e"/>
+
+        <!-- Brushed-Silver Outer Ring Base with 4 Protruding Directional Tabs -->
+        <path d="M -11 -39 A 11 11 0 0 1 11 -39
+                 A 41 41 0 0 1 39 -11
+                 A 11 11 0 0 1 39 11
+                 A 41 41 0 0 1 11 39
+                 A 11 11 0 0 1 -11 39
+                 A 41 41 0 0 1 -39 11
+                 A 11 11 0 0 1 -39 -11
+                 A 41 41 0 0 1 -11 -39 Z"
+              fill="url(#spipNavSilverGrad)" stroke="#646b78" stroke-width="1.2"/>
+
+        <!-- 4 Subtle Crescent Directional Arcs Around Recessed Center Channel -->
+        <!-- Top (Up) Crescent -->
+        <path d="M -25 -28.5 A 38 38 0 0 1 25 -28.5 L 14.5 -16.5 A 22 22 0 0 0 -14.5 -16.5 Z"
+              fill="url(#spipNavSilverGrad)" stroke="#c4cbd6" stroke-width="0.6" cursor="pointer"/>
+        <!-- Bottom (Down) Crescent -->
+        <path d="M 25 28.5 A 38 38 0 0 1 -25 28.5 L -14.5 16.5 A 22 22 0 0 0 14.5 16.5 Z"
+              fill="url(#spipNavSilverGrad)" stroke="#c4cbd6" stroke-width="0.6" cursor="pointer"/>
+        <!-- Left Crescent -->
+        <path d="M -28.5 25 A 38 38 0 0 1 -28.5 -25 L -16.5 -14.5 A 22 22 0 0 0 -16.5 14.5 Z"
+              fill="url(#spipNavSilverGrad)" stroke="#c4cbd6" stroke-width="0.6" cursor="pointer"/>
+        <!-- Right Crescent -->
+        <path d="M 28.5 -25 A 38 38 0 0 1 28.5 25 L 16.5 14.5 A 22 22 0 0 0 16.5 -14.5 Z"
+              fill="url(#spipNavSilverGrad)" stroke="#c4cbd6" stroke-width="0.6" cursor="pointer"/>
+
+        <!-- Crisp Outlined Directional Arrow Triangles on the 4 Lobes -->
+        <!-- Up Triangle -->
+        <polygon points="0,-42 -4.8,-34 4.8,-34" fill="none" stroke="#2b303a" stroke-width="1.4" stroke-linejoin="round"/>
+        <!-- Down Triangle -->
+        <polygon points="0,42 -4.8,34 4.8,34" fill="none" stroke="#2b303a" stroke-width="1.4" stroke-linejoin="round"/>
+        <!-- Left Triangle -->
+        <polygon points="-42,0 -34,-4.8 -34,4.8" fill="none" stroke="#2b303a" stroke-width="1.4" stroke-linejoin="round"/>
+        <!-- Right Triangle -->
+        <polygon points="42,0 34,-4.8 34,4.8" fill="none" stroke="#2b303a" stroke-width="1.4" stroke-linejoin="round"/>
+
+        <!-- Recessed Center Channel & Central Select/Tick (✓) Button -->
+        <circle cx="0" cy="0" r="17.5" fill="#7c8492"/>
+        <circle cx="0" cy="0" r="15.5" fill="url(#spipNavCenterGrad)" stroke="#ffffff" stroke-width="0.9" cursor="pointer"/>
+        <!-- Central Checkmark / Tick Icon (✓) -->
+        <polyline points="-5.5,0.5 -1.5,4.5 6,-3.5" fill="none" stroke="#1e2229" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- RIGHT LINE KEYS: Line 1 & Line 2 + Chassis LED Indicator Bars -->
+      <!-- Line 1 Key (x=674..762, y=382..408) -->
+      <g id="line-1" data-key-index="1" transform="translate(674, 382)" cursor="pointer">
+        <path d="M 4 0 H 75 A 13 13 0 0 1 75 26 H 4 Q 0 26 0 22 V 4 Q 0 0 4 0 Z"
+              fill="#15171b" stroke="#383c44" stroke-width="1"/>
+        <path d="M 5 2 H 75 A 11 11 0 0 1 75 24 H 5 Q 2 24 2 21 V 5 Q 2 2 5 2 Z"
+              fill="url(#spipPillKeyGrad)" stroke="#888e99" stroke-width="0.8"/>
+        <text x="12" y="16.5" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">Line 1</text>
+        <!-- Recessed LED Groove Extending to Right Chassis Edge & Illuminated Green Bar -->
+        <rect x="92" y="10" width="48" height="6" rx="2" fill="#14161a" stroke="#434852" stroke-width="0.8"/>
+        <rect x="94" y="11" width="22" height="4" rx="1.5" fill="#22c55e" filter="url(#spipLedGlow)"/>
+      </g>
+
+      <!-- Line 2 Key (x=674..762, y=428..454) -->
+      <g id="line-2" data-key-index="2" transform="translate(674, 428)" cursor="pointer">
+        <path d="M 4 0 H 75 A 13 13 0 0 1 75 26 H 4 Q 0 26 0 22 V 4 Q 0 0 4 0 Z"
+              fill="#15171b" stroke="#383c44" stroke-width="1"/>
+        <path d="M 5 2 H 75 A 11 11 0 0 1 75 24 H 5 Q 2 24 2 21 V 5 Q 2 2 5 2 Z"
+              fill="url(#spipPillKeyGrad)" stroke="#888e99" stroke-width="0.8"/>
+        <text x="12" y="16.5" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700">Line 2</text>
+        <!-- Recessed LED Groove Extending to Right Chassis Edge & Illuminated Green Bar -->
+        <rect x="92" y="10" width="48" height="6" rx="2" fill="#14161a" stroke="#434852" stroke-width="0.8"/>
+        <rect x="94" y="11" width="22" height="4" rx="1.5" fill="#22c55e" filter="url(#spipLedGlow)"/>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- 5. LOWER DECK CENTER: 12 OVAL/ROUND NUMERIC KEYPAD BUTTONS          -->
+    <!--    (Rule 4: Clean Vertical Linear Gradients + Tactile Nibs on 5)    -->
+    <!-- =================================================================== -->
+    <g id="dialpad" transform="translate(516, 534)" font-family="Inter, system-ui, sans-serif" text-anchor="middle">
+      <!-- Row 1: 1, 2, 3 -->
+      <g id="key-1" transform="translate(0, 0)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="8" fill="#f8fafc" font-size="21" font-weight="800">1</text>
+      </g>
+      <g id="key-2" transform="translate(70, 0)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="-7" fill="#e2e8f0" font-size="7.5" font-weight="800" letter-spacing="0.6">ABC</text>
+        <text x="0" y="11" fill="#f8fafc" font-size="20" font-weight="800">2</text>
+      </g>
+      <g id="key-3" transform="translate(140, 0)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="-7" fill="#e2e8f0" font-size="7.5" font-weight="800" letter-spacing="0.6">DEF</text>
+        <text x="0" y="11" fill="#f8fafc" font-size="20" font-weight="800">3</text>
+      </g>
+
+      <!-- Row 2: 4, 5, 6 -->
+      <g id="key-4" transform="translate(0, 56)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="-7" fill="#e2e8f0" font-size="7.5" font-weight="800" letter-spacing="0.6">GHI</text>
+        <text x="0" y="11" fill="#f8fafc" font-size="20" font-weight="800">4</text>
+      </g>
+      <g id="key-5" transform="translate(70, 56)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="-7" fill="#e2e8f0" font-size="7.5" font-weight="800" letter-spacing="0.6">JKL</text>
+        <text x="0" y="11" fill="#f8fafc" font-size="20" font-weight="800">5</text>
+        <!-- Dual Tactile Nib Dots on Key 5 (Matches Reference Photo) -->
+        <circle cx="-13" cy="2" r="1.6" fill="#94a3b8" stroke="#1e2229" stroke-width="0.6"/>
+        <circle cx="13" cy="2" r="1.6" fill="#94a3b8" stroke="#1e2229" stroke-width="0.6"/>
+      </g>
+      <g id="key-6" transform="translate(140, 56)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="-7" fill="#e2e8f0" font-size="7.5" font-weight="800" letter-spacing="0.6">MNO</text>
+        <text x="0" y="11" fill="#f8fafc" font-size="20" font-weight="800">6</text>
+      </g>
+
+      <!-- Row 3: 7, 8, 9 -->
+      <g id="key-7" transform="translate(0, 112)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="-7" fill="#e2e8f0" font-size="7.2" font-weight="800" letter-spacing="0.4">PQRS</text>
+        <text x="0" y="11" fill="#f8fafc" font-size="20" font-weight="800">7</text>
+      </g>
+      <g id="key-8" transform="translate(70, 112)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="-7" fill="#e2e8f0" font-size="7.5" font-weight="800" letter-spacing="0.6">TUV</text>
+        <text x="0" y="11" fill="#f8fafc" font-size="20" font-weight="800">8</text>
+      </g>
+      <g id="key-9" transform="translate(140, 112)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="-7" fill="#e2e8f0" font-size="7.2" font-weight="800" letter-spacing="0.4">WXYZ</text>
+        <text x="0" y="11" fill="#f8fafc" font-size="20" font-weight="800">9</text>
+      </g>
+
+      <!-- Row 4: *, 0, # -->
+      <g id="key-star" transform="translate(0, 168)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="11" fill="#f8fafc" font-size="26" font-weight="700">*</text>
+      </g>
+      <g id="key-0" transform="translate(70, 168)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="-7" fill="#e2e8f0" font-size="7.2" font-weight="800" letter-spacing="0.4">OPER</text>
+        <text x="0" y="11" fill="#f8fafc" font-size="20" font-weight="800">0</text>
+      </g>
+      <g id="key-pound" transform="translate(140, 168)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="23.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="20.5" fill="url(#spipDialKeyGrad)" stroke="#626874" stroke-width="0.9"/>
+        <text x="0" y="8" fill="#f8fafc" font-size="19" font-weight="800">#</text>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- 6. LOWER DECK FUNCTION KEYS:                                        -->
+    <!--    RIGHT COLUMN (Hold, Headset, Speakerphone),                      -->
+    <!--    LOWER-LEFT CORAL-RED MUTE KEY,                                   -->
+    <!--    BOTTOM TWIN-OVAL VOLUME ROCKER (- / +)                           -->
+    <!-- =================================================================== -->
+    <g id="lower-function-keys">
+      <!-- Right Column 1: Hold Key (cx=738, cy=564) -->
+      <g id="fn-hold" transform="translate(738, 564)" cursor="pointer">
+        <circle cx="0" cy="0" r="20.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="17.5" fill="url(#spipRoundFnKeyGrad)" stroke="#949ca8" stroke-width="0.8"/>
+        <text x="0" y="3.5" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">Hold</text>
+      </g>
+
+      <!-- Right Column 2: Headset Key (cx=738, cy=620) -->
+      <g id="fn-headset" transform="translate(738, 620)" cursor="pointer">
+        <circle cx="0" cy="0" r="20.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="17.5" fill="url(#spipRoundFnKeyGrad)" stroke="#949ca8" stroke-width="0.8"/>
+        <!-- Crisp Headset Icon -->
+        <path d="M -7 2 V -2 A 7 7 0 0 1 7 -2 V 3 C 7 6.5, 3.5 8.5, 0 8.5" fill="none" stroke="#e2e8f0" stroke-width="1.7" stroke-linecap="round"/>
+        <rect x="-9" y="0" width="3" height="5" rx="1.2" fill="#e2e8f0"/>
+        <rect x="6" y="0" width="3" height="5" rx="1.2" fill="#e2e8f0"/>
+        <circle cx="0" cy="8.5" r="1.3" fill="#e2e8f0"/>
+      </g>
+
+      <!-- Right Column 3: Speakerphone Key (cx=738, cy=676) -->
+      <g id="fn-speaker" transform="translate(738, 676)" cursor="pointer">
+        <circle cx="0" cy="0" r="20.5" fill="#14161a" stroke="#3d424c" stroke-width="0.9"/>
+        <circle cx="0" cy="0" r="17.5" fill="url(#spipRoundFnKeyGrad)" stroke="#949ca8" stroke-width="0.8"/>
+        <!-- Crisp Speaker + Sound Waves Icon -->
+        <polygon points="-8,-3 -3.5,-3 1.5,-7.5 1.5,7.5 -3.5,3 -8,3" fill="#e2e8f0"/>
+        <path d="M 4.5 -3.5 C 7 -1.5, 7 1.5, 4.5 3.5" fill="none" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M 7.5 -6.5 C 11.5 -3, 11.5 3, 7.5 6.5" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Lower-Left Coral-Red Mute Key (cx=434, cy=674) -->
+      <g id="fn-mute" transform="translate(434, 674)" cursor="pointer">
+        <ellipse cx="0" cy="0" rx="26.5" ry="24" fill="#14161a" stroke="#3d424c" stroke-width="1"/>
+        <ellipse cx="0" cy="0" rx="23.5" ry="21" fill="url(#spipMuteRedGrad)" stroke="#f87171" stroke-width="0.9"/>
+        <!-- Crisp White Microphone with Slash Icon -->
+        <rect x="-3" y="-9" width="6" height="10.5" rx="3" fill="none" stroke="#ffffff" stroke-width="1.7"/>
+        <path d="M -6.5 -2 A 6.5 6.5 0 0 0 6.5 -2 M 0 4.5 V 8.5 M -4.5 8.5 H 4.5" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="-8.5" y1="7" x2="8.5" y2="-7" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Bottom Center Twin-Oval Volume Rocker Bar (cx=586, cy=746) -->
+      <g id="volume-bar" transform="translate(586, 746)">
+        <!-- Outer Figure-8 Recessed Channel -->
+        <path d="M -42 -11
+                 C -26 -11, -18 -5, 0 -5
+                 C 18 -5, 26 -11, 42 -11
+                 A 20 11 0 1 1 42 11
+                 C 26 11, 18 5, 0 5
+                 C -18 5, -26 11, -42 11
+                 A 20 11 0 1 1 -42 -11 Z"
+              fill="#121418" stroke="#434852" stroke-width="1.1"/>
+
+        <!-- Left Volume Down Oval Key (-) -->
+        <g id="btn-vol-down" transform="translate(-40, 0)" cursor="pointer">
+          <ellipse cx="0" cy="0" rx="20" ry="8.5" fill="url(#spipDialKeyGrad)" stroke="#646a76" stroke-width="0.9"/>
+          <line x1="-13" y1="0" x2="-5" y2="0" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+        </g>
+
+        <!-- Center Connecting Bridge -->
+        <rect x="-20" y="-2.5" width="40" height="5" rx="2" fill="#25282f"/>
+
+        <!-- Right Volume Up Oval Key (+) -->
+        <g id="btn-vol-up" transform="translate(40, 0)" cursor="pointer">
+          <ellipse cx="0" cy="0" rx="20" ry="8.5" fill="url(#spipDialKeyGrad)" stroke="#646a76" stroke-width="0.9"/>
+          <line x1="5" y1="0" x2="13" y2="0" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+          <line x1="9" y1="-4" x2="9" y2="4" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- 7. ON-HOOK SCULPTED POLYCOM HD VOICE HANDSET (Rule 2 Compliant)     -->
+    <!-- =================================================================== -->
+    <g id="handset" filter="url(#spipHandsetShadow)">
+      <!-- Ergonomic Sculpted Handset Silhouette (Rises to y=42 above left cradle) -->
+      <path d="M 234 42
+               C 292 42, 330 52, 330 88
+               C 330 165, 316 285, 314 410
+               C 312 535, 320 655, 318 728
+               C 317 762, 286 774, 230 774
+               C 174 774, 143 762, 142 728
+               C 140 655, 148 535, 146 410
+               C 144 285, 136 165, 138 88
+               C 139 52, 176 42, 234 42 Z"
+            fill="url(#spipHandsetGrad)" stroke="#474c56" stroke-width="1.5"/>
+
+      <!-- Top & Bottom Dome Specular Sheen -->
+      <path d="M 234 42
+               C 292 42, 330 52, 330 88
+               C 330 165, 316 285, 314 410
+               C 312 535, 320 655, 318 728
+               C 317 762, 286 774, 230 774
+               C 174 774, 143 762, 142 728
+               C 140 655, 148 535, 146 410
+               C 144 285, 136 165, 138 88
+               C 139 52, 176 42, 234 42 Z"
+            fill="url(#spipHandsetVerticalSheen)"/>
+
+      <!-- Longitudinal Specular Highlight Ridges Along Left & Right Handset Contours -->
+      <path d="M 164 68 C 170 195, 172 310, 170 415 C 168 525, 166 640, 162 746"
+            fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 302 68 C 294 195, 290 310, 288 415 C 286 525, 290 640, 294 746"
+            fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="2.4" stroke-linecap="round"/>
+
+      <!-- Printed "HDvoice" Silver Emblem with Acoustic Dot-Diamond at Bottom of Handset -->
+      <g id="hdvoice-badge" transform="translate(226, 738)">
+        <!-- Subtle Acoustic Dot-Diamond Pattern Behind "v" -->
+        <g fill="#94a3b8" opacity="0.55">
+          <circle cx="4" cy="-12" r="0.9"/>
+          <circle cx="1" cy="-9" r="1"/>
+          <circle cx="7" cy="-9" r="1"/>
+          <circle cx="-2" cy="-6" r="1.1"/>
+          <circle cx="4" cy="-6" r="1.2"/>
+          <circle cx="10" cy="-6" r="1.1"/>
+          <circle cx="1" cy="-3" r="1.1"/>
+          <circle cx="7" cy="-3" r="1.1"/>
+          <circle cx="4" cy="0" r="1.1"/>
+          <circle cx="1" cy="3" r="1"/>
+          <circle cx="7" cy="3" r="1"/>
+          <circle cx="4" cy="6" r="0.9"/>
+        </g>
+        <!-- Crisp "HD" (Bold) + "voice" (Light) Silver Lettering -->
+        <text x="-3" y="0" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="end" letter-spacing="0.4">HD</text>
+        <text x="0" y="0" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="500" text-anchor="start" letter-spacing="0.3">voice</text>
+      </g>
+    </g>
+
+  </g>
+</svg>

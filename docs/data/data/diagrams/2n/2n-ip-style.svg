@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="id-2n-ip-style-title id-2n-ip-style-desc" data-model-id="2n-ip-style" data-device-type="INTERCOM" data-programmable-keys="12" data-max-lines="4">
+  <title id="id-2n-ip-style-title">2N IP Style</title>
+  <desc id="id-2n-ip-style-desc">Clean-room intercom plate. 4 lines · 12 keys · 1280×800. Stepped bezel, call-button hotspots, no handset.</desc>
+  <defs>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3f464e"/>
+      <stop offset="100%" stop-color="#2a3036"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e6ebf0"/>
+      <stop offset="100%" stop-color="#3f464e"/>
+    </linearGradient>
+    <linearGradient id="keyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5c6772"/>
+      <stop offset="100%" stop-color="#3a424b"/>
+    </linearGradient>
+    <linearGradient id="handsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c0e12"/>
+      <stop offset="18%" stop-color="#3a404a"/>
+      <stop offset="50%" stop-color="#22262c"/>
+      <stop offset="82%" stop-color="#3a404a"/>
+      <stop offset="100%" stop-color="#0c0e12"/>
+    </linearGradient>
+    <linearGradient id="lcdGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d4e89"/>
+      <stop offset="100%" stop-color="#0f2a4a"/>
+    </linearGradient>
+    <linearGradient id="mwiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fecaca"/>
+      <stop offset="45%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <filter id="chassisShadow" x="-12%" y="-12%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="handsetShadow" x="-20%" y="-8%" width="140%" height="116%">
+      <feDropShadow dx="3" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+<g id="chassis" filter="url(#chassisShadow)">
+<path d="M 250 120 H 670 V 150 H 700 V 700 H 670 V 740 H 250 V 700 H 220 V 150 H 250 Z" fill="url(#bodyGrad)" stroke="#3f3f46" stroke-width="1.6"/>
+<rect x="280" y="170" width="360" height="500" rx="8" fill="#111317"/>
+</g>
+<g id="speaker-grille" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round">
+<line x1="390" y1="230" x2="530" y2="230"/>
+<line x1="390" y1="240" x2="530" y2="240"/>
+<line x1="390" y1="250" x2="530" y2="250"/>
+<line x1="390" y1="260" x2="530" y2="260"/>
+<line x1="390" y1="270" x2="530" y2="270"/>
+<line x1="390" y1="280" x2="530" y2="280"/>
+</g>
+<g id="lcd-screen"><rect x="310" y="210" width="300" height="220" rx="8" fill="#0b0d10"/><rect x="318" y="218" width="284" height="204" rx="6" fill="url(#lcdGrad)"/>
+<text x="460" y="250" fill="#e2e8f0" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">IP Style</text></g>
+<g id="line-keys">
+<g id="physical-key-1" data-key-index="1" cursor="pointer"><rect x="330" y="500" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-1" x="336" y="514" width="8" height="8" rx="2" fill="#22c55e"/><text x="370" y="523" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">1</text></g>
+<g id="physical-key-2" data-key-index="2" cursor="pointer"><rect x="420" y="500" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-2" x="426" y="514" width="8" height="8" rx="2" fill="#22c55e"/><text x="460" y="523" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">2</text></g>
+<g id="physical-key-3" data-key-index="3" cursor="pointer"><rect x="510" y="500" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-3" x="516" y="514" width="8" height="8" rx="2" fill="#22c55e"/><text x="550" y="523" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">3</text></g>
+<g id="physical-key-4" data-key-index="4" cursor="pointer"><rect x="330" y="548" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-4" x="336" y="562" width="8" height="8" rx="2" fill="#22c55e"/><text x="370" y="571" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">4</text></g>
+<g id="physical-key-5" data-key-index="5" cursor="pointer"><rect x="420" y="548" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-5" x="426" y="562" width="8" height="8" rx="2" fill="#22c55e"/><text x="460" y="571" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">5</text></g>
+<g id="physical-key-6" data-key-index="6" cursor="pointer"><rect x="510" y="548" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-6" x="516" y="562" width="8" height="8" rx="2" fill="#22c55e"/><text x="550" y="571" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">6</text></g>
+<g id="physical-key-7" data-key-index="7" cursor="pointer"><rect x="330" y="596" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-7" x="336" y="610" width="8" height="8" rx="2" fill="#22c55e"/><text x="370" y="619" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">7</text></g>
+<g id="physical-key-8" data-key-index="8" cursor="pointer"><rect x="420" y="596" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-8" x="426" y="610" width="8" height="8" rx="2" fill="#22c55e"/><text x="460" y="619" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">8</text></g>
+<g id="physical-key-9" data-key-index="9" cursor="pointer"><rect x="510" y="596" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-9" x="516" y="610" width="8" height="8" rx="2" fill="#22c55e"/><text x="550" y="619" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">9</text></g>
+<g id="physical-key-10" data-key-index="10" cursor="pointer"><rect x="330" y="644" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-10" x="336" y="658" width="8" height="8" rx="2" fill="#22c55e"/><text x="370" y="667" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">10</text></g>
+<g id="physical-key-11" data-key-index="11" cursor="pointer"><rect x="420" y="644" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-11" x="426" y="658" width="8" height="8" rx="2" fill="#22c55e"/><text x="460" y="667" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">11</text></g>
+<g id="physical-key-12" data-key-index="12" cursor="pointer"><rect x="510" y="644" width="72" height="36" rx="8" fill="url(#keyGrad)" stroke="#e4e4e7"/><rect id="led-12" x="516" y="658" width="8" height="8" rx="2" fill="#22c55e"/><text x="550" y="667" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">12</text></g>
+</g>
+
+<text x="460" y="800" fill="#94a3b8" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">2N IP Style · 4 lines · 12 keys · 1280×800</text>
+</svg>

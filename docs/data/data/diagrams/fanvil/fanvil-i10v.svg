@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="fanvil-i10v-title fanvil-i10v-desc">
+  <title id="fanvil-i10v-title">Fanvil i10V Mini SIP Video Intercom</title>
+  <desc id="fanvil-i10v-desc">Front-view hardware-accurate vector diagram of the Fanvil i10V Mini SIP Video Intercom featuring a compact 88x88mm square wall-mount enclosure with a dark gunmetal outer frame, two-tone obsidian and brushed silver/grey inner faceplate, top-center HD wide-angle pinhole camera lens, status indicator LED, Fanvil wordmark, precision 8x8 dot-matrix speaker grille pattern in the upper half, and a large central circular push-to-call button (id="physical-key-1") surrounded by a glowing cyan-blue LED ring and crisp white telephone handset receiver icon in the lower half.</desc>
+
+  <defs>
+    <!-- Dark Gunmetal Outer Wall-Mount Enclosure Gradients -->
+    <linearGradient id="i10vOuterFrameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#434953"/>
+      <stop offset="45%" stop-color="#2c3139"/>
+      <stop offset="100%" stop-color="#181b20"/>
+    </linearGradient>
+
+    <linearGradient id="i10vInnerBevelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#646c79"/>
+      <stop offset="50%" stop-color="#373c45"/>
+      <stop offset="100%" stop-color="#1d2026"/>
+    </linearGradient>
+
+    <!-- Upper Dark Anthracite-Obsidian Acoustic & Camera Faceplate -->
+    <linearGradient id="i10vUpperFaceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a3f47"/>
+      <stop offset="35%" stop-color="#2a2e35"/>
+      <stop offset="75%" stop-color="#202329"/>
+      <stop offset="100%" stop-color="#17191e"/>
+    </linearGradient>
+
+    <!-- Lower Brushed Silver-Grey Metallic Inner Faceplate -->
+    <linearGradient id="i10vSilverFaceGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c2c8d0"/>
+      <stop offset="18%" stop-color="#e2e7ed"/>
+      <stop offset="48%" stop-color="#f1f5f9"/>
+      <stop offset="78%" stop-color="#d5dce4"/>
+      <stop offset="100%" stop-color="#b4bcc6"/>
+    </linearGradient>
+
+    <linearGradient id="i10vSilverSheenVert" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="15%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="85%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- HD Wide-Angle Camera Lens Gradients -->
+    <radialGradient id="i10vLensGlassGrad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#1e3a5f"/>
+      <stop offset="45%" stop-color="#0b1528"/>
+      <stop offset="80%" stop-color="#050811"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </radialGradient>
+
+    <linearGradient id="i10vCameraRingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#525864"/>
+      <stop offset="50%" stop-color="#282c34"/>
+      <stop offset="100%" stop-color="#121418"/>
+    </linearGradient>
+
+    <!-- Call Button Chrome Bezel, Cyan-Blue LED Ring & Dark Cap Gradients -->
+    <linearGradient id="i10vChromeRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="30%" stop-color="#cbd5e1"/>
+      <stop offset="55%" stop-color="#64748b"/>
+      <stop offset="80%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+
+    <linearGradient id="i10vCyanRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+
+    <linearGradient id="i10vCallBtnCapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#333842"/>
+      <stop offset="50%" stop-color="#22262d"/>
+      <stop offset="100%" stop-color="#14171c"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & Cyan LED Ring Glow Filter -->
+    <filter id="i10vChassisShadow" x="-10%" y="-10%" width="124%" height="126%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="i10vCyanGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="blur1"/>
+      <feGaussianBlur stdDeviation="1.8" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="i10vStatusLedGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Reusable Single Speaker Grille Perforation Slot -->
+    <g id="grille-slot">
+      <rect x="-7" y="-8.5" width="14" height="17" rx="4.2" fill="#0d0f13" stroke="#3c424c" stroke-width="0.9"/>
+      <rect x="-5.5" y="-7" width="11" height="14" rx="3.2" fill="#060709"/>
+      <circle cx="-2" cy="-2.5" r="0.9" fill="#1e232a"/>
+      <circle cx="2" cy="2.5" r="0.9" fill="#1e232a"/>
+    </g>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- FANVIL i10V SQUARE (88x88mm 1:1 ASPECT RATIO) WALL-MOUNT INTERCOM       -->
+  <!-- ======================================================================= -->
+  <g id="intercom-chassis" filter="url(#i10vChassisShadow)">
+
+    <!-- 1. DARK GUNMETAL OUTER WALL-MOUNT FRAME (640x640 Square, x=140..780, y=100..740) -->
+    <rect x="140" y="100" width="640" height="640" rx="26" fill="url(#i10vOuterFrameGrad)" stroke="#555d6b" stroke-width="2"/>
+
+    <!-- Metallic Inner Bevel Rim (x=156..764, y=116..724) -->
+    <rect x="156" y="116" width="608" height="608" rx="18" fill="url(#i10vInnerBevelGrad)" stroke="#111317" stroke-width="2"/>
+
+    <!-- Inner Faceplate Recess Seam (x=166..754, y=126..714) -->
+    <rect x="166" y="126" width="588" height="588" rx="13" fill="#0f1115" stroke="#2c313a" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- 2. UPPER FACEPLATE SECTION: DARK ANTHRACITE CAMERA & SPEAKER DECK     -->
+    <!--    (x=168..752, y=128..494)                                           -->
+    <!-- ===================================================================== -->
+    <path d="M 180 128
+             L 740 128
+             Q 752 128 752 140
+             L 752 494
+             L 168 494
+             L 168 140
+             Q 168 128 180 128
+             Z"
+          fill="url(#i10vUpperFaceGrad)"/>
+
+    <!-- Subtle Specular Top Edge Highlight on Upper Faceplate -->
+    <path d="M 176 130 L 744 130" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- ===================================================================== -->
+    <!-- 3. LOWER FACEPLATE SECTION: BRUSHED SILVER-GREY ANODIZED PANEL        -->
+    <!--    (x=168..752, y=494..712)                                           -->
+    <!-- ===================================================================== -->
+    <path d="M 168 494
+             L 752 494
+             L 752 700
+             Q 752 712 740 712
+             L 180 712
+             Q 168 712 168 700
+             Z"
+          fill="url(#i10vSilverFaceGrad)"/>
+    <path d="M 168 494
+             L 752 494
+             L 752 700
+             Q 752 712 740 712
+             L 180 712
+             Q 168 712 168 700
+             Z"
+          fill="url(#i10vSilverSheenVert)"/>
+
+    <!-- Precision Horizon Seam Between Upper Dark & Lower Silver Faceplates (y=494) -->
+    <line x1="168" y1="494" x2="752" y2="494" stroke="#0b0d10" stroke-width="3"/>
+    <line x1="168" y1="496.5" x2="752" y2="496.5" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- 4. TOP-CENTER HD WIDE-ANGLE PINHOLE CAMERA LENS & STATUS LED          -->
+    <!-- ===================================================================== -->
+    <g id="hd-camera-module" transform="translate(460, 194)">
+      <!-- Outer Recessed Anodized Ring (Matches fanvil-i10v_ref.png) -->
+      <circle cx="0" cy="0" r="38" fill="#14171c" stroke="#474e5a" stroke-width="1.4"/>
+      <circle cx="0" cy="0" r="34" fill="url(#i10vCameraRingGrad)" stroke="#0d0f13" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="29" fill="#1e2229" stroke="#3c424d" stroke-width="1"/>
+
+      <!-- Wide-Angle Optical Glass Lens Element -->
+      <circle cx="0" cy="0" r="19" fill="url(#i10vLensGlassGrad)" stroke="#090b0e" stroke-width="1.4"/>
+      <!-- Inner Aperture Barrel & Sensor Pupil -->
+      <circle cx="0" cy="0" r="11" fill="#060911" stroke="#1e293b" stroke-width="0.8"/>
+      <circle cx="0" cy="0" r="5.5" fill="#020408"/>
+
+      <!-- Optical Multi-Coating Specular Highlights -->
+      <ellipse cx="-6" cy="-6" rx="5.5" ry="3.2" transform="rotate(-35 -6 -6)" fill="#7dd3fc" fill-opacity="0.38"/>
+      <circle cx="5" cy="5" r="2.2" fill="#38bdf8" fill-opacity="0.28"/>
+      <circle cx="-3" cy="-3.5" r="1.4" fill="#ffffff" fill-opacity="0.75"/>
+    </g>
+
+    <!-- Status Indicator LED (Left of Camera) & Omnidirectional Mic Pinhole (Right) -->
+    <g id="status-led" transform="translate(392, 194)">
+      <circle cx="0" cy="0" r="5.5" fill="#111318" stroke="#374151" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3.5" fill="#22c55e" filter="url(#i10vStatusLedGlow)"/>
+      <circle cx="-1" cy="-1" r="1.2" fill="#dcfce7"/>
+    </g>
+
+    <g id="microphone-pinhole" transform="translate(528, 194)">
+      <circle cx="0" cy="0" r="4" fill="#090a0d" stroke="#374151" stroke-width="0.9"/>
+      <circle cx="0" cy="0" r="2" fill="#030406"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. OFFICIAL "Fanvil" WORDMARK ON UPPER-RIGHT FACEPLATE                -->
+    <!-- ===================================================================== -->
+    <g id="fanvil-logo" transform="translate(612, 178)" fill="#f1f5f9">
+      <!-- Signature Fanvil Segmented Top Bar Above "anvil" -->
+      <rect x="20" y="0" width="38" height="3.8" rx="0.9"/>
+      <rect x="61" y="0" width="6.2" height="3.8" rx="0.9"/>
+      <rect x="70.5" y="0" width="6.2" height="3.8" rx="0.9"/>
+      <rect x="80" y="0" width="5.5" height="3.8" rx="0.9"/>
+      <text x="0" y="27" font-family="Inter, system-ui, sans-serif" font-size="29.5" font-weight="800" letter-spacing="0.5">Fanvil</text>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. PRECISION 8x8 DOT-MATRIX SPEAKER GRILLE PATTERN IN UPPER HALF      -->
+    <!--    (64 Acoustic Slots Centered at x=355..565, y=262..451)             -->
+    <!-- ===================================================================== -->
+    <g id="speaker-grille" transform="translate(355, 262)">
+      <!-- Row 1 (y=0) -->
+      <use href="#grille-slot" x="0"   y="0"/><use href="#grille-slot" x="30"  y="0"/><use href="#grille-slot" x="60"  y="0"/><use href="#grille-slot" x="90"  y="0"/>
+      <use href="#grille-slot" x="120" y="0"/><use href="#grille-slot" x="150" y="0"/><use href="#grille-slot" x="180" y="0"/><use href="#grille-slot" x="210" y="0"/>
+      <!-- Row 2 (y=27) -->
+      <use href="#grille-slot" x="0"   y="27"/><use href="#grille-slot" x="30"  y="27"/><use href="#grille-slot" x="60"  y="27"/><use href="#grille-slot" x="90"  y="27"/>
+      <use href="#grille-slot" x="120" y="27"/><use href="#grille-slot" x="150" y="27"/><use href="#grille-slot" x="180" y="27"/><use href="#grille-slot" x="210" y="27"/>
+      <!-- Row 3 (y=54) -->
+      <use href="#grille-slot" x="0"   y="54"/><use href="#grille-slot" x="30"  y="54"/><use href="#grille-slot" x="60"  y="54"/><use href="#grille-slot" x="90"  y="54"/>
+      <use href="#grille-slot" x="120" y="54"/><use href="#grille-slot" x="150" y="54"/><use href="#grille-slot" x="180" y="54"/><use href="#grille-slot" x="210" y="54"/>
+      <!-- Row 4 (y=81) -->
+      <use href="#grille-slot" x="0"   y="81"/><use href="#grille-slot" x="30"  y="81"/><use href="#grille-slot" x="60"  y="81"/><use href="#grille-slot" x="90"  y="81"/>
+      <use href="#grille-slot" x="120" y="81"/><use href="#grille-slot" x="150" y="81"/><use href="#grille-slot" x="180" y="81"/><use href="#grille-slot" x="210" y="81"/>
+      <!-- Row 5 (y=108) -->
+      <use href="#grille-slot" x="0"   y="108"/><use href="#grille-slot" x="30"  y="108"/><use href="#grille-slot" x="60"  y="108"/><use href="#grille-slot" x="90"  y="108"/>
+      <use href="#grille-slot" x="120" y="108"/><use href="#grille-slot" x="150" y="108"/><use href="#grille-slot" x="180" y="108"/><use href="#grille-slot" x="210" y="108"/>
+      <!-- Row 6 (y=135) -->
+      <use href="#grille-slot" x="0"   y="135"/><use href="#grille-slot" x="30"  y="135"/><use href="#grille-slot" x="60"  y="135"/><use href="#grille-slot" x="90"  y="135"/>
+      <use href="#grille-slot" x="120" y="135"/><use href="#grille-slot" x="150" y="135"/><use href="#grille-slot" x="180" y="135"/><use href="#grille-slot" x="210" y="135"/>
+      <!-- Row 7 (y=162) -->
+      <use href="#grille-slot" x="0"   y="162"/><use href="#grille-slot" x="30"  y="162"/><use href="#grille-slot" x="60"  y="162"/><use href="#grille-slot" x="90"  y="162"/>
+      <use href="#grille-slot" x="120" y="162"/><use href="#grille-slot" x="150" y="162"/><use href="#grille-slot" x="180" y="162"/><use href="#grille-slot" x="210" y="162"/>
+      <!-- Row 8 (y=189) -->
+      <use href="#grille-slot" x="0"   y="189"/><use href="#grille-slot" x="30"  y="189"/><use href="#grille-slot" x="60"  y="189"/><use href="#grille-slot" x="90"  y="189"/>
+      <use href="#grille-slot" x="120" y="189"/><use href="#grille-slot" x="150" y="189"/><use href="#grille-slot" x="180" y="189"/><use href="#grille-slot" x="210" y="189"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 7. CENTRAL CIRCULAR PUSH-TO-CALL BUTTON (id="physical-key-1")         -->
+    <!--    Surrounded by Glowing Cyan-Blue LED Ring & White Handset Icon      -->
+    <!-- ===================================================================== -->
+    <g id="physical-key-1" data-key-index="1" transform="translate(460, 603)" cursor="pointer">
+      <!-- Outer Recessed Shadow Channel in Brushed Silver Panel -->
+      <circle cx="0" cy="0" r="76" fill="#64748b" stroke="#475569" stroke-width="1.5"/>
+
+      <!-- Polished Metallic Chrome Bezel Ring -->
+      <circle cx="0" cy="0" r="72" fill="url(#i10vChromeRingGrad)" stroke="#1e293b" stroke-width="1.4"/>
+
+      <!-- Deep Dark LED Diffuser Channel -->
+      <circle cx="0" cy="0" r="64" fill="#082f49"/>
+
+      <!-- Glowing Cyan-Blue LED Indicator Ring -->
+      <circle id="call-button-led-ring" cx="0" cy="0" r="59.5" fill="none" stroke="url(#i10vCyanRingGrad)" stroke-width="6.5" filter="url(#i10vCyanGlow)"/>
+      <circle cx="0" cy="0" r="59.5" fill="none" stroke="#cffafe" stroke-width="1.8" stroke-opacity="0.85"/>
+
+      <!-- Central Tactile Dark Gunmetal Push-to-Call Button Cap -->
+      <circle cx="0" cy="0" r="53" fill="url(#i10vCallBtnCapGrad)" stroke="#0f172a" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="51" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+
+      <!-- Crisp White Telephone Handset Receiver + Acoustic Ring Waves (Rule 5) -->
+      <g transform="translate(-2, 2) rotate(-35)" fill="#f8fafc">
+        <!-- Curved Handset Handle -->
+        <path d="M -18 -3 C -9 -15, 9 -15, 18 -3" fill="none" stroke="#f8fafc" stroke-width="6.2" stroke-linecap="round"/>
+        <!-- Left Earpiece Cup -->
+        <rect x="-23" y="-4" width="10.5" height="11.5" rx="3" fill="#f8fafc"/>
+        <!-- Right Mouthpiece Cup -->
+        <rect x="12.5" y="-4" width="10.5" height="11.5" rx="3" fill="#f8fafc"/>
+      </g>
+      <!-- Acoustic Call Ring Waves Above Right of Handset -->
+      <path d="M 11 -16 A 11 11 0 0 1 22 -5" fill="none" stroke="#bae6fd" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M 14 -23 A 18 18 0 0 1 29 -8" fill="none" stroke="#bae6fd" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.85"/>
+    </g>
+
+  </g>
+</svg>

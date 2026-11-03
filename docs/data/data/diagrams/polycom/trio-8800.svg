@@ -1,0 +1,428 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="trio-8800-title trio-8800-desc">
+  <title id="trio-8800-title">Polycom Trio 8800 Smart Conference Phone</title>
+  <desc id="trio-8800-desc">Top-front hardware-accurate vector diagram of the Polycom Trio 8800 Smart Conference Phone featuring its iconic 3-arm Y-shaped star silhouette with faceted matte charcoal-black and dark gunmetal-silver bevels, sculpted perforated acoustic speaker grilles along the three arms and center chevron, 3 illuminated capacitive Mute touch buttons with glowing green LED status bars at the tips of all three arms, a POLYCOM center hub badge, and an integrated 5-inch (720x1280) high-resolution color capacitive touchscreen on the bottom-center arm displaying the Polycom Trio UI (New Call, Calendar, Contacts, DND, Content, Bluetooth, active conference controls, participant avatars, and capacitive Back, Home, and Volume +/- touch controls).</desc>
+
+  <defs>
+    <!-- Faceted Matte Charcoal & Dark Gunmetal Chassis Gradients -->
+    <linearGradient id="trioBodyDarkGrad" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#323741"/>
+      <stop offset="38%" stop-color="#23272f"/>
+      <stop offset="72%" stop-color="#191c22"/>
+      <stop offset="100%" stop-color="#111318"/>
+    </linearGradient>
+
+    <linearGradient id="trioLeftFacetGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2e333d"/>
+      <stop offset="100%" stop-color="#23272f"/>
+    </linearGradient>
+
+    <linearGradient id="trioRightFacetGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#282d36"/>
+      <stop offset="100%" stop-color="#1e2229"/>
+    </linearGradient>
+
+    <linearGradient id="trioGunmetalRimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#646d7c"/>
+      <stop offset="48%" stop-color="#3d434f"/>
+      <stop offset="100%" stop-color="#22262e"/>
+    </linearGradient>
+
+    <linearGradient id="trioMuteCornerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f4652"/>
+      <stop offset="100%" stop-color="#262b33"/>
+    </linearGradient>
+
+    <!-- Sculpted Acoustic Fabric / Perforated Mesh Gradients & Patterns -->
+    <linearGradient id="trioGrilleBaseGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a2f37"/>
+      <stop offset="50%" stop-color="#1d2127"/>
+      <stop offset="100%" stop-color="#14171c"/>
+    </linearGradient>
+
+    <pattern id="trioAcousticMesh" width="4.5" height="4.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.3" cy="1.3" r="1.05" fill="#080a0d" opacity="0.9"/>
+      <circle cx="3.55" cy="3.55" r="1.05" fill="#080a0d" opacity="0.9"/>
+      <circle cx="1.3" cy="1.0" r="0.35" fill="#64748b" opacity="0.22"/>
+    </pattern>
+
+    <pattern id="trioUpperAcousticMesh" width="4.5" height="4.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.3" cy="1.3" r="0.9" fill="#12151b"/>
+      <circle cx="3.55" cy="3.55" r="0.9" fill="#12151b"/>
+    </pattern>
+
+    <!-- Glossy Obsidian Black 5" Touchscreen Glass Bezel (Rule 3: Clean & Uniform) -->
+    <linearGradient id="trioGlassBezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14171d"/>
+      <stop offset="50%" stop-color="#0b0d11"/>
+      <stop offset="100%" stop-color="#060709"/>
+    </linearGradient>
+
+    <!-- Polycom Trio 8800 5" (720x1280) Steel-Blue UI Wallpaper -->
+    <linearGradient id="trioLcdWallpaper" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6b85a6"/>
+      <stop offset="38%" stop-color="#4e698a"/>
+      <stop offset="76%" stop-color="#334c69"/>
+      <stop offset="100%" stop-color="#21354b"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & Capacitive Mute LED Glows -->
+    <filter id="trioChassisShadow" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="trioLedGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ===================================================================== -->
+  <!-- POLYCOM TRIO 8800 ICONIC 3-ARM Y-SHAPED STAR CONFERENCE CHASSIS       -->
+  <!-- ===================================================================== -->
+  <g filter="url(#trioChassisShadow)">
+
+    <!-- 1. OUTER 3-ARM Y-STAR FACETED SILHOUETTE (Center Hub at 460, 292) -->
+    <!--
+      Upper-Left Arm extends at 210° (up-left) to flat-cut tip (120,192)..(198,56)
+      Upper-Right Arm extends at 330° (up-right) to flat-cut tip (722,56)..(800,192)
+      Bottom-Center Arm extends vertically down (90°) to flat-cut tip (352,792)..(568,792)
+    -->
+    <path d="M 460 156
+             L 718 54
+             Q 726 50 731 59
+             L 802 182
+             Q 806 189 799 195
+             L 572 362
+             L 568 782
+             Q 568 792 558 792
+             L 362 792
+             Q 352 792 352 782
+             L 348 362
+             L 121 195
+             Q 114 189 118 182
+             L 189 59
+             Q 194 50 202 54
+             L 460 156
+             Z"
+          fill="url(#trioBodyDarkGrad)" stroke="url(#trioGunmetalRimGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- =================================================================== -->
+    <!-- 2. THREE FACETED ARM PLANES & ACOUSTIC PERFORATED SPEAKER GRILLES   -->
+    <!-- =================================================================== -->
+
+    <!-- UPPER-LEFT ARM FACETS & SCULPTED SPEAKER GRILLE -->
+    <g id="upper-left-arm">
+      <!-- Upper-Outer Sculpted Matte Facet Plane (Above Ridge) -->
+      <polygon points="460,156 460,292 154,122 196,54" fill="url(#trioLeftFacetGrad)"/>
+      <polygon points="460,156 460,292 154,122 196,54" fill="url(#trioUpperAcousticMesh)"/>
+      <!-- Lower-Inner Acoustic Speaker Grille Plane (Below Ridge) -->
+      <polygon points="460,292 348,362 118,186 154,122" fill="url(#trioGrilleBaseGrad)"/>
+      <polygon points="460,292 348,362 118,186 154,122" fill="url(#trioAcousticMesh)"/>
+      <!-- Subtle Outer Edge Bevel Strip -->
+      <polygon points="460,156 460,168 200,64 196,54" fill="#3f4654" opacity="0.5"/>
+
+      <!-- Upper-Left Arm Tip Triangular Capacitive Mute Touch Key + Glowing Green LED Bar -->
+      <g id="touch-mute-left" cursor="pointer">
+        <polygon points="154,122 167,224 118,186" fill="url(#trioMuteCornerGrad)" stroke="#475569" stroke-width="1.1" stroke-linejoin="round"/>
+        <!-- Glowing Green LED Status Bar Parallel to Outer Arm Tip Edge -->
+        <line x1="120" y1="184" x2="152" y2="126" stroke="#22c55e" stroke-width="4.5" stroke-linecap="round" filter="url(#trioLedGlow)"/>
+        <!-- Glowing Green Microphone-Mute Icon on Corner Touch Pad -->
+        <g transform="translate(148, 178) rotate(-60)" stroke="#22c55e" stroke-width="1.5" fill="none" stroke-linecap="round" filter="url(#trioLedGlow)">
+          <rect x="-2.2" y="-6.5" width="4.4" height="7.5" rx="2.2"/>
+          <path d="M -5 -1 A 5 5 0 0 0 5 -1 M 0 4 V 6.8 M -3.2 6.8 H 3.2"/>
+          <line x1="-6" y1="5" x2="6" y2="-5"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- UPPER-RIGHT ARM FACETS & SCULPTED SPEAKER GRILLE -->
+    <g id="upper-right-arm">
+      <!-- Upper-Outer Sculpted Matte Facet Plane (Above Ridge) -->
+      <polygon points="460,156 460,292 766,122 724,54" fill="url(#trioRightFacetGrad)"/>
+      <polygon points="460,156 460,292 766,122 724,54" fill="url(#trioUpperAcousticMesh)"/>
+      <!-- Lower-Inner Acoustic Speaker Grille Plane (Below Ridge) -->
+      <polygon points="460,292 572,362 802,186 766,122" fill="url(#trioGrilleBaseGrad)"/>
+      <polygon points="460,292 572,362 802,186 766,122" fill="url(#trioAcousticMesh)"/>
+      <!-- Subtle Outer Edge Bevel Strip -->
+      <polygon points="460,156 460,168 720,64 724,54" fill="#3f4654" opacity="0.42"/>
+
+      <!-- Upper-Right Arm Tip Triangular Capacitive Mute Touch Key + Glowing Green LED Bar -->
+      <g id="touch-mute-right" cursor="pointer">
+        <polygon points="766,122 753,224 802,186" fill="url(#trioMuteCornerGrad)" stroke="#475569" stroke-width="1.1" stroke-linejoin="round"/>
+        <!-- Glowing Green LED Status Bar Parallel to Outer Arm Tip Edge -->
+        <line x1="800" y1="184" x2="768" y2="126" stroke="#22c55e" stroke-width="4.5" stroke-linecap="round" filter="url(#trioLedGlow)"/>
+        <!-- Glowing Green Microphone-Mute Icon on Corner Touch Pad -->
+        <g transform="translate(772, 178) rotate(60)" stroke="#22c55e" stroke-width="1.5" fill="none" stroke-linecap="round" filter="url(#trioLedGlow)">
+          <rect x="-2.2" y="-6.5" width="4.4" height="7.5" rx="2.2"/>
+          <path d="M -5 -1 A 5 5 0 0 0 5 -1 M 0 4 V 6.8 M -3.2 6.8 H 3.2"/>
+          <line x1="-6" y1="5" x2="6" y2="-5"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- 3. CENTER HUB 3-WAY RIDGES, CHEVRON SPEAKER GRILLE & POLYCOM BADGE  -->
+    <!-- =================================================================== -->
+    <g id="center-hub-and-chevron">
+      <!-- Chevron Perforated Acoustic Speaker Grille Immediately Above 5" Screen -->
+      <!-- (Matches polycom-trio-8800_ref.png triangle between (460,292) and screen top (354..566, 362)) -->
+      <polygon points="460,292 566,362 354,362" fill="url(#trioGrilleBaseGrad)" stroke="#2e3440" stroke-width="1"/>
+      <polygon points="460,292 566,362 354,362" fill="url(#trioAcousticMesh)"/>
+
+      <!-- Crisp 3-Way Stealth Ridge Lines Meeting at Center Peak (460, 292) -->
+      <!-- Top Central Ridge -->
+      <line x1="460" y1="156" x2="460" y2="292" stroke="#525b6c" stroke-width="1.8"/>
+      <!-- Upper-Left Arm Spine Ridge -->
+      <line x1="460" y1="292" x2="154" y2="122" stroke="#525b6c" stroke-width="1.6"/>
+      <!-- Upper-Right Arm Spine Ridge -->
+      <line x1="460" y1="292" x2="766" y2="122" stroke="#525b6c" stroke-width="1.6"/>
+      <!-- Bottom Chevron Left & Right Ridges -->
+      <line x1="460" y1="292" x2="354" y2="362" stroke="#647084" stroke-width="1.8"/>
+      <line x1="460" y1="292" x2="566" y2="362" stroke="#647084" stroke-width="1.8"/>
+
+      <!-- Metallic Center Hub Badge Above Peak -->
+      <g id="center-hub-badge" transform="translate(460, 250)">
+        <rect x="-42" y="-10" width="84" height="18" rx="4" fill="#1e222a" fill-opacity="0.88" stroke="#475060" stroke-width="0.9"/>
+        <text x="0" y="2.5" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="800" text-anchor="middle" letter-spacing="2.2">POLYCOM</text>
+      </g>
+    </g>
+
+    <!-- =================================================================== -->
+    <!-- 4. BOTTOM-CENTER ARM:                                               -->
+    <!--    5-INCH (720x1280) HIGH-RES COLOR CAPACITIVE TOUCHSCREEN,         -->
+    <!--    LOWER ACOUSTIC SPEAKER GRILLE, & CORNER TOUCH-MUTE BUTTON        -->
+    <!-- =================================================================== -->
+    <g id="bottom-display-arm">
+      <!-- Outer Dark Gunmetal Left & Right Bevel Rails of Bottom Arm (x=348..572, y=362..792) -->
+      <polygon points="348,362 356,362 356,786 348,782" fill="#2c313b"/>
+      <polygon points="572,362 564,362 564,786 572,782" fill="#1b1e25"/>
+
+      <!-- Glossy Black Edge-to-Edge Touchscreen Glass Panel (x=356..564, y=362..706, 208x344) -->
+      <rect x="356" y="362" width="208" height="344" rx="2" fill="url(#trioGlassBezelGrad)" stroke="#383f4d" stroke-width="1.4"/>
+
+      <!-- LEFT GLASS BEZEL: Subtle NFC ("N") Badge at (375, 514) (Matches Reference Photo) -->
+      <g id="nfc-badge" transform="translate(375, 514)" opacity="0.45">
+        <rect x="-8" y="-8" width="16" height="16" rx="2.5" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+        <path d="M -4 4.5 V -4.5 L 4 4.5 V -4.5" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- RIGHT GLASS BEZEL: Capacitive Volume Up (+) and Volume Down (-) Controls -->
+      <!-- (Matches polycom-trio-8800_ref.png where + and - are on the right glass bezel!) -->
+      <g id="capacitive-volume-controls" transform="translate(545, 0)">
+        <!-- Volume Up (+) at y=492 -->
+        <g id="btn-vol-up" transform="translate(0, 492)" cursor="pointer">
+          <line x1="-6.5" y1="0" x2="6.5" y2="0" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
+          <line x1="0" y1="-6.5" x2="0" y2="6.5" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+        <!-- Volume Down (-) at y=544 -->
+        <g id="btn-vol-down" transform="translate(0, 544)" cursor="pointer">
+          <line x1="-6.5" y1="0" x2="6.5" y2="0" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- ACTIVE 5-INCH (720x1280) COLOR CAPACITIVE TOUCHSCREEN UI          -->
+      <!-- (x=394..526, y=378..658, 132x280)                                 -->
+      <!-- ================================================================= -->
+      <g id="lcd-screen" transform="translate(394, 378)">
+        <!-- LCD Wallpaper Canvas -->
+        <rect x="0" y="0" width="132" height="280" fill="url(#trioLcdWallpaper)"/>
+
+        <!-- Top Status Bar (Hamburger Menu Icon on Left, Line 8800 on Right) -->
+        <g id="lcd-status-bar" transform="translate(0, 0)">
+          <line x1="6" y1="7" x2="14" y2="7" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round"/>
+          <line x1="6" y1="10" x2="14" y2="10" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round"/>
+          <line x1="6" y1="13" x2="14" y2="13" stroke="#e2e8f0" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="101" cy="10" r="2.2" fill="#4ade80"/>
+          <text x="126" y="12.5" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="6.5" font-weight="600" text-anchor="end">Ext. 8800</text>
+        </g>
+
+        <!-- Clock & Date Header (Matches polycom-trio-8800_ref.png "9:00 AM") -->
+        <text x="66" y="38" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="400" text-anchor="middle" letter-spacing="0.4">9:00 AM</text>
+        <text x="66" y="48.5" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="6.4" font-weight="500" text-anchor="middle">Wednesday, October 23</text>
+
+        <!-- Active Conference / Upcoming Meeting Control Banner (y=56..86) -->
+        <g id="conference-control-bar" transform="translate(6, 56)">
+          <rect x="0" y="0" width="120" height="28" rx="4" fill="#0f172a" fill-opacity="0.38" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.7"/>
+          <circle cx="8" cy="9" r="2.5" fill="#4ade80"/>
+          <text x="14" y="11.5" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="6.5" font-weight="700">Boardroom Sync (4)</text>
+          <text x="114" y="11.5" fill="#38bdf8" font-family="Inter, system-ui, sans-serif" font-size="6" font-weight="700" text-anchor="end">12:04</text>
+          <!-- Mini Active Conference Soft Controls: Hold, Add, Mute, End -->
+          <g transform="translate(8, 15.5)" font-family="Inter, system-ui, sans-serif" font-size="5.3" font-weight="700" fill="#f8fafc" text-anchor="middle">
+            <rect x="0" y="0" width="23" height="9" rx="2" fill="#0284c7" fill-opacity="0.75"/>
+            <text x="11.5" y="6.3">Hold</text>
+            <rect x="27" y="0" width="25" height="9" rx="2" fill="#0d9488" fill-opacity="0.75"/>
+            <text x="39.5" y="6.3">+ Add</text>
+            <rect x="56" y="0" width="23" height="9" rx="2" fill="#475569" fill-opacity="0.8"/>
+            <text x="67.5" y="6.3">Split</text>
+            <rect x="83" y="0" width="21" height="9" rx="2" fill="#dc2626" fill-opacity="0.9"/>
+            <text x="93.5" y="6.3">End</text>
+          </g>
+        </g>
+
+        <!-- =============================================================== -->
+        <!-- 6 ROUND POLYCOM TRIO APP LAUNCHER ICONS (y=94..194)             -->
+        <!-- Row 1: Place A Call (New Call), Calendar (Meetings), Contacts   -->
+        <!-- Row 2: DND, Content, Bluetooth                                  -->
+        <!-- =============================================================== -->
+        <g id="trio-app-grid" font-family="Inter, system-ui, sans-serif" font-size="6.1" font-weight="500" fill="#f1f5f9" text-anchor="middle">
+
+          <!-- 1. Place A Call / New Call (Green Circle + Handset Receiver + Outgoing Arrow - Rule 5) -->
+          <g id="app-new-call" transform="translate(24, 108)" cursor="pointer">
+            <circle cx="0" cy="0" r="14" fill="#22c55e"/>
+            <!-- Crisp White Handset Receiver (Curved Handle + 2 Ear/Mouth Cups) -->
+            <g transform="translate(-1.5, 1.5) rotate(-42)">
+              <path d="M -5.5 -1 C -3 -4.5, 3 -4.5, 5.5 -1" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round"/>
+              <rect x="-7" y="-1.5" width="3.2" height="3.5" rx="0.9" fill="#ffffff"/>
+              <rect x="3.8" y="-1.5" width="3.2" height="3.5" rx="0.9" fill="#ffffff"/>
+            </g>
+            <!-- Outgoing Call Arrow (↗) -->
+            <path d="M 2.5 -2.5 L 7 -7 M 3.5 -7 H 7 V -3.5" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="0" y="22">New Call</text>
+          </g>
+
+          <!-- 2. Calendar / Meetings (Teal Circle + Calendar Page "10" Icon) -->
+          <g id="app-calendar" transform="translate(66, 108)" cursor="pointer">
+            <circle cx="0" cy="0" r="14" fill="#0f766e"/>
+            <rect x="-6.5" y="-6" width="13" height="12" rx="1.5" fill="#ffffff"/>
+            <rect x="-6.5" y="-6" width="13" height="3.5" rx="1" fill="#0f766e" stroke="#ffffff" stroke-width="0.8"/>
+            <text x="0" y="4" fill="#0f766e" font-size="6.8" font-weight="800">10</text>
+            <text x="0" y="22">Calendar</text>
+          </g>
+
+          <!-- 3. Contacts (Purple Circle + Address Book Card Icon) -->
+          <g id="app-contacts" transform="translate(108, 108)" cursor="pointer">
+            <circle cx="0" cy="0" r="14" fill="#7e22ce"/>
+            <rect x="-6" y="-6" width="12" height="12" rx="1.5" fill="#ffffff"/>
+            <circle cx="-0.5" cy="-1.5" r="2" fill="#7e22ce"/>
+            <path d="M -4 4 C -4 1.5, 3 1.5, 3 4" fill="#7e22ce"/>
+            <line x1="4.5" y1="-3.5" x2="6.5" y2="-3.5" stroke="#7e22ce" stroke-width="1"/>
+            <line x1="4.5" y1="0" x2="6.5" y2="0" stroke="#7e22ce" stroke-width="1"/>
+            <line x1="4.5" y1="3.5" x2="6.5" y2="3.5" stroke="#7e22ce" stroke-width="1"/>
+            <text x="0" y="22">Contacts</text>
+          </g>
+
+          <!-- 4. DND / Do Not Disturb (Red/Magenta Circle + DND Minus Sign) -->
+          <g id="app-dnd" transform="translate(24, 156)" cursor="pointer">
+            <circle cx="0" cy="0" r="14" fill="#be185d"/>
+            <circle cx="0" cy="0" r="6.5" fill="none" stroke="#ffffff" stroke-width="1.5"/>
+            <line x1="-3.8" y1="0" x2="3.8" y2="0" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
+            <text x="0" y="22">DND</text>
+          </g>
+
+          <!-- 5. Content / Screen Share (Blue Circle + Display Cast Icon) -->
+          <g id="app-content" transform="translate(66, 156)" cursor="pointer">
+            <circle cx="0" cy="0" r="14" fill="#0369a1"/>
+            <rect x="-6.5" y="-5" width="13" height="9" rx="1.2" fill="none" stroke="#ffffff" stroke-width="1.4"/>
+            <path d="M -2.5 6 H 2.5 M 0 4 V 6" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round"/>
+            <text x="0" y="22">Content</text>
+          </g>
+
+          <!-- 6. Bluetooth (Cyan Circle + Bluetooth Rune Icon) -->
+          <g id="app-bluetooth" transform="translate(108, 156)" cursor="pointer">
+            <circle cx="0" cy="0" r="14" fill="#0284c7"/>
+            <polyline points="-3.5,-3.5 3.5,3.5 0,7 0,-7 3.5,-3.5 -3.5,3.5" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="0" y="22">Bluetooth</text>
+          </g>
+        </g>
+
+        <!-- Page Indicator Dots (y=194) -->
+        <circle cx="63" cy="194" r="1.4" fill="#ffffff"/>
+        <circle cx="69" cy="194" r="1.4" fill="#ffffff" fill-opacity="0.4"/>
+
+        <!-- =============================================================== -->
+        <!-- SPEED DIAL / ACTIVE CONFERENCE PARTICIPANTS DOCK (y=204..254)   -->
+        <!-- (Matches polycom-trio-8800_ref.png bottom 3 contact circles)    -->
+        <!-- =============================================================== -->
+        <rect x="0" y="204" width="132" height="50" fill="#cbd5e1" fill-opacity="0.22"/>
+        <g id="participants-strip" transform="translate(0, 208)" font-family="Inter, system-ui, sans-serif" font-size="5.5" font-weight="500" fill="#f8fafc" text-anchor="middle">
+          <!-- Contact 1: Jennifer Lee -->
+          <g transform="translate(26, 0)" cursor="pointer">
+            <circle cx="0" cy="14" r="11" fill="#0284c7" stroke="#e2e8f0" stroke-width="1"/>
+            <circle cx="0" cy="11.5" r="3.8" fill="#fde68a"/>
+            <path d="M -6.5 21 C -6.5 16.5, 6.5 16.5, 6.5 21" fill="#38bdf8"/>
+            <circle cx="8" cy="21" r="3.2" fill="#22c55e" stroke="#0f172a" stroke-width="0.6"/>
+            <text x="0" y="34">Jennifer Lee</text>
+          </g>
+
+          <!-- Contact 2: Eric Shoemaker -->
+          <g transform="translate(66, 0)" cursor="pointer">
+            <circle cx="0" cy="14" r="11" fill="#334155" stroke="#e2e8f0" stroke-width="1"/>
+            <circle cx="0" cy="11.5" r="3.8" fill="#fed7aa"/>
+            <path d="M -6.5 21 C -6.5 16.5, 6.5 16.5, 6.5 21" fill="#94a3b8"/>
+            <circle cx="8" cy="21" r="3.2" fill="#22c55e" stroke="#0f172a" stroke-width="0.6"/>
+            <text x="0" y="34">Eric Shoemaker</text>
+          </g>
+
+          <!-- Contact 3: Jaime Wolf -->
+          <g transform="translate(106, 0)" cursor="pointer">
+            <circle cx="0" cy="14" r="11" fill="#0f766e" stroke="#e2e8f0" stroke-width="1"/>
+            <circle cx="0" cy="11.5" r="3.8" fill="#fde68a"/>
+            <path d="M -6.5 21 C -6.5 16.5, 6.5 16.5, 6.5 21" fill="#2dd4bf"/>
+            <circle cx="8" cy="21" r="3.2" fill="#22c55e" stroke="#0f172a" stroke-width="0.6"/>
+            <text x="0" y="34">Jaime Wolf</text>
+          </g>
+        </g>
+
+        <!-- =============================================================== -->
+        <!-- CAPACITIVE BACK (←) & HOME (⌂) NAVIGATION BAR (y=254..280)      -->
+        <!-- =============================================================== -->
+        <rect x="0" y="254" width="132" height="26" fill="#070a0f" fill-opacity="0.88"/>
+        <g id="capacitive-nav-bar" transform="translate(0, 267)" stroke="#cbd5e1" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <!-- Back Button (←) -->
+          <g id="btn-back" transform="translate(22, 0)" cursor="pointer">
+            <line x1="-5" y1="0" x2="5" y2="0"/>
+            <polyline points="-1.5,-3.5 -5,0 -1.5,3.5"/>
+          </g>
+          <!-- Home Button (⌂ Pentagon House Icon) -->
+          <g id="btn-home" transform="translate(66, 0)" cursor="pointer">
+            <polygon points="0,-5 -5.5,-0.5 -4,-0.5 -4,4.5 4,4.5 4,-0.5 5.5,-0.5"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- POLYCOM LOGO ON LOWER BLACK GLASS BEZEL (Centered at 460, 684)    -->
+      <!-- (Matches polycom-trio-8800_ref.png red circular triskelion + text)-->
+      <!-- ================================================================= -->
+      <g id="bezel-polycom-logo" transform="translate(460, 684)">
+        <!-- Red Polycom Circular Triple-Ring Swirl Emblem -->
+        <g transform="translate(-26, 0)">
+          <circle cx="0" cy="0" r="7.5" fill="none" stroke="#ef4444" stroke-width="1.8" stroke-dasharray="11 4"/>
+          <circle cx="0" cy="0" r="4.2" fill="#dc2626"/>
+          <circle cx="-1" cy="-1" r="1.6" fill="#080a0e"/>
+        </g>
+        <!-- Crisp White "Polycom" Wordmark -->
+        <text x="6" y="4" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle" letter-spacing="0.3">Polycom</text>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- LOWER ACOUSTIC SPEAKER GRILLE & RIGHT-CORNER CAPACITIVE MUTE KEY  -->
+      <!-- (x=356..564, y=706..790)                                          -->
+      <!-- ================================================================= -->
+      <g id="bottom-speaker-and-mute">
+        <!-- Lower Perforated Acoustic Speaker Grille Band -->
+        <rect x="356" y="706" width="208" height="80" rx="2" fill="url(#trioGrilleBaseGrad)" stroke="#2b303c" stroke-width="1"/>
+        <rect x="356" y="706" width="208" height="80" rx="2" fill="url(#trioAcousticMesh)"/>
+
+        <!-- Angled Right-Corner Capacitive Touch-Mute Button (Matches polycom-trio-8800_ref.png!) -->
+        <g id="touch-mute-bottom" cursor="pointer">
+          <polygon points="564,724 564,786 502,786" fill="url(#trioMuteCornerGrad)" stroke="#475569" stroke-width="1"/>
+          <!-- Glowing Green LED Status Bar Along Bottom-Right Tip Edge -->
+          <rect x="502" y="785" width="62" height="5" rx="2" fill="#22c55e" filter="url(#trioLedGlow)"/>
+          <!-- Glowing Green Microphone-with-Slash Icon on Corner Touch Pad -->
+          <g transform="translate(544, 764)" stroke="#22c55e" stroke-width="1.5" fill="none" stroke-linecap="round" filter="url(#trioLedGlow)">
+            <rect x="-2.2" y="-6.5" width="4.4" height="7.5" rx="2.2"/>
+            <path d="M -5 -1 A 5 5 0 0 0 5 -1 M 0 4 V 6.8 M -3.2 6.8 H 3.2"/>
+            <line x1="-6" y1="5" x2="6" y2="-5"/>
+          </g>
+        </g>
+      </g>
+
+    </g>
+
+  </g>
+</svg>

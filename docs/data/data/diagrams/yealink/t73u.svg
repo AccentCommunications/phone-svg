@@ -1,0 +1,679 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="t73u-title t73u-desc">
+  <title id="t73u-title">Yealink SIP-T73U 2.8-Inch Color Screen USB Business Phone</title>
+  <desc id="t73u-desc">Front-view hardware-accurate vector diagram of the Yealink SIP-T73U USB Business Phone featuring a stepped upper contour, sculpted matte-black on-hook HD handset, raised glossy-black 2.8-inch (320x240) color display module with 8 physical dual-color LED line keys (4 left, 4 right) aligned 1:1 with the 8 color VPK rows, 4 pill softkeys, brushed silver bottom chin bar with 4 status/touch icons (Voicemail, green Headset, red Mute, Page), left-mounted circular 5-way navigation ring with X cancel button and horizontal volume rocker, center 12 dark rounded-pill numeric keypad buttons, and right vertical column of 4 pill function keys (Hold, Transfer handset-to-handset, Redial, Speakerphone).</desc>
+
+  <defs>
+    <!-- Matte Obsidian Dark Charcoal Chassis Gradients (Yealink T7 Series) -->
+    <linearGradient id="t73ChassisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c3036"/>
+      <stop offset="50%" stop-color="#22252a"/>
+      <stop offset="92%" stop-color="#191b1f"/>
+      <stop offset="100%" stop-color="#0f1114"/>
+    </linearGradient>
+
+    <linearGradient id="t73CradleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#292d33"/>
+      <stop offset="85%" stop-color="#1b1e23"/>
+      <stop offset="100%" stop-color="#111317"/>
+    </linearGradient>
+
+    <!-- Clean Uniform Glossy Black Display Bezel (Rule 3: No Glare Polygon) -->
+    <linearGradient id="t73BezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111317"/>
+      <stop offset="100%" stop-color="#07080a"/>
+    </linearGradient>
+
+    <!-- Brushed Silver-Gray Bottom Chin Bar of Display Module -->
+    <linearGradient id="t73ChinSilverGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b929c"/>
+      <stop offset="20%" stop-color="#a6aeb9"/>
+      <stop offset="50%" stop-color="#b4bcc7"/>
+      <stop offset="80%" stop-color="#a3abb6"/>
+      <stop offset="100%" stop-color="#858c96"/>
+    </linearGradient>
+
+    <linearGradient id="t73ChinVertSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="25%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="80%" stop-color="#000000" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <!-- Smooth Contoured Handset Back Gradients (Rule 2: No Cord, No Circles) -->
+    <linearGradient id="t73HandsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#17191d"/>
+      <stop offset="14%" stop-color="#31353d"/>
+      <stop offset="32%" stop-color="#282c33"/>
+      <stop offset="50%" stop-color="#23262c"/>
+      <stop offset="68%" stop-color="#282c33"/>
+      <stop offset="86%" stop-color="#31353d"/>
+      <stop offset="100%" stop-color="#17191d"/>
+    </linearGradient>
+
+    <linearGradient id="t73HandsetSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="8%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="92%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.48"/>
+    </linearGradient>
+
+    <!-- Dark Rounded-Pill Keycap Gradients (Rule 4: Clean Vertical Linear) -->
+    <linearGradient id="t73PillKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a3f47"/>
+      <stop offset="48%" stop-color="#2b2f36"/>
+      <stop offset="100%" stop-color="#1c1f24"/>
+    </linearGradient>
+
+    <linearGradient id="t73LineKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#434952"/>
+      <stop offset="100%" stop-color="#25292f"/>
+    </linearGradient>
+
+    <linearGradient id="t73NavRingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383d45"/>
+      <stop offset="50%" stop-color="#282c32"/>
+      <stop offset="100%" stop-color="#1a1d22"/>
+    </linearGradient>
+
+    <linearGradient id="t73OkButtonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#606773"/>
+      <stop offset="50%" stop-color="#494f59"/>
+      <stop offset="100%" stop-color="#32373f"/>
+    </linearGradient>
+
+    <!-- Yealink T73U 2.8" Color LCD Mountain Sunset/Alpine Wallpaper -->
+    <linearGradient id="t73LcdWallpaper" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5d7fa3"/>
+      <stop offset="45%" stop-color="#8aa8c7"/>
+      <stop offset="72%" stop-color="#cbd8e6"/>
+      <stop offset="100%" stop-color="#2c4869"/>
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="chassisShadow" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#000000" flood-opacity="0.56"/>
+    </filter>
+
+    <filter id="handsetShadow" x="-15%" y="-5%" width="135%" height="112%">
+      <feDropShadow dx="5" dy="9" stdDeviation="7.5" flood-color="#000000" flood-opacity="0.68"/>
+    </filter>
+
+    <filter id="displayModuleShadow" x="-6%" y="-5%" width="112%" height="114%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.58"/>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- YEALINK SIP-T73U HARDWARE CHASSIS (True Stepped Silhouette, Rule 1)     -->
+  <!-- ======================================================================= -->
+  <g id="phone-chassis" filter="url(#chassisShadow)">
+
+    <!-- 1. LOWER RIGHT MAIN DECK (Steps down at y=366 between cradle & screen) -->
+    <path d="M 310 366
+             L 814 366
+             Q 838 366 840 390
+             L 848 738
+             Q 849 768 818 768
+             L 310 768
+             Z"
+          fill="url(#t73ChassisGrad)" stroke="#383d45" stroke-width="1.5"/>
+
+    <!-- 2. LEFT HANDSET CRADLE SECTION (Rises to y=208 on left, step tab on right) -->
+    <path d="M 114 208
+             L 304 208
+             Q 320 208 320 224
+             L 320 768
+             L 106 768
+             Q 76 768 78 738
+             L 92 232
+             Q 94 208 114 208
+             Z"
+          fill="url(#t73CradleGrad)" stroke="#383d45" stroke-width="1.5"/>
+
+    <!-- Bottom Rounded Lip Shadow / Base Contour of T73 Chassis -->
+    <path d="M 82 752
+             L 844 752
+             Q 844 768 818 768
+             L 106 768
+             Q 80 768 82 752 Z"
+          fill="#0c0e11" opacity="0.85"/>
+    <line x1="84" y1="751" x2="842" y2="751" stroke="#333840" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- Vertical Cradle Seam & Subtle Bevel (at x=320) -->
+    <line x1="320" y1="366" x2="320" y2="752" stroke="#121418" stroke-width="2.5"/>
+    <line x1="322" y1="367" x2="322" y2="752" stroke="#383e47" stroke-width="1" stroke-opacity="0.55"/>
+
+    <!-- Recessed Handset Cradle Well -->
+    <rect x="102" y="216" width="204" height="516" rx="18" fill="#13161a" stroke="#252930" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- 3. ON-HOOK SCULPTED HD HANDSET (Rule 2: Smooth Back, No Cord/Circles) -->
+    <!-- ===================================================================== -->
+    <g id="handset" filter="url(#handsetShadow)">
+      <path d="M 204 72
+               C 262 72, 294 84, 294 122
+               C 294 190, 286 294, 286 406
+               C 286 518, 292 618, 292 684
+               C 292 718, 262 728, 204 728
+               C 146 728, 116 718, 116 684
+               C 116 618, 122 518, 122 406
+               C 122 294, 114 190, 114 122
+               C 114 84, 146 72, 204 72 Z"
+            fill="url(#t73HandsetGrad)" stroke="#3e444e" stroke-width="1.5"/>
+
+      <path d="M 204 72
+               C 262 72, 294 84, 294 122
+               C 294 190, 286 294, 286 406
+               C 286 518, 292 618, 292 684
+               C 292 718, 262 728, 204 728
+               C 146 728, 116 718, 116 684
+               C 116 618, 122 518, 122 406
+               C 122 294, 114 190, 114 122
+               C 114 84, 146 72, 204 72 Z"
+            fill="url(#t73HandsetSheen)"/>
+
+      <!-- Subtle Longitudinal Specular Chamfer Ridges Along Handset Back -->
+      <path d="M 140 100 C 146 212, 149 320, 149 406 C 149 500, 145 604, 138 702"
+            fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M 268 100 C 262 212, 259 320, 259 406 C 259 500, 263 604, 270 702"
+            fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2.2" stroke-linecap="round"/>
+
+      <!-- Subtle Dark Gray Printed "HD" + Starburst Emblem on Lower Handset Back -->
+      <g transform="translate(202, 588)" opacity="0.52">
+        <text x="-3" y="4" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="middle" letter-spacing="0.8">HD</text>
+        <g transform="translate(12, -7)" fill="#94a3b8">
+          <circle cx="0" cy="0" r="0.8"/>
+          <circle cx="2.5" cy="-1.5" r="0.85"/>
+          <circle cx="3.2" cy="1" r="0.85"/>
+          <circle cx="1.5" cy="3.2" r="0.8"/>
+          <circle cx="-1.5" cy="-2.5" r="0.8"/>
+          <circle cx="5" cy="-3" r="0.7"/>
+          <circle cx="6" cy="-0.5" r="0.7"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 4. RAISED UPPER 2.8" COLOR DISPLAY MODULE (Yealink T73U)              -->
+    <!--    - Clean Glossy-Black Upper Bezel + Brushed Silver Bottom Chin Bar  -->
+    <!--    - 8 Physical Dual-Color LED Line Keys (4 Left, 4 Right)            -->
+    <!--    - 4 Pill Softkeys Below LCD Screen                                 -->
+    <!--    - 4 Status/Touch Icons on Silver Chin Bar                          -->
+    <!-- ===================================================================== -->
+    <g id="display-module" filter="url(#displayModuleShadow)">
+      <!-- Main Display Module Housing (x=358..786, y=110..394, width=428, height=284) -->
+      <rect x="358" y="110" width="428" height="284" rx="20" fill="url(#t73BezelGrad)" stroke="#2c313a" stroke-width="1.6"/>
+
+      <!-- Top-Right Red Power/MWI LED Bar -->
+      <rect x="728" y="109" width="26" height="6" rx="2.5" fill="#ef4444" opacity="0.35"/>
+      <rect id="power-led" x="731" y="110" width="20" height="4" rx="1.8" fill="#ef4444"/>
+      <rect x="734" y="110.8" width="14" height="1.5" rx="0.7" fill="#fca5a5" opacity="0.85"/>
+
+      <!-- Centered "Yealink" Silver Wordmark -->
+      <text x="572" y="142" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="800" font-style="italic" text-anchor="middle" letter-spacing="0.5">Yealink</text>
+
+      <!-- ================================================================= -->
+      <!-- LEFT 4 PHYSICAL LINE KEYS (1..4) ALIGNED AT EXACT VERTICAL CENTER -->
+      <!-- OF EACH 2.8" LCD VPK ROW (Global y = 188, 219, 250, 281)          -->
+      <!-- ================================================================= -->
+      <g id="left-physical-keys">
+        <!-- Key 1 (y=180..196, center=188.0) -->
+        <g id="physical-key-1" data-key-index="1" cursor="pointer">
+          <rect x="386" y="180" width="44" height="16" rx="8" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.3"/>
+          <rect x="417" y="185" width="9" height="6" rx="2.5" fill="#22c55e" opacity="0.35"/>
+          <rect x="418.5" y="186" width="6.5" height="4" rx="1.8" fill="#22c55e"/>
+        </g>
+
+        <!-- Key 2 (y=211..227, center=219.0) -->
+        <g id="physical-key-2" data-key-index="2" cursor="pointer">
+          <rect x="386" y="211" width="44" height="16" rx="8" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.3"/>
+          <rect x="417" y="216" width="9" height="6" rx="2.5" fill="#22c55e" opacity="0.35"/>
+          <rect x="418.5" y="217" width="6.5" height="4" rx="1.8" fill="#22c55e"/>
+        </g>
+
+        <!-- Key 3 (y=242..258, center=250.0) -->
+        <g id="physical-key-3" data-key-index="3" cursor="pointer">
+          <rect x="386" y="242" width="44" height="16" rx="8" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.3"/>
+          <rect x="417" y="247" width="9" height="6" rx="2.5" fill="#64748b" opacity="0.4"/>
+        </g>
+
+        <!-- Key 4 (y=273..289, center=281.0) -->
+        <g id="physical-key-4" data-key-index="4" cursor="pointer">
+          <rect x="386" y="273" width="44" height="16" rx="8" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.3"/>
+          <rect x="417" y="278" width="9" height="6" rx="2.5" fill="#64748b" opacity="0.4"/>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- CENTER 2.8" COLOR GRAPHICAL LCD (320x240 4:3 aspect ratio)        -->
+      <!-- (x=456..688, y=156..316, width=232, height=160)                   -->
+      <!-- ================================================================= -->
+      <g id="lcd-screen" transform="translate(456, 156)">
+        <!-- Recessed LCD Frame -->
+        <rect x="-2" y="-2" width="236" height="164" rx="2.5" fill="#040507" stroke="#222730" stroke-width="1.1"/>
+        <!-- Yealink T73U Mountain/Lake Color Wallpaper -->
+        <rect x="0" y="0" width="232" height="160" fill="url(#t73LcdWallpaper)"/>
+
+        <!-- Subtle Warm Sunset Mountain Peak & Dark Pine Foreground in Center Gap -->
+        <polygon points="68,96 118,56 164,96" fill="#d97706" opacity="0.55"/>
+        <polygon points="92,96 136,64 178,96" fill="#92400e" opacity="0.6"/>
+        <polygon points="0,126 56,96 116,112 176,92 232,114 232,138 0,138" fill="#172a45" opacity="0.72"/>
+
+        <!-- Top Status Bar (y_local = 0..18) matching yealink-t73u_ref.png -->
+        <rect x="0" y="0" width="232" height="18" fill="#3b5978" fill-opacity="0.75"/>
+        <line x1="0" y1="18" x2="232" y2="18" stroke="#cbd5e1" stroke-opacity="0.35" stroke-width="0.6"/>
+
+        <!-- Green Phone Account Badge + "103" -->
+        <circle cx="9" cy="9" r="5" fill="#22c55e"/>
+        <path d="M 6.5 8.7 C 7.2 6.5, 10.8 6.5, 11.5 8.7" fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round"/>
+        <rect x="5.8" y="8.3" width="1.8" height="1.8" rx="0.4" fill="#ffffff"/>
+        <rect x="10.4" y="8.3" width="1.8" height="1.8" rx="0.4" fill="#ffffff"/>
+        <text x="17" y="12.2" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="8.2" font-weight="700">103</text>
+
+        <!-- Top-Right Status Icons: Red DND Badge, USB Icon -->
+        <circle cx="204" cy="9" r="4.5" fill="#ef4444"/>
+        <line x1="201.5" y1="9" x2="206.5" y2="9" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+        <!-- USB Trident Icon -->
+        <g transform="translate(220, 9)" stroke="#f8fafc" stroke-width="1.1" fill="none" stroke-linecap="round">
+          <line x1="-4" y1="0" x2="4" y2="0"/>
+          <path d="M -1.5 0 L 0 -3 L 2.5 -3"/>
+          <path d="M 0 0 L 1.5 3 L 3 3"/>
+          <circle cx="-4" cy="0" r="1" fill="#f8fafc" stroke="none"/>
+        </g>
+
+        <!-- Center Digital Clock & Date in Wallpaper Gap ("20 / 36 / Wed, Jun 26") -->
+        <text x="116" y="47" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="middle">20</text>
+        <text x="116" y="66" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600" text-anchor="middle">36</text>
+        <text x="116" y="78" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="6.2" font-weight="600" text-anchor="middle">Wed, Jun 26</text>
+
+        <!-- =============================================================== -->
+        <!-- 4 LEFT COLOR VPK ROWS (Centers at y_local = 32, 63, 94, 125)    -->
+        <!-- Global y = 156 + y_local = 188, 219, 250, 281                   -->
+        <!-- =============================================================== -->
+        <g id="lcd-vpk-left" font-family="Inter, system-ui, sans-serif" font-size="8.2" font-weight="600" fill="#f8fafc">
+          <!-- VPK 1 (y_local = 20..44, center = 32.0) - Amanda -->
+          <g id="lcd-vpk-1" transform="translate(0, 20)">
+            <rect x="0" y="0" width="84" height="24" fill="#1e293b" fill-opacity="0.76" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.6"/>
+            <circle cx="10.5" cy="12" r="5" fill="#22c55e"/>
+            <path d="M 8 11.7 C 8.7 9.5, 12.3 9.5, 13 11.7" fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round"/>
+            <rect x="7.3" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <rect x="11.9" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <text x="20" y="15">Amanda</text>
+          </g>
+
+          <!-- VPK 2 (y_local = 51..75, center = 63.0) - Bob -->
+          <g id="lcd-vpk-2" transform="translate(0, 51)">
+            <rect x="0" y="0" width="84" height="24" fill="#1e293b" fill-opacity="0.76" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.6"/>
+            <circle cx="10.5" cy="12" r="5" fill="#22c55e"/>
+            <path d="M 8 11.7 C 8.7 9.5, 12.3 9.5, 13 11.7" fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round"/>
+            <rect x="7.3" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <rect x="11.9" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <text x="20" y="15">Bob</text>
+          </g>
+
+          <!-- VPK 3 (y_local = 82..106, center = 94.0) - Harber -->
+          <g id="lcd-vpk-3" transform="translate(0, 82)">
+            <rect x="0" y="0" width="84" height="24" fill="#1e293b" fill-opacity="0.76" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.6"/>
+            <circle cx="10.5" cy="9.5" r="2.4" fill="#22c55e"/>
+            <path d="M 6.5 16 C 6.5 13.2, 14.5 13.2, 14.5 16" fill="#22c55e"/>
+            <text x="20" y="15">Harber</text>
+          </g>
+
+          <!-- VPK 4 (y_local = 113..137, center = 125.0) - Alice -->
+          <g id="lcd-vpk-4" transform="translate(0, 113)">
+            <rect x="0" y="0" width="84" height="24" fill="#1e293b" fill-opacity="0.76" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.6"/>
+            <circle cx="10.5" cy="9.5" r="2.4" fill="#22c55e"/>
+            <path d="M 6.5 16 C 6.5 13.2, 14.5 13.2, 14.5 16" fill="#22c55e"/>
+            <text x="20" y="15">Alice</text>
+          </g>
+        </g>
+
+        <!-- =============================================================== -->
+        <!-- 4 RIGHT COLOR VPK ROWS (Centers at y_local = 32, 63, 94, 125)   -->
+        <!-- Global y = 156 + y_local = 188, 219, 250, 281                   -->
+        <!-- =============================================================== -->
+        <g id="lcd-vpk-right" transform="translate(148, 0)" font-family="Inter, system-ui, sans-serif" font-size="8.2" font-weight="600" fill="#f8fafc">
+          <!-- VPK 5 (y_local = 20..44, center = 32.0) - Frank -->
+          <g id="lcd-vpk-5" transform="translate(0, 20)">
+            <rect x="0" y="0" width="84" height="24" fill="#1e293b" fill-opacity="0.76" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.6"/>
+            <circle cx="10.5" cy="9.5" r="2.4" fill="#ef4444"/>
+            <path d="M 6.5 16 C 6.5 13.2, 14.5 13.2, 14.5 16" fill="#ef4444"/>
+            <text x="20" y="15">Frank</text>
+          </g>
+
+          <!-- VPK 6 (y_local = 51..75, center = 63.0) - Gary -->
+          <g id="lcd-vpk-6" transform="translate(0, 51)">
+            <rect x="0" y="0" width="84" height="24" fill="#1e293b" fill-opacity="0.76" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.6"/>
+            <circle cx="10.5" cy="12" r="5" fill="#22c55e"/>
+            <path d="M 8 11.7 C 8.7 9.5, 12.3 9.5, 13 11.7" fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round"/>
+            <rect x="7.3" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <rect x="11.9" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <text x="20" y="15">Gary</text>
+          </g>
+
+          <!-- VPK 7 (y_local = 82..106, center = 94.0) - Helen -->
+          <g id="lcd-vpk-7" transform="translate(0, 82)">
+            <rect x="0" y="0" width="84" height="24" fill="#1e293b" fill-opacity="0.76" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.6"/>
+            <circle cx="10.5" cy="12" r="5" fill="#22c55e"/>
+            <path d="M 8 11.7 C 8.7 9.5, 12.3 9.5, 13 11.7" fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round"/>
+            <rect x="7.3" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <rect x="11.9" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <text x="20" y="15">Helen</text>
+          </g>
+
+          <!-- VPK 8 (y_local = 113..137, center = 125.0) - Jenry -->
+          <g id="lcd-vpk-8" transform="translate(0, 113)">
+            <rect x="0" y="0" width="84" height="24" fill="#1e293b" fill-opacity="0.76" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="0.6"/>
+            <circle cx="10.5" cy="12" r="5" fill="#22c55e"/>
+            <path d="M 8 11.7 C 8.7 9.5, 12.3 9.5, 13 11.7" fill="none" stroke="#ffffff" stroke-width="1.15" stroke-linecap="round"/>
+            <rect x="7.3" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <rect x="11.9" y="11.3" width="1.8" height="1.9" rx="0.4" fill="#ffffff"/>
+            <text x="20" y="15">Jenry</text>
+          </g>
+        </g>
+
+        <!-- Bottom Softkey Bar on LCD (y_local = 139..160) -->
+        <rect x="0" y="139" width="232" height="21" fill="#17253b" fill-opacity="0.88"/>
+        <line x1="0" y1="139" x2="232" y2="139" stroke="#93c5fd" stroke-opacity="0.4" stroke-width="0.7"/>
+        <g font-family="Inter, system-ui, sans-serif" font-size="8.2" font-weight="600" fill="#f8fafc" text-anchor="middle">
+          <text x="29" y="153">History</text>
+          <text x="87" y="153">Directory</text>
+          <text x="145" y="153">DND</text>
+          <text x="203" y="153">Menu</text>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- RIGHT 4 PHYSICAL LINE KEYS (5..8) ALIGNED AT EXACT VERTICAL       -->
+      <!-- CENTER OF EACH 2.8" LCD VPK ROW (Global y = 188, 219, 250, 281)   -->
+      <!-- ================================================================= -->
+      <g id="right-physical-keys">
+        <!-- Key 5 (y=180..196, center=188.0) - Red LED -->
+        <g id="physical-key-5" data-key-index="5" cursor="pointer">
+          <rect x="714" y="180" width="44" height="16" rx="8" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.3"/>
+          <rect x="718" y="185" width="9" height="6" rx="2.5" fill="#ef4444" opacity="0.35"/>
+          <rect x="719.2" y="186" width="6.5" height="4" rx="1.8" fill="#ef4444"/>
+        </g>
+
+        <!-- Key 6 (y=211..227, center=219.0) - Green LED -->
+        <g id="physical-key-6" data-key-index="6" cursor="pointer">
+          <rect x="714" y="211" width="44" height="16" rx="8" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.3"/>
+          <rect x="718" y="216" width="9" height="6" rx="2.5" fill="#22c55e" opacity="0.35"/>
+          <rect x="719.2" y="217" width="6.5" height="4" rx="1.8" fill="#22c55e"/>
+        </g>
+
+        <!-- Key 7 (y=242..258, center=250.0) -->
+        <g id="physical-key-7" data-key-index="7" cursor="pointer">
+          <rect x="714" y="242" width="44" height="16" rx="8" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.3"/>
+          <rect x="718" y="247" width="9" height="6" rx="2.5" fill="#64748b" opacity="0.4"/>
+        </g>
+
+        <!-- Key 8 (y=273..289, center=281.0) -->
+        <g id="physical-key-8" data-key-index="8" cursor="pointer">
+          <rect x="714" y="273" width="44" height="16" rx="8" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.3"/>
+          <rect x="718" y="278" width="9" height="6" rx="2.5" fill="#64748b" opacity="0.4"/>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 4 PILL SOFTKEYS BELOW LCD SCREEN (Inside Black Bezel)             -->
+      <!-- ================================================================= -->
+      <g id="softkeys-row" transform="translate(453, 330)">
+        <rect id="softkey-1" x="0"   y="0" width="46" height="14" rx="7" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.2" cursor="pointer"/>
+        <rect id="softkey-2" x="64"  y="0" width="46" height="14" rx="7" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.2" cursor="pointer"/>
+        <rect id="softkey-3" x="128" y="0" width="46" height="14" rx="7" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.2" cursor="pointer"/>
+        <rect id="softkey-4" x="192" y="0" width="46" height="14" rx="7" fill="url(#t73LineKeyGrad)" stroke="#050608" stroke-width="1.2" cursor="pointer"/>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- BRUSHED SILVER-GRAY BOTTOM CHIN BAR WITH 4 STATUS/TOUCH ICONS     -->
+      <!-- (Voicemail, Green Illuminated Headset, Red Illuminated Mute, Page)-->
+      <!-- ================================================================= -->
+      <path d="M 358.8 356
+               L 785.2 356
+               L 785.2 375
+               Q 785.2 393.5 766.5 393.5
+               L 377.5 393.5
+               Q 358.8 393.5 358.8 375
+               Z"
+            fill="url(#t73ChinSilverGrad)"/>
+      <path d="M 358.8 356
+               L 785.2 356
+               L 785.2 375
+               Q 785.2 393.5 766.5 393.5
+               L 377.5 393.5
+               Q 358.8 393.5 358.8 375
+               Z"
+            fill="url(#t73ChinVertSheen)" stroke="#68707a" stroke-width="0.9"/>
+      <line x1="358.8" y1="356" x2="785.2" y2="356" stroke="#080a0d" stroke-width="1.5"/>
+
+      <!-- 4 Chin Bar Status/Function Icons (Voicemail, Headset, Mute, Page) -->
+      <g id="chin-status-icons" transform="translate(0, 375)">
+        <!-- 1. Voicemail / Message Envelope Icon (x=444) -->
+        <g id="fn-message" transform="translate(444, 0)" cursor="pointer">
+          <rect x="-8.5" y="-5.5" width="17" height="11" rx="1.6" fill="none" stroke="#374151" stroke-width="1.5"/>
+          <path d="M -8 4.8 L -2.5 0 M 8 4.8 L 2.5 0" fill="none" stroke="#374151" stroke-width="1.2"/>
+          <path d="M -8.2 -5 L 0 1.5 L 8.2 -5" fill="none" stroke="#374151" stroke-width="1.45" stroke-linejoin="round"/>
+        </g>
+
+        <!-- 2. Green Illuminated Headset Icon (x=529) -->
+        <g id="fn-headset" transform="translate(529, 0)" cursor="pointer">
+          <path d="M -6 2 V -1.5 A 6 6 0 0 1 6 -1.5 V 2" fill="none" stroke="#16a34a" stroke-width="1.8" stroke-linecap="round"/>
+          <rect x="-7.8" y="0" width="2.8" height="5" rx="1.2" fill="#16a34a"/>
+          <rect x="5" y="0" width="2.8" height="5" rx="1.2" fill="#16a34a"/>
+          <path d="M 6 4.5 Q 6 7.5 1 7.5" fill="none" stroke="#16a34a" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+
+        <!-- 3. Red Illuminated Mute Microphone Icon (x=615) -->
+        <g id="fn-mute" transform="translate(615, 0)" cursor="pointer">
+          <rect x="-2.4" y="-6.5" width="4.8" height="8" rx="2.4" fill="#dc2626"/>
+          <path d="M -5.2 -1 A 5.2 5.2 0 0 0 5.2 -1 M 0 4.2 V 6.8 M -3.5 6.8 H 3.5" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="-6" y1="5.5" x2="6" y2="-5.5" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+
+        <!-- 4. Page / Dual-Window Multi-Page Key Icon (x=700) -->
+        <g id="fn-page" transform="translate(700, 0)" cursor="pointer">
+          <rect x="-7.5" y="-5.5" width="12" height="8.5" rx="1.4" fill="none" stroke="#374151" stroke-width="1.4"/>
+          <path d="M -3.5 3 V 5.2 H 7.5 V -2.5 H 4.5" fill="none" stroke="#374151" stroke-width="1.4" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. LOWER DECK LEFT: 5-WAY CIRCULAR NAVIGATION RING + ROUND X CANCEL   -->
+    <!--    KEY + HORIZONTAL VOLUME ROCKER (True to T73U Reference Photo!)     -->
+    <!-- ===================================================================== -->
+    <g id="left-navigation-and-volume">
+
+      <!-- 5-Way Navigation Cluster Centered at (414, 534) -->
+      <g id="nav-cluster" transform="translate(414, 534)">
+        <!-- Recessed Outer Bezel Well -->
+        <circle cx="0" cy="0" r="46" fill="#101216" stroke="#343942" stroke-width="1.3"/>
+        <circle cx="0" cy="0" r="43" fill="url(#t73NavRingGrad)" stroke="#090b0d" stroke-width="1.2"/>
+
+        <!-- 4 Slender Crescent Directional Arrow Keys (r_outer=42, r_inner=22, Rule 4) -->
+        <path id="nav-up" d="M -26.5 -32.6 A 42 42 0 0 1 26.5 -32.6 L 13.9 -17.1 A 22 22 0 0 0 -13.9 -17.1 Z"
+              fill="url(#t73NavRingGrad)" stroke="#14171c" stroke-width="1" stroke-linejoin="round" cursor="pointer"/>
+        <path id="nav-down" d="M 26.5 32.6 A 42 42 0 0 1 -26.5 32.6 L -13.9 17.1 A 22 22 0 0 0 13.9 17.1 Z"
+              fill="url(#t73NavRingGrad)" stroke="#14171c" stroke-width="1" stroke-linejoin="round" cursor="pointer"/>
+        <path id="nav-left" d="M -32.6 26.5 A 42 42 0 0 1 -32.6 -26.5 L -17.1 -13.9 A 22 22 0 0 0 -17.1 13.9 Z"
+              fill="url(#t73NavRingGrad)" stroke="#14171c" stroke-width="1" stroke-linejoin="round" cursor="pointer"/>
+        <path id="nav-right" d="M 32.6 -26.5 A 42 42 0 0 1 32.6 26.5 L 17.1 13.9 A 22 22 0 0 0 17.1 -13.9 Z"
+              fill="url(#t73NavRingGrad)" stroke="#14171c" stroke-width="1" stroke-linejoin="round" cursor="pointer"/>
+
+        <!-- Crisp Directional Chevrons (<, >, ^, v) -->
+        <path d="M -4 -30 L 0 -34.5 L 4 -30" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M -4 30 L 0 34.5 L 4 30" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M -30 -4 L -34.5 0 L -30 4" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 30 -4 L 34.5 0 L 30 4" fill="none" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- Center Recessed Channel & Metallic Gray Round OK Button -->
+        <circle cx="0" cy="0" r="19.5" fill="#101216" stroke="#2d323a" stroke-width="1"/>
+        <circle id="nav-ok" cx="0" cy="0" r="17.5" fill="url(#t73OkButtonGrad)" stroke="#68707d" stroke-width="0.9" cursor="pointer"/>
+        <text x="0" y="3.5" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" letter-spacing="0.3">OK</text>
+      </g>
+
+      <!-- Round Cancel "X" Button Below Nav Ring at (414, 616) -->
+      <g id="btn-cancel" transform="translate(414, 616)" cursor="pointer">
+        <circle cx="0" cy="0" r="14.5" fill="#101216"/>
+        <circle cx="0" cy="0" r="13" fill="url(#t73PillKeyGrad)" stroke="#434954" stroke-width="0.9"/>
+        <text x="0" y="3.5" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="9.2" font-weight="700" text-anchor="middle">X</text>
+      </g>
+
+      <!-- Horizontal Pill Volume Rocker (- [signal bars] +) at (360, 662) -->
+      <g id="volume-bar" transform="translate(360, 662)" cursor="pointer">
+        <rect x="-2" y="-2" width="112" height="30" rx="15" fill="#0e1014"/>
+        <rect x="0" y="0" width="108" height="26" rx="13" fill="url(#t73PillKeyGrad)" stroke="#454b56" stroke-width="0.9"/>
+        <!-- Minus (-) -->
+        <line x1="15" y1="13" x2="23" y2="13" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
+        <!-- Ascending Volume Step Bars Icon in Center -->
+        <g transform="translate(45, 7)" fill="#cbd5e1">
+          <rect x="0" y="8" width="2.2" height="4" rx="0.6"/>
+          <rect x="4" y="6" width="2.2" height="6" rx="0.6"/>
+          <rect x="8" y="4" width="2.2" height="8" rx="0.6"/>
+          <rect x="12" y="2" width="2.2" height="10" rx="0.6"/>
+          <rect x="16" y="0" width="2.2" height="12" rx="0.6"/>
+        </g>
+        <!-- Plus (+) -->
+        <line x1="85" y1="13" x2="93" y2="13" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="89" y1="9" x2="89" y2="17" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. LOWER DECK CENTER: 12 DARK ROUNDED-PILL NUMERIC KEYPAD BUTTONS     -->
+    <!--    (Rule 4: Clean Vertical Linear Gradient + Tactile Nib on Key 5)    -->
+    <!-- ===================================================================== -->
+    <g id="numeric-dialpad" transform="translate(492, 476)" font-family="Inter, system-ui, sans-serif">
+      <!-- Row 1: 1, 2 ABC, 3 DEF -->
+      <g id="key-1" transform="translate(0, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="19" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">1</text>
+      </g>
+      <g id="key-2" transform="translate(74, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="17" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">2</text>
+        <text x="36" y="21.5" fill="#cbd5e1" font-size="6.8" font-weight="700" text-anchor="middle" letter-spacing="0.2">ABC</text>
+      </g>
+      <g id="key-3" transform="translate(148, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="17" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">3</text>
+        <text x="36" y="21.5" fill="#cbd5e1" font-size="6.8" font-weight="700" text-anchor="middle" letter-spacing="0.2">DEF</text>
+      </g>
+
+      <!-- Row 2: 4 GHI, 5 JKL (with tactile nib), 6 MNO -->
+      <g id="key-4" transform="translate(0, 61)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="17" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">4</text>
+        <text x="36" y="21.5" fill="#cbd5e1" font-size="6.8" font-weight="700" text-anchor="middle" letter-spacing="0.2">GHI</text>
+      </g>
+      <g id="key-5" transform="translate(74, 61)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="17" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">5</text>
+        <text x="36" y="21.5" fill="#cbd5e1" font-size="6.8" font-weight="700" text-anchor="middle" letter-spacing="0.2">JKL</text>
+        <!-- Tactile Nib on Key 5 (Rule 4) -->
+        <circle cx="28" cy="27.5" r="1.4" fill="#94a3b8" stroke="#1e293b" stroke-width="0.6"/>
+      </g>
+      <g id="key-6" transform="translate(148, 61)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="17" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">6</text>
+        <text x="36" y="21.5" fill="#cbd5e1" font-size="6.8" font-weight="700" text-anchor="middle" letter-spacing="0.1">MNO</text>
+      </g>
+
+      <!-- Row 3: 7 PQRS, 8 TUV, 9 WXYZ -->
+      <g id="key-7" transform="translate(0, 122)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="15" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">7</text>
+        <text x="36" y="21.5" fill="#cbd5e1" font-size="6.4" font-weight="700" text-anchor="middle" letter-spacing="0.1">PQRS</text>
+      </g>
+      <g id="key-8" transform="translate(74, 122)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="17" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">8</text>
+        <text x="36" y="21.5" fill="#cbd5e1" font-size="6.8" font-weight="700" text-anchor="middle" letter-spacing="0.2">TUV</text>
+      </g>
+      <g id="key-9" transform="translate(148, 122)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="15" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">9</text>
+        <text x="36" y="21.5" fill="#cbd5e1" font-size="6.2" font-weight="700" text-anchor="middle" letter-spacing="0.1">WXYZ</text>
+      </g>
+
+      <!-- Row 4: *. , 0 + , # SEND -->
+      <g id="key-star" transform="translate(0, 183)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="20" y="26" fill="#f1f5f9" font-size="22" font-weight="600" text-anchor="middle">*</text>
+        <circle cx="34" cy="20.5" r="1.3" fill="#cbd5e1"/>
+      </g>
+      <g id="key-0" transform="translate(74, 183)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="18" y="22" fill="#f1f5f9" font-size="17.5" font-weight="600" text-anchor="middle">0</text>
+        <text x="35" y="21" fill="#cbd5e1" font-size="10" font-weight="700" text-anchor="middle">+</text>
+      </g>
+      <g id="key-pound" transform="translate(148, 183)" cursor="pointer">
+        <rect x="-2" y="-2" width="60" height="36" rx="17" fill="#0d0f13"/>
+        <rect x="0" y="0" width="56" height="32" rx="15.5" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <text x="16" y="22" fill="#f1f5f9" font-size="16.5" font-weight="600" text-anchor="middle">#</text>
+        <text x="36.5" y="21.5" fill="#cbd5e1" font-size="5.8" font-weight="700" text-anchor="middle" letter-spacing="0.1">SEND</text>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 7. LOWER DECK FAR RIGHT: 4 VERTICAL PILL FUNCTION KEYS                -->
+    <!--    (1: HOLD, 2: TRANSFER handset->handset, 3: REDIAL, 4: SPEAKER)     -->
+    <!-- ===================================================================== -->
+    <g id="right-function-keys" transform="translate(748, 502)">
+
+      <!-- 1. HOLD KEY (Pause Bars Icon) -->
+      <g id="fn-hold" transform="translate(0, 0)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="15" fill="#0d0f13"/>
+        <rect x="0" y="0" width="48" height="26" rx="13" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <rect x="19.5" y="8" width="2.8" height="10" rx="1" fill="#e2e8f0"/>
+        <rect x="25.7" y="8" width="2.8" height="10" rx="1" fill="#e2e8f0"/>
+      </g>
+
+      <!-- 2. TRANSFER KEY (Rule 5: Two Recognizable Mini Handsets + Right Arrow) -->
+      <g id="fn-transfer" transform="translate(0, 53)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="15" fill="#0d0f13"/>
+        <rect x="0" y="0" width="48" height="26" rx="13" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <!-- Left Mini Handset Receiver -->
+        <path d="M 11.5 15.5 C 11.5 10.5, 18.5 10.5, 18.5 15.5" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="10.2" y="14.5" width="2.5" height="2.6" rx="0.6" fill="#f8fafc"/>
+        <rect x="17.3" y="14.5" width="2.5" height="2.6" rx="0.6" fill="#f8fafc"/>
+        <!-- Center Right Arrow (->) -->
+        <line x1="21" y1="13" x2="26.5" y2="13" stroke="#f8fafc" stroke-width="1.35" stroke-linecap="round"/>
+        <polyline points="24.5,10.8 27,13 24.5,15.2" fill="none" stroke="#f8fafc" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Right Mini Handset Receiver -->
+        <path d="M 29.5 15.5 C 29.5 10.5, 36.5 10.5, 36.5 15.5" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+        <rect x="28.2" y="14.5" width="2.5" height="2.6" rx="0.6" fill="#f8fafc"/>
+        <rect x="35.3" y="14.5" width="2.5" height="2.6" rx="0.6" fill="#f8fafc"/>
+      </g>
+
+      <!-- 3. REDIAL KEY (Circular Reload Arrow Icon) -->
+      <g id="fn-redial" transform="translate(0, 106)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="15" fill="#0d0f13"/>
+        <rect x="0" y="0" width="48" height="26" rx="13" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <path d="M 18.5 13 A 5.5 5.5 0 1 1 24 18.5" fill="none" stroke="#f8fafc" stroke-width="1.55" stroke-linecap="round"/>
+        <polygon points="16.5,11 21,11.5 18.2,15" fill="#f8fafc"/>
+      </g>
+
+      <!-- 4. SPEAKERPHONE KEY (Aligned Horizontally with Volume Rocker) -->
+      <g id="btn-speaker" transform="translate(0, 159)" cursor="pointer">
+        <rect x="-2" y="-2" width="52" height="30" rx="15" fill="#0d0f13"/>
+        <rect x="0" y="0" width="48" height="26" rx="13" fill="url(#t73PillKeyGrad)" stroke="#484f5b" stroke-width="0.9"/>
+        <polygon points="16.5,10.5 20,10.5 24,7 24,19 20,15.5 16.5,15.5" fill="#f8fafc"/>
+        <path d="M 27 10 C 29 11.8, 29 14.2, 27 16" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M 29.8 7.8 C 32.8 10.8, 32.8 15.2, 29.8 18.2" fill="none" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+</svg>

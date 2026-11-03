@@ -1,0 +1,482 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="cp935w-base-title cp935w-base-desc">
+  <title id="cp935w-base-title">Yealink CP935W-Base Wireless DECT HD Conference Phone &amp; W70B Base Station</title>
+  <desc id="cp935w-base-desc">Side-by-side hardware-accurate vector diagram of the Yealink CP935W-Base Wireless DECT Conference System featuring the 3-arm Y-shaped Yealink CP935W wireless conference phone on the left (wrapped in dark charcoal woven acoustic fabric mesh with circular battery base, 3 arm-tip capacitive touch-mute keys, and 4.0-inch portrait capacitive touchscreen showing wireless status, 23:59 clock, and 4 circular launcher icons) paired with the Yealink W70B DECT IP Base Station on the right (vertical matte slate-grey enclosure on desktop stand with top Paging/Registration key, vertical metallic accent strip, 3 green status LEDs for Registration, Network, and Power, and bottom Yealink wordmark).</desc>
+
+  <defs>
+    <!-- CP935W Dark Gunmetal / Matte Black Perimeter Chassis Gradients -->
+    <linearGradient id="cp935bGunmetalFrame" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#383d47"/>
+      <stop offset="40%" stop-color="#262a32"/>
+      <stop offset="75%" stop-color="#1a1d23"/>
+      <stop offset="100%" stop-color="#101216"/>
+    </linearGradient>
+
+    <linearGradient id="cp935bFlankSkirt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b3038"/>
+      <stop offset="50%" stop-color="#1c2026"/>
+      <stop offset="100%" stop-color="#0f1115"/>
+    </linearGradient>
+
+    <linearGradient id="cp935bBatteryBaseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c424e"/>
+      <stop offset="45%" stop-color="#242830"/>
+      <stop offset="85%" stop-color="#14171d"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+
+    <!-- Dark Charcoal Woven Acoustic Fabric Deck Gradients -->
+    <radialGradient id="cp935bFabricDeck" cx="50%" cy="33%" r="56%">
+      <stop offset="0%" stop-color="#343742"/>
+      <stop offset="40%" stop-color="#252831"/>
+      <stop offset="80%" stop-color="#1a1c23"/>
+      <stop offset="100%" stop-color="#121419"/>
+    </radialGradient>
+
+    <linearGradient id="cp935bLeftFacetShade" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <linearGradient id="cp935bRightFacetShade" x1="100%" y1="0%" x2="0%" y2="80%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <pattern id="cp935bWovenFabric" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="none"/>
+      <circle cx="1.5" cy="1.5" r="0.95" fill="#0c0e12" opacity="0.74"/>
+      <circle cx="4.5" cy="4.5" r="0.95" fill="#0c0e12" opacity="0.74"/>
+      <circle cx="4.5" cy="1.5" r="0.7" fill="#3d4250" opacity="0.34"/>
+      <circle cx="1.5" cy="4.5" r="0.7" fill="#3d4250" opacity="0.34"/>
+      <path d="M 0 3 H 6 M 3 0 V 6" stroke="#111319" stroke-width="0.45" opacity="0.5"/>
+    </pattern>
+
+    <!-- Glossy Black 4.0" Multi-Touch Display Bezel -->
+    <linearGradient id="cp935bGlassBezel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171a21"/>
+      <stop offset="50%" stop-color="#0c0e12"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+
+    <linearGradient id="cp935bLcdBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060c18"/>
+      <stop offset="45%" stop-color="#0b1a35"/>
+      <stop offset="75%" stop-color="#112f5f"/>
+      <stop offset="100%" stop-color="#061022"/>
+    </linearGradient>
+
+    <radialGradient id="cp935bWaveGlow" cx="78%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.52"/>
+      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#060c18" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cp935bMutePadGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#252932"/>
+      <stop offset="75%" stop-color="#171a21"/>
+      <stop offset="100%" stop-color="#0d0f14"/>
+    </radialGradient>
+
+    <!-- W70B Base Station Matte Slate-Charcoal Gradients -->
+    <linearGradient id="w70BaseBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58606c"/>
+      <stop offset="45%" stop-color="#49515b"/>
+      <stop offset="100%" stop-color="#363c45"/>
+    </linearGradient>
+
+    <linearGradient id="w70BaseBevelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#66707d"/>
+      <stop offset="100%" stop-color="#2e333b"/>
+    </linearGradient>
+
+    <linearGradient id="w70BaseStandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2c3138"/>
+      <stop offset="50%" stop-color="#3f4650"/>
+      <stop offset="100%" stop-color="#252930"/>
+    </linearGradient>
+
+    <linearGradient id="w70PagingBtnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5e6774"/>
+      <stop offset="100%" stop-color="#424953"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & LED Glows -->
+    <filter id="cp935bDropShadow" x="-12%" y="-10%" width="124%" height="126%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <filter id="cp935bLedGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- 1. LEFT UNIT: YEALINK CP935W WIRELESS 4" TOUCH HD CONFERENCE PHONE      -->
+  <!--    (Positioned on Left/Center-Left: x=26..584, y=82..746)               -->
+  <!-- ======================================================================= -->
+  <g id="cp935w-conference-phone" transform="translate(-82, 46) scale(0.84)" filter="url(#cp935bDropShadow)">
+
+    <!-- Underneath Circular Rechargeable Battery / Charger Base Hub -->
+    <g id="wireless-battery-base-disc">
+      <ellipse cx="460" cy="366" rx="134" ry="86" fill="#0d0f13" stroke="#334155" stroke-width="1.5"/>
+      <ellipse cx="460" cy="358" rx="130" ry="82" fill="url(#cp935bBatteryBaseGrad)" stroke="#64748b" stroke-width="1.2"/>
+      <path d="M 332 366 A 132 84 0 0 0 588 366" fill="none" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5"/>
+    </g>
+
+    <!-- Left & Right Curved Under-Arch Flanks (Tucked seamlessly under arm inner curves) -->
+    <path d="M 136 202
+             L 142 224
+             C 238 258, 318 314, 362 402
+             L 384 390
+             L 336 244
+             Z"
+          fill="url(#cp935bFlankSkirt)" stroke="#12151a" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <path d="M 784 202
+             L 778 224
+             C 682 258, 602 314, 558 402
+             L 536 390
+             L 584 244
+             Z"
+          fill="url(#cp935bFlankSkirt)" stroke="#12151a" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Main 3-Arm Y-Shaped Star Outer Gunmetal Bezel Frame -->
+    <path d="M 460 156
+             C 490 156, 522 146, 554 128
+             L 688 50
+             Q 704 41, 713 57
+             L 786 184
+             Q 795 200, 778 210
+             L 616 304
+             C 578 326, 558 362, 558 410
+             L 558 766
+             Q 558 790, 534 790
+             L 386 790
+             Q 362 790, 362 766
+             L 362 410
+             C 362 362, 342 326, 304 304
+             L 142 210
+             Q 125 200, 134 184
+             L 207 57
+             Q 216 41, 232 50
+             L 366 128
+             C 398 146, 430 156, 460 156
+             Z"
+          fill="url(#cp935bGunmetalFrame)" stroke="#47505e" stroke-width="2" stroke-linejoin="round"/>
+
+    <!-- Subtle Rim Specular Highlight Around Outer Frame -->
+    <path d="M 460 160
+             C 490 160, 522 150, 555 131
+             L 688 54
+             Q 701 46, 709 60
+             L 781 185
+             Q 789 198, 774 207
+             L 613 301
+             C 574 324, 554 361, 554 410
+             L 554 765
+             Q 554 786, 533 786
+             L 387 786
+             Q 366 786, 366 765
+             L 366 410
+             C 366 361, 346 324, 307 301
+             L 146 207
+             Q 131 198, 139 185
+             L 211 60
+             Q 219 46, 232 54
+             L 365 131
+             C 398 150, 430 160, 460 160
+             Z"
+          fill="none" stroke="#94a3b8" stroke-opacity="0.26" stroke-width="1.2"/>
+
+    <!-- Seamless Woven Acoustic Fabric 3-Arm Star Upper Deck -->
+    <g id="acoustic-fabric-deck">
+      <path d="M 460 164
+               C 490 164, 523 154, 556 135
+               L 687 59
+               Q 699 52, 706 64
+               L 776 185
+               Q 783 197, 770 204
+               L 609 298
+               C 570 321, 550 359, 550 408
+               L 550 436
+               L 370 436
+               L 370 408
+               C 370 359, 350 321, 311 298
+               L 150 204
+               Q 137 197, 144 185
+               L 214 64
+               Q 221 52, 233 59
+               L 364 135
+               C 397 154, 430 164, 460 164
+               Z"
+            fill="url(#cp935bFabricDeck)" stroke="#111318" stroke-width="1.5"/>
+
+      <path d="M 460 164
+               C 490 164, 523 154, 556 135
+               L 687 59
+               Q 699 52, 706 64
+               L 776 185
+               Q 783 197, 770 204
+               L 609 298
+               C 570 321, 550 359, 550 408
+               L 550 436
+               L 370 436
+               L 370 408
+               C 370 359, 350 321, 311 298
+               L 150 204
+               Q 137 197, 144 185
+               L 214 64
+               Q 221 52, 233 59
+               L 364 135
+               C 397 154, 430 164, 460 164
+               Z"
+            fill="url(#cp935bWovenFabric)"/>
+
+      <path d="M 460 274 L 460 164 C 430 164, 397 154, 364 135 L 233 59 Q 221 52, 214 64 L 178 126 L 460 274 Z"
+            fill="url(#cp935bLeftFacetShade)"/>
+      <path d="M 460 274 L 460 164 C 490 164, 523 154, 556 135 L 687 59 Q 699 52, 706 64 L 742 126 L 460 274 Z"
+            fill="url(#cp935bRightFacetShade)"/>
+
+      <line x1="460" y1="274" x2="460" y2="164" stroke="#475060" stroke-width="1.2" stroke-opacity="0.28"/>
+      <line x1="460" y1="274" x2="178" y2="126" stroke="#475060" stroke-width="1.4" stroke-opacity="0.32"/>
+      <line x1="460" y1="274" x2="742" y2="126" stroke="#475060" stroke-width="1.4" stroke-opacity="0.25"/>
+      <line x1="460" y1="274" x2="460" y2="434" stroke="#475060" stroke-width="1.5" stroke-opacity="0.22"/>
+    </g>
+
+    <!-- 3 Arm-Tip Capacitive Touch-Mute Microphone Buttons -->
+    <g id="touch-mute-left" transform="translate(238, 162) rotate(-60)" cursor="pointer">
+      <circle cx="0" cy="0" r="18" fill="url(#cp935bMutePadGrad)" stroke="#383e4c" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="14.5" fill="none" stroke="#64748b" stroke-width="0.9" stroke-opacity="0.55"/>
+      <g stroke="#cbd5e1" stroke-width="1.4" fill="none" stroke-linecap="round">
+        <rect x="-2" y="-6.5" width="4" height="7.5" rx="2"/>
+        <path d="M -4.6 -1 A 4.6 4.6 0 0 0 4.6 -1 M 0 3.6 V 6.5 M -3 6.5 H 3"/>
+        <line x1="-5.5" y1="5" x2="5.5" y2="-5" stroke="#ef4444" stroke-width="1.5"/>
+      </g>
+    </g>
+
+    <g id="touch-mute-right" transform="translate(682, 162) rotate(60)" cursor="pointer">
+      <circle cx="0" cy="0" r="18" fill="url(#cp935bMutePadGrad)" stroke="#383e4c" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="14.5" fill="none" stroke="#64748b" stroke-width="0.9" stroke-opacity="0.55"/>
+      <g stroke="#cbd5e1" stroke-width="1.4" fill="none" stroke-linecap="round">
+        <rect x="-2" y="-6.5" width="4" height="7.5" rx="2"/>
+        <path d="M -4.6 -1 A 4.6 4.6 0 0 0 4.6 -1 M 0 3.6 V 6.5 M -3 6.5 H 3"/>
+        <line x1="-5.5" y1="5" x2="5.5" y2="-5" stroke="#ef4444" stroke-width="1.5"/>
+      </g>
+    </g>
+
+    <g id="touch-mute-center" transform="translate(460, 204)" cursor="pointer">
+      <circle cx="0" cy="0" r="16.5" fill="url(#cp935bMutePadGrad)" stroke="#383e4c" stroke-width="1.1"/>
+      <circle cx="0" cy="0" r="13.2" fill="none" stroke="#64748b" stroke-width="0.8" stroke-opacity="0.5"/>
+      <g stroke="#cbd5e1" stroke-width="1.3" fill="none" stroke-linecap="round">
+        <rect x="-1.9" y="-6" width="3.8" height="7" rx="1.9"/>
+        <path d="M -4.3 -1 A 4.3 4.3 0 0 0 4.3 -1 M 0 3.3 V 6 M -2.8 6 H 2.8"/>
+        <line x1="-5" y1="4.6" x2="5" y2="-4.6" stroke="#ef4444" stroke-width="1.4"/>
+      </g>
+    </g>
+
+    <!-- Bottom-Center Arm: Glossy Black 4.0" (480x800) Touchscreen Module -->
+    <g id="bottom-display-arm">
+      <path d="M 370 434
+               L 550 434
+               L 552 762
+               Q 552 782, 532 782
+               L 388 782
+               Q 368 782, 368 762
+               Z"
+            fill="url(#cp935bGlassBezel)" stroke="#2e3440" stroke-width="1.5"/>
+
+      <line x1="370" y1="434" x2="550" y2="434" stroke="#090b0f" stroke-width="2"/>
+      <text x="460" y="458" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="800" text-anchor="middle" letter-spacing="0.5">Yealink</text>
+
+      <!-- Active 4.0-Inch Portrait Capacitive Touchscreen -->
+      <g id="lcd-screen" transform="translate(386, 470)">
+        <rect x="0" y="0" width="148" height="252" rx="3" fill="url(#cp935bLcdBg)" stroke="#1e293b" stroke-width="1"/>
+        <rect x="0" y="0" width="148" height="252" rx="3" fill="url(#cp935bWaveGlow)"/>
+
+        <g fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1">
+          <path d="M 148 34 C 98 68, 92 142, 148 196"/>
+          <path d="M 148 48 C 106 76, 100 138, 148 182"/>
+          <path d="M 148 62 C 114 86, 110 134, 148 168"/>
+        </g>
+
+        <!-- Top Status Bar (DECT / Wireless Signal + Battery + 23:59) -->
+        <g id="status-bar" transform="translate(7, 5)">
+          <circle cx="4.5" cy="5.5" r="3.2" fill="#22c55e"/>
+          <circle cx="4.5" cy="4.3" r="1.1" fill="#ffffff"/>
+          <path d="M 2.5 7.5 C 2.5 6.1, 6.5 6.1, 6.5 7.5" fill="#ffffff"/>
+          <g transform="translate(15, 7)" stroke="#f8fafc" stroke-width="1.1" fill="none" stroke-linecap="round">
+            <circle cx="0" cy="0.5" r="0.8" fill="#f8fafc" stroke="none"/>
+            <path d="M -2.2 -1.2 A 3 3 0 0 1 2.2 -1.2"/>
+            <path d="M -4 -3 A 5.5 5.5 0 0 1 4 -3"/>
+          </g>
+          <rect x="100" y="2.5" width="10" height="5.5" rx="1" fill="none" stroke="#4ade80" stroke-width="0.9"/>
+          <rect x="110.5" y="4" width="1.2" height="2.5" fill="#4ade80"/>
+          <rect x="101.2" y="3.6" width="7.2" height="3.3" fill="#22c55e"/>
+          <text x="134" y="8" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="6.5" font-weight="600" text-anchor="end">23:59</text>
+        </g>
+
+        <!-- Main Digital Clock & Date Header -->
+        <text x="74" y="50" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="300" text-anchor="middle" letter-spacing="0.8">23:59</text>
+        <text x="74" y="63" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="7.4" font-weight="500" text-anchor="middle">Tuesday, March 3</text>
+
+        <!-- Center Green Battery Charge Badge Below Date -->
+        <g transform="translate(56, 69)">
+          <rect x="0" y="0" width="11" height="5.5" rx="1" fill="#22c55e"/>
+          <rect x="11.5" y="1.5" width="1.2" height="2.5" fill="#22c55e"/>
+          <text x="16" y="5" fill="#86efac" font-family="Inter, system-ui, sans-serif" font-size="6.2" font-weight="600">95%</text>
+        </g>
+
+        <!-- 4 Circular Translucent Launcher Buttons -->
+        <g id="btn-call" transform="translate(42, 114)" cursor="pointer">
+          <circle cx="0" cy="0" r="20" fill="#1e3a5f" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <circle cx="0" cy="0" r="16" fill="#0f2942" fill-opacity="0.5"/>
+          <g transform="rotate(-38)">
+            <path d="M -5.8 1.4 C -4 -3.4, 4 -3.4, 5.8 1.4" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round"/>
+            <rect x="-7.4" y="0.4" width="3.4" height="3.8" rx="1" fill="#34d399"/>
+            <rect x="4" y="0.4" width="3.4" height="3.8" rx="1" fill="#34d399"/>
+          </g>
+          <text x="0" y="30" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7.2" font-weight="600" text-anchor="middle">Call</text>
+        </g>
+
+        <g id="btn-bluetooth" transform="translate(106, 114)" cursor="pointer">
+          <circle cx="0" cy="0" r="20" fill="#1e3a5f" fill-opacity="0.65" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+          <circle cx="0" cy="0" r="16" fill="#0f2942" fill-opacity="0.5"/>
+          <polyline points="-3.6,-4.5 3.6,3.6 0,7.8 0,-7.8 3.6,-3.6 -3.6,4.5" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="0" y="30" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7.2" font-weight="600" text-anchor="middle">Bluetooth</text>
+        </g>
+
+        <g id="btn-history" transform="translate(42, 176)" cursor="pointer">
+          <circle cx="0" cy="0" r="20" fill="#252447" fill-opacity="0.7" stroke="#a78bfa" stroke-opacity="0.35" stroke-width="1"/>
+          <circle cx="0" cy="0" r="16" fill="#181732" fill-opacity="0.55"/>
+          <path d="M -6.5 -2.2 A 6.8 6.8 0 1 1 -4.8 4.8" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round"/>
+          <polyline points="-7.8,-0.4 -6.5,-3.2 -3.6,-1.4" fill="none" stroke="#a78bfa" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <polyline points="0,-3.6 0,0.5 2.8,2" fill="none" stroke="#a78bfa" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="0" y="30" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7.2" font-weight="600" text-anchor="middle">History</text>
+        </g>
+
+        <g id="btn-directory" transform="translate(106, 176)" cursor="pointer">
+          <circle cx="0" cy="0" r="20" fill="#362f28" fill-opacity="0.7" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1"/>
+          <circle cx="0" cy="0" r="16" fill="#241f1a" fill-opacity="0.55"/>
+          <circle cx="0" cy="-2.8" r="3.2" fill="none" stroke="#fbbf24" stroke-width="1.5"/>
+          <path d="M -5.8 6.2 C -5.8 2, 5.8 2, 5.8 6.2" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-linecap="round"/>
+          <text x="0" y="30" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7.2" font-weight="600" text-anchor="middle">Directory</text>
+        </g>
+
+        <!-- Bottom-Left & Bottom-Right Soft Pill Badges Inside Screen -->
+        <g id="screen-bottom-pills" transform="translate(0, 224)" font-family="Inter, system-ui, sans-serif" font-size="6.4" font-weight="600" fill="#cbd5e1">
+          <g transform="translate(12, 0)" cursor="pointer">
+            <rect x="0" y="0" width="34" height="13" rx="6.5" fill="#1e293b" fill-opacity="0.85" stroke="#475569" stroke-width="0.7"/>
+            <circle cx="7.5" cy="6.5" r="2.8" fill="none" stroke="#94a3b8" stroke-width="1"/>
+            <line x1="5.8" y1="6.5" x2="9.2" y2="6.5" stroke="#94a3b8" stroke-width="1"/>
+            <text x="21" y="9" text-anchor="middle">DND</text>
+          </g>
+          <g transform="translate(102, 0)" cursor="pointer">
+            <rect x="0" y="0" width="34" height="13" rx="6.5" fill="#1e293b" fill-opacity="0.85" stroke="#475569" stroke-width="0.7"/>
+            <circle cx="11.5" cy="6.5" r="1.1" fill="#cbd5e1"/>
+            <circle cx="17" cy="6.5" r="1.1" fill="#cbd5e1"/>
+            <circle cx="22.5" cy="6.5" r="1.1" fill="#cbd5e1"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Capacitive Touch Control Bar on Lower Black Glass Chin -->
+      <g id="capacitive-touch-chin" transform="translate(386, 750)">
+        <g id="btn-vol-down" transform="translate(24, 0)" cursor="pointer">
+          <polygon points="-6.5,-2.6 -3.8,-2.6 0,-5.8 0,5.8 -3.8,2.6 -6.5,2.6" fill="#e2e8f0"/>
+          <line x1="2.5" y1="0" x2="7" y2="0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+        <g id="btn-home" transform="translate(74, 0)" cursor="pointer">
+          <circle cx="0" cy="0" r="5.8" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+        </g>
+        <g id="btn-vol-up" transform="translate(124, 0)" cursor="pointer">
+          <polygon points="-7,-2.6 -4.2,-2.6 -0.5,-5.8 -0.5,5.8 -4.2,2.6 -7,2.6" fill="#e2e8f0"/>
+          <line x1="2" y1="0" x2="6.8" y2="0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="4.4" y1="-2.4" x2="4.4" y2="2.4" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 2. RIGHT UNIT: YEALINK W70B DECT IP BASE STATION                        -->
+  <!--    (Positioned on Right: x=618..884, y=184..622)                        -->
+  <!-- ======================================================================= -->
+  <g id="w70b-base-station" transform="translate(254, 70) scale(0.76)" filter="url(#cp935bDropShadow)">
+    <!-- Desktop Stand Foot Base Under W70B -->
+    <path d="M 514 726
+             L 818 726
+             L 826 756
+             Q 828 770 810 770
+             L 522 770
+             Q 504 770 506 756
+             Z"
+          fill="url(#w70BaseStandGrad)" stroke="#1e2228" stroke-width="1.5"/>
+    <rect x="510" y="726" width="312" height="8" rx="3" fill="#23272e"/>
+    <line x1="512" y1="734" x2="820" y2="734" stroke="#525b68" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- W70B Outer Chamfered Enclosure Frame -->
+    <rect x="482" y="158" width="368" height="574" rx="34" fill="url(#w70BaseBevelGrad)" stroke="#2c313a" stroke-width="1.8"/>
+
+    <!-- W70B Main Front Matte Slate Panel -->
+    <rect x="490" y="166" width="352" height="558" rx="28" fill="url(#w70BaseBodyGrad)" stroke="#6c7685" stroke-width="1" stroke-opacity="0.55"/>
+
+    <!-- Subtle Vertical Silver-Grey Accent Seam on Right Edge -->
+    <line x1="782" y1="184" x2="782" y2="704" stroke="#94a3b8" stroke-width="1" stroke-opacity="0.22"/>
+
+    <!-- Top-Center Circular Paging / Registration Button with Wireless Signal Icon -->
+    <g id="w70b-paging-button" transform="translate(666, 272)" cursor="pointer">
+      <circle cx="0" cy="0" r="37" fill="#323740" stroke="#646e7d" stroke-width="1"/>
+      <circle cx="0" cy="0" r="34.5" fill="url(#w70PagingBtnGrad)" stroke="#2a2f37" stroke-width="1.4"/>
+      <circle cx="0" cy="11" r="3.4" fill="#f1f5f9"/>
+      <path d="M -8 4 A 11.5 11.5 0 0 1 8 4" fill="none" stroke="#f1f5f9" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M -14 -2 A 19.5 19.5 0 0 1 14 -2" fill="none" stroke="#f1f5f9" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M -20 -8 A 27.5 27.5 0 0 1 20 -8" fill="none" stroke="#f1f5f9" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+
+    <!-- Right-Edge 3 Vertically Stacked Status LEDs + Silk-Screened White Icons -->
+    <g id="w70b-status-leds" transform="translate(792, 396)">
+      <!-- 1. Top Indicator: Handset Registration / Radio LED -->
+      <g id="led-registration" transform="translate(0, 0)">
+        <rect x="0" y="0" width="9" height="17" rx="1.6" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+        <line x1="2" y1="-2.5" x2="2" y2="0" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        <rect x="2" y="2.5" width="5" height="4" rx="0.5" fill="#e2e8f0"/>
+        <line x1="2" y1="9.5" x2="7" y2="9.5" stroke="#e2e8f0" stroke-width="1.2"/>
+        <line x1="2" y1="12" x2="7" y2="12" stroke="#e2e8f0" stroke-width="1.2"/>
+        <line x1="2" y1="14.5" x2="7" y2="14.5" stroke="#e2e8f0" stroke-width="1.2"/>
+        <circle cx="24" cy="8.5" r="5" fill="#14532d"/>
+        <circle cx="24" cy="8.5" r="4" fill="#22c55e" filter="url(#cp935bLedGlow)"/>
+        <circle cx="22.8" cy="7.3" r="1.2" fill="#bbf7d0"/>
+      </g>
+
+      <!-- 2. Middle Indicator: Network / LAN Status LED -->
+      <g id="led-network" transform="translate(0, 32)">
+        <rect x="2.5" y="0" width="4" height="3.5" rx="0.6" fill="#e2e8f0"/>
+        <line x1="4.5" y1="3.5" x2="4.5" y2="8.5" stroke="#e2e8f0" stroke-width="1.4"/>
+        <line x1="-1.5" y1="8.5" x2="10.5" y2="8.5" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+        <line x1="0" y1="8.5" x2="0" y2="12" stroke="#e2e8f0" stroke-width="1.4"/>
+        <line x1="9" y1="8.5" x2="9" y2="12" stroke="#e2e8f0" stroke-width="1.4"/>
+        <rect x="-2" y="12" width="4" height="3.5" rx="0.6" fill="#e2e8f0"/>
+        <rect x="7" y="12" width="4" height="3.5" rx="0.6" fill="#e2e8f0"/>
+        <circle cx="24" cy="8.5" r="5" fill="#14532d"/>
+        <circle cx="24" cy="8.5" r="4" fill="#22c55e" filter="url(#cp935bLedGlow)"/>
+        <circle cx="22.8" cy="7.3" r="1.2" fill="#bbf7d0"/>
+      </g>
+
+      <!-- 3. Bottom Indicator: Power Status LED -->
+      <g id="led-power" transform="translate(0, 64)">
+        <path d="M 1.5 4 A 5.5 5.5 0 1 0 7.5 4" fill="none" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="4.5" y1="0.5" x2="4.5" y2="7.5" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="24" cy="8" r="5" fill="#14532d"/>
+        <circle cx="24" cy="8" r="4" fill="#22c55e" filter="url(#cp935bLedGlow)"/>
+        <circle cx="22.8" cy="6.8" r="1.2" fill="#bbf7d0"/>
+      </g>
+    </g>
+
+    <!-- Bottom-Center Yealink Metallic White Wordmark on W70B Base -->
+    <text x="666" y="672" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="27" font-weight="800" text-anchor="middle" letter-spacing="0.5">Yealink</text>
+  </g>
+</svg>

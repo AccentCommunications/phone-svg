@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CiscoIPPhoneDirectory>
+  <Title>Phoenix Directory</Title>
+  <Prompt>Select a contact</Prompt>
+{% for c in contacts %}
+  <DirectoryEntry>
+    <Name>{{ c.name }}</Name>
+    <Telephone>{{ c.number }}</Telephone>
+  </DirectoryEntry>
+{% endfor %}
+</CiscoIPPhoneDirectory>

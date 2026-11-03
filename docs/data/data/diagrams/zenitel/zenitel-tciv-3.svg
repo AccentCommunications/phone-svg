@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="id-zenitel-tciv-3-title id-zenitel-tciv-3-desc" data-model-id="zenitel-tciv-3" data-device-type="INTERCOM" data-programmable-keys="1" data-max-lines="1">
+  <title id="id-zenitel-tciv-3-title">Zenitel TCIV-3</title>
+  <desc id="id-zenitel-tciv-3-desc">Clean-room intercom plate. 1 lines · 1 keys · no LCD. Stepped bezel, call-button hotspots, no handset.</desc>
+  <defs>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a4148"/>
+      <stop offset="100%" stop-color="#262c32"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d5dbe1"/>
+      <stop offset="100%" stop-color="#3a4148"/>
+    </linearGradient>
+    <linearGradient id="keyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a656e"/>
+      <stop offset="100%" stop-color="#343c44"/>
+    </linearGradient>
+    <linearGradient id="handsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c0e12"/>
+      <stop offset="18%" stop-color="#3a404a"/>
+      <stop offset="50%" stop-color="#22262c"/>
+      <stop offset="82%" stop-color="#3a404a"/>
+      <stop offset="100%" stop-color="#0c0e12"/>
+    </linearGradient>
+    <linearGradient id="lcdGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c5d0be"/>
+      <stop offset="100%" stop-color="#8ea08a"/>
+    </linearGradient>
+    <linearGradient id="mwiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fecaca"/>
+      <stop offset="45%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <filter id="chassisShadow" x="-12%" y="-12%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="handsetShadow" x="-20%" y="-8%" width="140%" height="116%">
+      <feDropShadow dx="3" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+<g id="chassis" filter="url(#chassisShadow)">
+<circle cx="460" cy="420" r="250" fill="#0b0d11"/>
+<circle cx="460" cy="410" r="220" fill="url(#bodyGrad)" stroke="#64748b" stroke-width="8"/>
+<circle cx="460" cy="400" r="168" fill="url(#bodyGrad)" stroke="#0b0d11" stroke-width="6"/>
+</g>
+<g id="camera-lens"><circle cx="460" cy="250" r="28" fill="#0b0d10" stroke="#94a3b8" stroke-width="3"/><circle cx="460" cy="250" r="12" fill="#1e293b"/><circle cx="468" cy="242" r="4" fill="#64748b"/></g>
+<g id="speaker-grille" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linecap="round">
+<line x1="390" y1="310" x2="530" y2="310"/>
+<line x1="390" y1="320" x2="530" y2="320"/>
+<line x1="390" y1="330" x2="530" y2="330"/>
+<line x1="390" y1="340" x2="530" y2="340"/>
+<line x1="390" y1="350" x2="530" y2="350"/>
+<line x1="390" y1="360" x2="530" y2="360"/>
+</g>
+<g id="line-keys">
+<g id="physical-key-1" data-key-index="1" cursor="pointer"><rect x="400" y="470.0" width="120" height="36" rx="18" fill="url(#keyGrad)" stroke="#e4e4e7" stroke-width="1.4"/><rect id="led-1" x="412" y="484.0" width="10" height="10" rx="2" fill="#22c55e"/><text x="460" y="493.0" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" font-weight="700" text-anchor="middle">Call 1</text></g>
+</g>
+
+<text x="460" y="800" fill="#94a3b8" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">Zenitel TCIV-3 · 1 lines · 1 keys · no LCD</text>
+</svg>

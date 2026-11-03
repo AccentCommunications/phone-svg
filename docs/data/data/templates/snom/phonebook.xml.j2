@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tbook complete="true">
+{% for c in contacts %}
+  <item context="active" index="{{ loop.index }}">
+    <name>{{ c.name }}</name>
+    <number>{{ c.number }}</number>
+  </item>
+{% endfor %}
+</tbook>

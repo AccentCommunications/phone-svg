@@ -1,0 +1,532 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="w70b-title w70b-desc">
+  <title id="w70b-title">Yealink W73P / W70B DECT IP Base Station &amp; W73H Cordless Handset</title>
+  <desc id="w70b-desc">Side-by-side hardware-accurate vector diagram of the Yealink W73P DECT IP Phone System featuring the ergonomic Yealink W73H Cordless DECT Handset in its desktop charging cradle on the left (with top earpiece slot, 1.8-inch 128x160 color TFT screen, 2 softkeys, slender 4-crescent navigation ring with center metallic OK button, Speakerphone, Message, green Call, red End/Power keys, 12 illuminated squircle numeric keys, TRAN, and Mute keys) and the Yealink W70B DECT IP Base Station on the right (compact vertical slate-grey unit on desktop stand with top-center round Paging/Registration key with wireless signal icon, 3 vertically stacked green status LEDs with Registration handset, Network LAN tree, and Power icons, and bottom Yealink wordmark).</desc>
+
+  <defs>
+    <!-- W70B Base Station Matte Slate-Charcoal Gradients -->
+    <linearGradient id="w70BaseBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#565e69"/>
+      <stop offset="45%" stop-color="#48505a"/>
+      <stop offset="100%" stop-color="#363c45"/>
+    </linearGradient>
+
+    <linearGradient id="w70BaseBevelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#646d7a"/>
+      <stop offset="100%" stop-color="#2e333b"/>
+    </linearGradient>
+
+    <linearGradient id="w70BaseStandGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2c3138"/>
+      <stop offset="50%" stop-color="#3f4650"/>
+      <stop offset="100%" stop-color="#252930"/>
+    </linearGradient>
+
+    <linearGradient id="w70PagingBtnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5d6673"/>
+      <stop offset="100%" stop-color="#424953"/>
+    </linearGradient>
+
+    <!-- W73H Cordless Handset Metallic Graphite & Piano-Black Gradients -->
+    <linearGradient id="w73HandsetOuterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#525a65"/>
+      <stop offset="8%" stop-color="#6b7482"/>
+      <stop offset="18%" stop-color="#3e444e"/>
+      <stop offset="82%" stop-color="#3e444e"/>
+      <stop offset="92%" stop-color="#6b7482"/>
+      <stop offset="100%" stop-color="#464d57"/>
+    </linearGradient>
+
+    <linearGradient id="w73FaceDeckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b414b"/>
+      <stop offset="55%" stop-color="#333842"/>
+      <stop offset="100%" stop-color="#262b33"/>
+    </linearGradient>
+
+    <linearGradient id="w73DisplayGlassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#171a20"/>
+      <stop offset="100%" stop-color="#0d0f13"/>
+    </linearGradient>
+
+    <linearGradient id="w73ChargerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14171c"/>
+      <stop offset="22%" stop-color="#2e343e"/>
+      <stop offset="50%" stop-color="#22262e"/>
+      <stop offset="78%" stop-color="#353c47"/>
+      <stop offset="100%" stop-color="#14171c"/>
+    </linearGradient>
+
+    <!-- W73H Button & Navigation Gradients (Clean Vertical Linear Gradients) -->
+    <linearGradient id="w73KeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#525a67"/>
+      <stop offset="100%" stop-color="#373d47"/>
+    </linearGradient>
+
+    <linearGradient id="w73NavArcGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#49505c"/>
+      <stop offset="100%" stop-color="#2a2f37"/>
+    </linearGradient>
+
+    <!-- Brushed Spun-Metal Center OK Button Gradient -->
+    <linearGradient id="w73OkMetalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="32%" stop-color="#334155"/>
+      <stop offset="52%" stop-color="#94a3b8"/>
+      <stop offset="72%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & LED Glows -->
+    <filter id="w70DropShadow" x="-12%" y="-8%" width="128%" height="122%">
+      <feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <filter id="w70LedGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- 1. RIGHT UNIT: YEALINK W70B DECT IP BASE STATION (x=478..854, y=156..776)-->
+  <!-- ======================================================================= -->
+  <g id="w70b-base-station" filter="url(#w70DropShadow)">
+    <!-- Desktop Stand Foot Base Under W70B (y=726..772) -->
+    <path d="M 514 726
+             L 818 726
+             L 826 756
+             Q 828 770 810 770
+             L 522 770
+             Q 504 770 506 756
+             Z"
+          fill="url(#w70BaseStandGrad)" stroke="#1e2228" stroke-width="1.5"/>
+    <!-- Stand Top Lip & Shadow Groove -->
+    <rect x="510" y="726" width="312" height="8" rx="3" fill="#23272e"/>
+    <line x1="512" y1="734" x2="820" y2="734" stroke="#525b68" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- W70B Outer Chamfered Enclosure Frame (x=482..850, y=158..732) -->
+    <rect x="482" y="158" width="368" height="574" rx="34" fill="url(#w70BaseBevelGrad)" stroke="#2c313a" stroke-width="1.8"/>
+
+    <!-- W70B Main Front Matte Slate Panel (x=490..842, y=166..724) -->
+    <rect x="490" y="166" width="352" height="558" rx="28" fill="url(#w70BaseBodyGrad)" stroke="#6c7685" stroke-width="1" stroke-opacity="0.55"/>
+
+    <!-- Top-Center Circular Paging / Registration Button with Wireless Signal Icon -->
+    <g id="w70b-paging-button" transform="translate(666, 272)" cursor="pointer">
+      <!-- Recessed Button Groove -->
+      <circle cx="0" cy="0" r="37" fill="#323740" stroke="#646e7d" stroke-width="1"/>
+      <!-- Physical Circular Paging Button -->
+      <circle cx="0" cy="0" r="34.5" fill="url(#w70PagingBtnGrad)" stroke="#2a2f37" stroke-width="1.4"/>
+      <!-- Crisp White Wireless DECT Signal Waves + Center Dot -->
+      <circle cx="0" cy="11" r="3.4" fill="#f1f5f9"/>
+      <path d="M -8 4 A 11.5 11.5 0 0 1 8 4" fill="none" stroke="#f1f5f9" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M -14 -2 A 19.5 19.5 0 0 1 14 -2" fill="none" stroke="#f1f5f9" stroke-width="2.6" stroke-linecap="round"/>
+      <path d="M -20 -8 A 27.5 27.5 0 0 1 20 -8" fill="none" stroke="#f1f5f9" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+
+    <!-- Right-Edge 3 Vertically Stacked Status LEDs + Silk-Screened White Icons -->
+    <!-- (Authentic W70B Right-Side Column: Registration Handset, LAN Network, Power) -->
+    <g id="w70b-status-leds" transform="translate(792, 396)">
+      <!-- 1. Top Indicator: Handset Registration / Paging LED -->
+      <g id="led-registration" transform="translate(0, 0)">
+        <!-- Silk-Screened Cordless Handset Icon -->
+        <rect x="0" y="0" width="9" height="17" rx="1.6" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+        <line x1="2" y1="-2.5" x2="2" y2="0" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        <rect x="2" y="2.5" width="5" height="4" rx="0.5" fill="#e2e8f0"/>
+        <line x1="2" y1="9.5" x2="7" y2="9.5" stroke="#e2e8f0" stroke-width="1.2"/>
+        <line x1="2" y1="12" x2="7" y2="12" stroke="#e2e8f0" stroke-width="1.2"/>
+        <line x1="2" y1="14.5" x2="7" y2="14.5" stroke="#e2e8f0" stroke-width="1.2"/>
+        <!-- Glowing Green Pill/Circle LED -->
+        <circle cx="24" cy="8.5" r="5" fill="#14532d"/>
+        <circle cx="24" cy="8.5" r="4" fill="#22c55e" filter="url(#w70LedGlow)"/>
+        <circle cx="22.8" cy="7.3" r="1.2" fill="#bbf7d0"/>
+      </g>
+
+      <!-- 2. Middle Indicator: Network / LAN Status LED -->
+      <g id="led-network" transform="translate(0, 32)">
+        <!-- Silk-Screened Ethernet LAN Tree Icon -->
+        <rect x="2.5" y="0" width="4" height="3.5" rx="0.6" fill="#e2e8f0"/>
+        <line x1="4.5" y1="3.5" x2="4.5" y2="8.5" stroke="#e2e8f0" stroke-width="1.4"/>
+        <line x1="-1.5" y1="8.5" x2="10.5" y2="8.5" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+        <line x1="0" y1="8.5" x2="0" y2="12" stroke="#e2e8f0" stroke-width="1.4"/>
+        <line x1="9" y1="8.5" x2="9" y2="12" stroke="#e2e8f0" stroke-width="1.4"/>
+        <rect x="-2" y="12" width="4" height="3.5" rx="0.6" fill="#e2e8f0"/>
+        <rect x="7" y="12" width="4" height="3.5" rx="0.6" fill="#e2e8f0"/>
+        <!-- Glowing Green Pill/Circle LED -->
+        <circle cx="24" cy="8.5" r="5" fill="#14532d"/>
+        <circle cx="24" cy="8.5" r="4" fill="#22c55e" filter="url(#w70LedGlow)"/>
+        <circle cx="22.8" cy="7.3" r="1.2" fill="#bbf7d0"/>
+      </g>
+
+      <!-- 3. Bottom Indicator: Power Status LED -->
+      <g id="led-power" transform="translate(0, 64)">
+        <!-- Silk-Screened Power Standby Symbol -->
+        <path d="M 1.5 4 A 5.5 5.5 0 1 0 7.5 4" fill="none" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        <line x1="4.5" y1="0.5" x2="4.5" y2="7.5" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        <!-- Glowing Green Pill/Circle LED -->
+        <circle cx="24" cy="8" r="5" fill="#14532d"/>
+        <circle cx="24" cy="8" r="4" fill="#22c55e" filter="url(#w70LedGlow)"/>
+        <circle cx="22.8" cy="6.8" r="1.2" fill="#bbf7d0"/>
+      </g>
+    </g>
+
+    <!-- Bottom-Center Yealink Metallic White Wordmark on W70B Base -->
+    <text x="666" y="672" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="27" font-weight="800" text-anchor="middle" letter-spacing="0.5">Yealink</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 2. LEFT UNIT: YEALINK W73H CORDLESS DECT HANDSET & CHARGER CRADLE       -->
+  <!--    (x=84..416, y=54..782)                                               -->
+  <!-- ======================================================================= -->
+  <g id="w73h-handset-assembly" filter="url(#w70DropShadow)">
+
+    <!-- Rear Rim of Desktop Charger Cradle Behind Handset -->
+    <path d="M 122 612 Q 250 604 378 612 L 386 640 L 114 640 Z" fill="#181c22" stroke="#333942" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- YEALINK W73H CORDLESS HANDSET BODY (x=140..360, y=56..718)            -->
+    <!-- ===================================================================== -->
+    <g id="w73h-handset">
+      <!-- Side Belt-Clip / Headset Port Bump on Upper Right Edge (Authentic W73H Detail) -->
+      <rect x="357" y="106" width="7" height="44" rx="3" fill="#252a32" stroke="#475569" stroke-width="1"/>
+
+      <!-- Outer Metallic Graphite Handset Frame -->
+      <rect x="140" y="56" width="220" height="662" rx="36" fill="url(#w73HandsetOuterGrad)" stroke="#1e232a" stroke-width="2"/>
+      <!-- Subtle Inner Metallic Highlight Rim -->
+      <rect x="144" y="60" width="212" height="654" rx="33" fill="none" stroke="#cbd5e1" stroke-opacity="0.22" stroke-width="1.2"/>
+
+      <!-- Inner Recessed Front Face Deck (Charcoal Matte Body) -->
+      <rect x="150" y="66" width="200" height="640" rx="28" fill="url(#w73FaceDeckGrad)" stroke="#181b20" stroke-width="1.5"/>
+
+      <!-- ================================================================= -->
+      <!-- UPPER GLOSSY BLACK DISPLAY GLASS LENS (x=152..348, y=68..328)     -->
+      <!-- ================================================================= -->
+      <path d="M 180 68
+               L 320 68
+               Q 348 68 348 96
+               L 348 328
+               L 152 328
+               L 152 96
+               Q 152 68 180 68
+               Z"
+            fill="url(#w73DisplayGlassGrad)" stroke="#2b303c" stroke-width="1.2"/>
+
+      <!-- Top Earpiece Receiver Acoustic Slot (Pill-Shaped Mesh Slot) -->
+      <rect x="224" y="88" width="52" height="6.5" rx="3.25" fill="#05070a" stroke="#333a45" stroke-width="1"/>
+      <line x1="228" y1="91.25" x2="272" y2="91.25" stroke="#1e293b" stroke-width="1" stroke-dasharray="2,2"/>
+
+      <!-- Yealink Metallic Silver Logo Above LCD -->
+      <text x="250" y="118" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="800" text-anchor="middle" letter-spacing="0.4">Yealink</text>
+
+      <!-- ================================================================= -->
+      <!-- 1.8" (128x160) COLOR TFT SCREEN (x=176..324, y=132..302, 148x170) -->
+      <!-- ================================================================= -->
+      <g id="w73h-lcd-screen" transform="translate(176, 132)">
+        <!-- Recessed Screen Border -->
+        <rect x="-2" y="-2" width="152" height="174" rx="2.5" fill="#030407" stroke="#222730" stroke-width="1"/>
+        <!-- Active 1.8" Color TFT Wallpaper (Deep Black with Violet-Blue Geometric Laser Lines) -->
+        <rect x="0" y="0" width="148" height="170" fill="#04060c"/>
+
+        <!-- Authentic W73H Purple/Indigo Geometric Criss-Cross Wallpaper Graphic -->
+        <g stroke-width="1.1" fill="none" opacity="0.85">
+          <line x1="12" y1="92" x2="86" y2="146" stroke="#6366f1"/>
+          <line x1="22" y1="86" x2="98" y2="146" stroke="#8b5cf6"/>
+          <line x1="34" y1="96" x2="108" y2="146" stroke="#3b82f6"/>
+          <line x1="136" y1="92" x2="62" y2="146" stroke="#6366f1"/>
+          <line x1="126" y1="86" x2="50" y2="146" stroke="#a855f7"/>
+          <line x1="114" y1="96" x2="40" y2="146" stroke="#38bdf8"/>
+          <line x1="48" y1="108" x2="96" y2="146" stroke="#e2e8f0" stroke-opacity="0.45"/>
+          <line x1="100" y1="108" x2="52" y2="146" stroke="#e2e8f0" stroke-opacity="0.45"/>
+        </g>
+
+        <!-- Top Status Bar: Signal Bars (Left) & Battery Icon (Right) -->
+        <g transform="translate(8, 6)">
+          <!-- DECT Signal Strength Bars -->
+          <rect x="0" y="7" width="2" height="3" fill="#ffffff"/>
+          <rect x="3" y="5" width="2" height="5" fill="#ffffff"/>
+          <rect x="6" y="3" width="2" height="7" fill="#ffffff"/>
+          <rect x="9" y="1" width="2" height="9" fill="#ffffff"/>
+          <!-- Full Battery Indicator (Top Right) -->
+          <rect x="114" y="1" width="16" height="9" rx="1.2" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+          <rect x="130.5" y="3.5" width="2" height="4" fill="#ffffff"/>
+          <rect x="116" y="3" width="3" height="5" fill="#ffffff"/>
+          <rect x="120" y="3" width="3" height="5" fill="#ffffff"/>
+          <rect x="124" y="3" width="3" height="5" fill="#ffffff"/>
+        </g>
+
+        <!-- Center Digital Clock, Date & Handset Line ID -->
+        <text x="74" y="56" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="500" text-anchor="middle" letter-spacing="0.8">10:39</text>
+        <text x="74" y="74" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="500" text-anchor="middle">Thur. Mar 26</text>
+        <text x="74" y="87" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">Handset 2</text>
+
+        <!-- Bottom Softkey Bar ("History" Left, "Line" Right) -->
+        <rect x="0" y="146" width="148" height="24" fill="#020306" fill-opacity="0.9"/>
+        <line x1="0" y1="146" x2="148" y2="146" stroke="#1e293b" stroke-width="1"/>
+        <text x="8" y="162" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600">History</text>
+        <text x="140" y="162" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="600" text-anchor="end">Line</text>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- CONTROL CLUSTER: 2 SOFTKEYS, SPEAKER, MESSAGE, CALL, END          -->
+      <!-- + SLENDER 4-CRESCENT CIRCULAR NAVIGATION RING & METALLIC OK       -->
+      <!-- ================================================================= -->
+      <g id="w73h-control-deck" transform="translate(156, 334)">
+        <!-- Outer Control Cluster Bay Contour -->
+        <rect x="4" y="0" width="180" height="114" rx="14" fill="#2e333d" stroke="#1a1d24" stroke-width="1.3"/>
+        <!-- Horizontal Divider Lines Separating 3 Left & 3 Right Keys -->
+        <line x1="6" y1="36" x2="48" y2="36" stroke="#171a20" stroke-width="1.5"/>
+        <line x1="6" y1="74" x2="48" y2="74" stroke="#171a20" stroke-width="1.5"/>
+        <line x1="140" y1="36" x2="182" y2="36" stroke="#171a20" stroke-width="1.5"/>
+        <line x1="140" y1="74" x2="182" y2="74" stroke="#171a20" stroke-width="1.5"/>
+
+        <!-- Top-Left Softkey 1 (Horizontal White Bar) -->
+        <g id="softkey-1" transform="translate(8, 6)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="26" rx="5" fill="url(#w73KeyGrad)" stroke="#20242c" stroke-width="1"/>
+          <line x1="11" y1="13" x2="27" y2="13" stroke="#f8fafc" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+
+        <!-- Top-Right Softkey 2 (Horizontal White Bar) -->
+        <g id="softkey-2" transform="translate(142, 6)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="26" rx="5" fill="url(#w73KeyGrad)" stroke="#20242c" stroke-width="1"/>
+          <line x1="11" y1="13" x2="27" y2="13" stroke="#f8fafc" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+
+        <!-- Middle-Left Speakerphone Key (Speaker Cone + Sound Waves) -->
+        <g id="fn-speakerphone" transform="translate(8, 40)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="30" rx="5" fill="url(#w73KeyGrad)" stroke="#20242c" stroke-width="1"/>
+          <polygon points="12,13 15.5,13 19.5,9.5 19.5,20.5 15.5,17 12,17" fill="#f8fafc"/>
+          <path d="M 22 12 C 24 13.8, 24 16.2, 22 18" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M 24.5 9.8 C 27.5 12.8, 27.5 17.2, 24.5 20.2" fill="none" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+
+        <!-- Middle-Right Message / Voicemail Key (Envelope Icon) -->
+        <g id="fn-message" transform="translate(142, 40)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="30" rx="5" fill="url(#w73KeyGrad)" stroke="#20242c" stroke-width="1"/>
+          <rect x="12" y="10" width="14" height="10" rx="1.2" fill="#f8fafc"/>
+          <polyline points="12,10.5 19,15.5 26,10.5" fill="none" stroke="#2e333d" stroke-width="1.5" stroke-linejoin="round"/>
+        </g>
+
+        <!-- Bottom-Left Green Call / Send Key (Recognizable Off-Hook Handset Receiver) -->
+        <g id="fn-call" transform="translate(8, 78)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="30" rx="8" fill="url(#w73KeyGrad)" stroke="#20242c" stroke-width="1"/>
+          <!-- Authentic Green Telephone Receiver Icon (Curved Handle + Ear/Mouth Cups) -->
+          <g transform="translate(19, 15) rotate(-35)">
+            <path d="M -6.5 1.5 C -5 -3.5, 5 -3.5, 6.5 1.5" fill="none" stroke="#22c55e" stroke-width="2.4" stroke-linecap="round"/>
+            <rect x="-8" y="0.5" width="3.6" height="4" rx="1" fill="#22c55e"/>
+            <rect x="4.4" y="0.5" width="3.6" height="4" rx="1" fill="#22c55e"/>
+          </g>
+        </g>
+
+        <!-- Bottom-Right Red End Call / Power Key (On-Hook Handset Arch + Power Symbol) -->
+        <g id="fn-end" transform="translate(142, 78)" cursor="pointer">
+          <rect x="0" y="0" width="38" height="30" rx="8" fill="url(#w73KeyGrad)" stroke="#20242c" stroke-width="1"/>
+          <!-- Red On-Hook Handset Receiver Arch -->
+          <path d="M 12.5 13 C 14 8.5, 24 8.5, 25.5 13" fill="none" stroke="#ef4444" stroke-width="2.3" stroke-linecap="round"/>
+          <rect x="11" y="12" width="3.6" height="3.5" rx="0.9" fill="#ef4444"/>
+          <rect x="23.4" y="12" width="3.6" height="3.5" rx="0.9" fill="#ef4444"/>
+          <!-- Small Red Power Circle Below Arch -->
+          <circle cx="19" cy="19.5" r="2.8" fill="none" stroke="#ef4444" stroke-width="1.2"/>
+          <line x1="19" y1="16.5" x2="19" y2="19.5" stroke="#ef4444" stroke-width="1.2" stroke-linecap="round"/>
+        </g>
+
+        <!-- =============================================================== -->
+        <!-- CENTER SLENDER 4-CRESCENT NAVIGATION RING + SPUN-METAL OK KEY   -->
+        <!-- (Rule 4: Slender Crescent Keys r_outer=44, r_inner=25 + Gaps)   -->
+        <!-- =============================================================== -->
+        <g id="nav-cluster" transform="translate(94, 57)">
+          <!-- Dark Recessed Circular Well -->
+          <circle cx="0" cy="0" r="46.5" fill="#14171c" stroke="#475569" stroke-width="0.9"/>
+
+          <!-- UP Crescent Key (Call Log / Incoming/Outgoing Twin Arrows) -->
+          <path d="M -28.3 -33.7 A 44 44 0 0 1 28.3 -33.7 L 16.1 -19.2 A 25 25 0 0 0 -16.1 -19.2 Z"
+                fill="url(#w73NavArcGrad)" stroke="#14171c" stroke-width="1.2" stroke-linejoin="round" cursor="pointer"/>
+          <!-- DOWN Crescent Key (Directory Open Book Icon) -->
+          <path d="M 28.3 33.7 A 44 44 0 0 1 -28.3 33.7 L -16.1 19.2 A 25 25 0 0 0 16.1 19.2 Z"
+                fill="url(#w73NavArcGrad)" stroke="#14171c" stroke-width="1.2" stroke-linejoin="round" cursor="pointer"/>
+          <!-- LEFT Crescent Key (Volume Minus "-") -->
+          <path d="M -33.7 28.3 A 44 44 0 0 1 -33.7 -28.3 L -19.2 -16.1 A 25 25 0 0 0 -19.2 16.1 Z"
+                fill="url(#w73NavArcGrad)" stroke="#14171c" stroke-width="1.2" stroke-linejoin="round" cursor="pointer"/>
+          <!-- RIGHT Crescent Key (Volume Plus "+") -->
+          <path d="M 33.7 -28.3 A 44 44 0 0 1 33.7 28.3 L 19.2 16.1 A 25 25 0 0 0 19.2 -16.1 Z"
+                fill="url(#w73NavArcGrad)" stroke="#14171c" stroke-width="1.2" stroke-linejoin="round" cursor="pointer"/>
+
+          <!-- Authentic W73H Navigation Ring Icons: -->
+          <!-- Top: Twin Diagonal Call History Arrows -->
+          <g transform="translate(0, -34.5)" stroke="#f8fafc" stroke-width="1.3" fill="none" stroke-linecap="round">
+            <line x1="-4" y1="2" x2="1" y2="-3"/>
+            <polyline points="-2,-3 1,-3 1,0"/>
+            <line x1="4" y1="-2" x2="-1" y2="3"/>
+            <polyline points="2,3 -1,3 -1,0"/>
+          </g>
+          <!-- Bottom: Directory Book Icon -->
+          <g transform="translate(0, 34.5)" stroke="#f8fafc" stroke-width="1.2" fill="none">
+            <rect x="-5" y="-4" width="5" height="7.5" rx="0.6"/>
+            <rect x="0" y="-4" width="5" height="7.5" rx="0.6"/>
+          </g>
+          <!-- Left: Volume Minus (-) -->
+          <line x1="-38" y1="0" x2="-31" y2="0" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round"/>
+          <!-- Right: Volume Plus (+) -->
+          <line x1="31" y1="0" x2="38" y2="0" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="34.5" y1="-3.5" x2="34.5" y2="3.5" stroke="#f8fafc" stroke-width="1.6" stroke-linecap="round"/>
+
+          <!-- Center Recessed Channel & Spun-Metal OK Button -->
+          <circle cx="0" cy="0" r="22" fill="#12151a"/>
+          <circle cx="0" cy="0" r="19.5" fill="url(#w73OkMetalGrad)" stroke="#94a3b8" stroke-width="0.9" cursor="pointer"/>
+          <circle cx="0" cy="0" r="8" fill="none" stroke="#cbd5e1" stroke-opacity="0.25" stroke-width="0.8"/>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 12 ILLUMINATED SQUIRCLE NUMERIC KEYPAD KEYS + TRAN & MUTE ROW     -->
+      <!-- (x_local=162..338, y=462..648)                                    -->
+      <!-- ================================================================= -->
+      <g id="w73h-keypad" transform="translate(162, 462)" font-family="Inter, system-ui, sans-serif">
+        <!-- Row 1: 1 [voicemail], 2 ABC, 3 DEF -->
+        <g transform="translate(0, 0)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="11" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700">1</text>
+          <!-- Voicemail Dual-Circle Tape Icon -->
+          <circle cx="28" cy="17.5" r="2.2" fill="none" stroke="#cbd5e1" stroke-width="1.1"/>
+          <circle cx="34.5" cy="17.5" r="2.2" fill="none" stroke="#cbd5e1" stroke-width="1.1"/>
+          <line x1="28" y1="19.7" x2="34.5" y2="19.7" stroke="#cbd5e1" stroke-width="1.1"/>
+        </g>
+        <g transform="translate(62, 0)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="10" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700">2</text>
+          <text x="23" y="19.5" fill="#e2e8f0" font-size="7.5" font-weight="700" letter-spacing="0.4">ABC</text>
+        </g>
+        <g transform="translate(124, 0)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="10" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700">3</text>
+          <text x="23" y="19.5" fill="#e2e8f0" font-size="7.5" font-weight="700" letter-spacing="0.4">DEF</text>
+        </g>
+
+        <!-- Row 2: 4 GHI, 5 JKL (with tactile nib), 6 MNO -->
+        <g transform="translate(0, 36)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="10" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700">4</text>
+          <text x="23" y="19.5" fill="#e2e8f0" font-size="7.5" font-weight="700" letter-spacing="0.4">GHI</text>
+        </g>
+        <g transform="translate(62, 36)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="10" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700">5</text>
+          <text x="23" y="19.5" fill="#e2e8f0" font-size="7.5" font-weight="700" letter-spacing="0.4">JKL</text>
+          <!-- Tactile Nib on Key 5 -->
+          <circle cx="26" cy="24" r="1.2" fill="#cbd5e1"/>
+        </g>
+        <g transform="translate(124, 36)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="10" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700">6</text>
+          <text x="23" y="19.5" fill="#e2e8f0" font-size="7.5" font-weight="700" letter-spacing="0.3">MNO</text>
+        </g>
+
+        <!-- Row 3: 7 PQRS, 8 TUV, 9 WXYZ -->
+        <g transform="translate(0, 72)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="9" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700">7</text>
+          <text x="21" y="19.5" fill="#e2e8f0" font-size="7" font-weight="700" letter-spacing="0.2">PQRS</text>
+        </g>
+        <g transform="translate(62, 72)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="10" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700">8</text>
+          <text x="23" y="19.5" fill="#e2e8f0" font-size="7.5" font-weight="700" letter-spacing="0.4">TUV</text>
+        </g>
+        <g transform="translate(124, 72)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="9" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700">9</text>
+          <text x="21" y="19.5" fill="#e2e8f0" font-size="7" font-weight="700" letter-spacing="0.1">WXYZ</text>
+        </g>
+
+        <!-- Row 4: * [silent bell], 0 +, # [lock] -->
+        <g transform="translate(0, 108)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="16" y="23" fill="#ffffff" font-size="20" font-weight="700" text-anchor="middle">*</text>
+          <!-- Silent Mode Bell / Vibrate Icon -->
+          <path d="M 28 18 L 34 12 M 29 12.5 H 33 V 17.5" fill="none" stroke="#cbd5e1" stroke-width="1.1" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(62, 108)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="18" y="19.5" fill="#ffffff" font-size="15.5" font-weight="700" text-anchor="middle">0</text>
+          <text x="32" y="18.5" fill="#cbd5e1" font-size="11" font-weight="700" text-anchor="middle">+</text>
+        </g>
+        <g transform="translate(124, 108)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="15" y="19.5" fill="#ffffff" font-size="15" font-weight="700" text-anchor="middle">#</text>
+          <!-- Keypad Lock Padlock Icon -->
+          <rect x="28" y="14" width="6" height="5" rx="0.8" fill="#cbd5e1"/>
+          <path d="M 29.2 14 V 12 A 1.8 1.8 0 0 1 32.8 12 V 14" fill="none" stroke="#cbd5e1" stroke-width="1.1"/>
+        </g>
+
+        <!-- Row 5 Bottom Function Row: TRAN (Left), Microphone Hole (Center), Mute (Right) -->
+        <g id="fn-transfer" transform="translate(0, 144)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <text x="26" y="18" fill="#ffffff" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.4">TRAN</text>
+        </g>
+
+        <!-- Bottom-Center Pinhole Microphone Slot Between TRAN and Mute -->
+        <rect x="83" y="162" width="10" height="4.5" rx="2.25" fill="#090b0e" stroke="#475569" stroke-width="0.8"/>
+
+        <g id="fn-mute" transform="translate(124, 144)" cursor="pointer">
+          <rect x="-1.5" y="-1.5" width="55" height="31" rx="7" fill="#14171c"/>
+          <rect x="0" y="0" width="52" height="28" rx="5.5" fill="url(#w73KeyGrad)" stroke="#64748b" stroke-width="0.8"/>
+          <!-- Microphone with Slash Icon -->
+          <rect x="24" y="6.5" width="4" height="7.5" rx="2" fill="none" stroke="#ffffff" stroke-width="1.3"/>
+          <path d="M 21.5 12 A 4.5 4.5 0 0 0 30.5 12 M 26 16.5 V 19.5 M 23 19.5 H 29" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round"/>
+          <line x1="20" y1="18.5" x2="32" y2="7.5" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- DESKTOP CHARGING CRADLE BASE FRONT COLLAR (Overlapping Lower Handset) -->
+    <!-- ===================================================================== -->
+    <g id="w73h-charger-base">
+      <path d="M 114 624
+               L 144 624
+               Q 152 624 154 636
+               L 158 666
+               Q 160 676 174 676
+               L 326 676
+               Q 340 676 342 666
+               L 346 636
+               Q 348 624 356 624
+               L 386 624
+               Q 396 624 398 636
+               L 414 746
+               Q 416 766 390 770
+               Q 250 784 110 770
+               Q 84 766 86 746
+               L 102 636
+               Q 104 624 114 624
+               Z"
+            fill="url(#w73ChargerGrad)" stroke="#475569" stroke-width="1.4"/>
+      <!-- Subtle Rim Highlight Along Cradle Pocket Lip -->
+      <path d="M 114 625.5
+               L 144 625.5
+               Q 151 625.5 153 636
+               L 157 666
+               Q 159 677.5 174 677.5
+               L 326 677.5
+               Q 341 677.5 343 666
+               L 347 636
+               Q 349 625.5 356 625.5
+               L 386 625.5"
+            fill="none" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="1.2"/>
+    </g>
+
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+# Grandstream HT80x Configuration
+# Device: {{ model }} | MAC: {{ mac }} | Revision: {{ revision }}
+P271 = {{ sip_username }}
+P47 = {{ sip_server }}
+P48 = {{ sip_port }}
+P1347 = {{ blf_pickup_code_prefix | default('*8') }}
+{% if rls_uri %}
+P2335 = {{ rls_uri }}
+{% endif %}
+{% if wallpaper_url %}
+P2917 = {{ wallpaper_url }}
+{% endif %}
+{% if action_url_dnd_on %}
+P8308 = {{ action_url_dnd_on }}
+P8309 = {{ action_url_dnd_off }}
+P8310 = {{ action_url_forward_on }}
+P8311 = {{ action_url_forward_off }}
+{% endif %}
+{% if backup_sip_server %}
+# Backup SIP Server Redundancy (DEV-038)
+P2312 = {{ backup_sip_server }}
+P2313 = {{ backup_sip_port | default(5060) }}
+{% endif %}
+# Network, VLAN & QoS (DEV-038)
+P51 = {{ 1 if vlan_enabled else 0 }}
+{% if vlan_id %}
+P51_VID = {{ vlan_id }}
+{% endif %}
+P400 = {{ sip_dscp | default(24) }}
+P401 = {{ rtp_dscp | default(46) }}
+P130 = {% if srtp_mode == 'MANDATORY' %}2{% elif srtp_mode == 'OPTIONAL' %}1{% else %}0{% endif %}
+P2289 = {{ t38_support_flag }}
+P133 = {{ jitter_buffer }}
+{% if digit_map %}
+P290 = {{ digit_map }}
+{% endif %}
+
+# Multi-Purpose Line Keys
+{% for k in line_keys %}
+P323_{{ k.key_index }} = {{ k.key_type }}
+P302_{{ k.key_index }} = {{ k.label }}
+P301_{{ k.key_index }} = {{ k.value }}
+{% endfor %}
+
+{% if expansion_modules %}
+# Grandstream Expansion Board Keys (DEV-026)
+{% for exp in expansion_modules %}
+{% for k in exp['keys'] %}
+P{{ 23000 + (exp.unit_number * 100) + k.key_index }} = {{ k.key_type }}
+P{{ 24000 + (exp.unit_number * 100) + k.key_index }} = {{ k.value }}
+P{{ 25000 + (exp.unit_number * 100) + k.key_index }} = {{ k.label }}
+{% endfor %}
+{% endfor %}
+{% endif %}

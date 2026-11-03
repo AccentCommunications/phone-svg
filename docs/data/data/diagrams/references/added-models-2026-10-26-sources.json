@@ -1,0 +1,451 @@
+{
+  "scope": "47 missing canonical catalog model diagrams added 2026-10-26",
+  "artwork": "Native SVG reference-guided schematics, not pixel-traced photographs. Screen contents illustrative. Port insets explicitly labeled.",
+  "independentReview": "Cross-vendor review of all4groups; corrections include PolyE450screenaspect+secondarypointers, Cisco9800Favorite/Calendar controls, FanvilX210DSS geometry.",
+  "sources": {
+    "px-svg-polycom-yealink-sources": {
+      "poly_edge": {
+        "sources": [
+          "https://www.hp.com/gb-en/poly/phones/desk-phones/edge-e-series.html",
+          "https://kaas.hpcloud.hp.com/pdf-public/pdf_9138718_en-US-1.pdf",
+          "https://h20195.www2.hp.com/v2/getpdf.aspx/c08793435.pdf"
+        ],
+        "models": {
+          "edge-e220": {
+            "physicalLineKeys": 4,
+            "layout": "left bank4",
+            "screen": "2.8in320x240"
+          },
+          "edge-e350": {
+            "physicalLineKeys": 8,
+            "layout": "2banks4",
+            "screen": "3.5in320x240"
+          },
+          "edge-e450": {
+            "physicalLineKeys": 14,
+            "layout": "main2banks4+secondaryright6",
+            "screens": "3.5in+2.5in"
+          },
+          "edge-e550": {
+            "physicalLineKeys": 12,
+            "layout": "2banks6",
+            "screen": "5in800x480"
+          }
+        }
+      },
+      "trio-c60": {
+        "sources": [
+          "https://www.hp.com/nl-nl/poly/phones/ip-conference/trio-c60.html",
+          "https://h20195.www2.hp.com/v2/GetDocument.aspx?docname=c08788257"
+        ],
+        "features": "portrait5in720x1280touch;3fabriccoveredlobes;3touchvolume/mutegroups;noharddialpad"
+      },
+      "w90dm": {
+        "sources": [
+          "https://support.yealink.com/docs/w90dm-w90b/yealink-w90-datasheet/84957fad73394f2eb912e1b7e859bc18",
+          "https://www.yealink.com/website-service/attachment/product_resource/documents/20231123/20231123072127893a03f0d974c8aa314cc255abd8e07.pdf"
+        ],
+        "features": "pearlwhitewallunit;2externalantennas;3LEDsDECT/ROLE/LAN;noLCDorlinekeys"
+      }
+    },
+    "px-svg-cisco-sources": [
+      {
+        "model_id": "spa-525g2",
+        "source": "https://www.cisco.com/c/dam/en/us/td/docs/voice_ip_comm/csbpipp/ip_phones/user/guide/525g_sip_user_guide_source/spa525_sip_user.pdf",
+        "physical_line_session_keys": 5,
+        "softkeys": 4,
+        "notes": "Cisco SPA 525G2 native vector hardware diagram. 5 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      },
+      {
+        "model_id": "ata-191",
+        "source": "https://help.webex.com/en-us/article/bb93my/Get-started-with-your-Cisco-ATA-191-and-192",
+        "physical_line_session_keys": 0,
+        "softkeys": 0,
+        "notes": "Cisco ATA 191 native vector hardware diagram. 0 physical line and session keys; no display or dialpad; two FXS ports, status lamps and problem-report button."
+      },
+      {
+        "model_id": "ata-192",
+        "source": "https://help.webex.com/en-us/article/bb93my/Get-started-with-your-Cisco-ATA-191-and-192",
+        "physical_line_session_keys": 0,
+        "softkeys": 0,
+        "notes": "Cisco ATA 192 native vector hardware diagram. 0 physical line and session keys; no display or dialpad; two FXS ports, status lamps and problem-report button."
+      },
+      {
+        "model_id": "mpp-6851",
+        "source": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/common/ag_desk_mpp_6800_7800_8800/tpcc_b_cisco-ip-desk-phone-multiplatform/tpcc_m_cisco-ip-phone-hardware.pdf",
+        "physical_line_session_keys": 4,
+        "softkeys": 4,
+        "notes": "Cisco MPP 6851 native vector hardware diagram. 4 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      },
+      {
+        "model_id": "mpp-7821",
+        "source": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/7800/english/adminguide/administration/pa2d_b_7800-mpp-ag-11/pa2d_b_7800-mpp-ag-11_chapter_0110.html",
+        "physical_line_session_keys": 2,
+        "softkeys": 4,
+        "notes": "Cisco MPP 7821 native vector hardware diagram. 2 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      },
+      {
+        "model_id": "mpp-8851",
+        "source": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/common/ag_desk_mpp_6800_7800_8800/tpcc_b_cisco-ip-desk-phone-multiplatform/tpcc_m_cisco-ip-phone-hardware.pdf",
+        "physical_line_session_keys": 10,
+        "softkeys": 4,
+        "notes": "Cisco MPP 8851 native vector hardware diagram. 10 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      },
+      {
+        "model_id": "mpp-8861",
+        "source": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/common/ag_desk_mpp_6800_7800_8800/tpcc_b_cisco-ip-desk-phone-multiplatform/tpcc_m_cisco-ip-phone-hardware.pdf",
+        "physical_line_session_keys": 10,
+        "softkeys": 4,
+        "notes": "Cisco MPP 8861 native vector hardware diagram. 10 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      },
+      {
+        "model_id": "mpp-8865",
+        "source": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/MPP/common/ag_desk_mpp_6800_7800_8800/tpcc_b_cisco-ip-desk-phone-multiplatform/tpcc_m_cisco-ip-phone-hardware.pdf",
+        "physical_line_session_keys": 10,
+        "softkeys": 4,
+        "notes": "Cisco MPP 8865 native vector hardware diagram. 10 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      },
+      {
+        "model_id": "mpp-9841",
+        "source": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/ip-phones/desk-phone-9800-series-ds.html",
+        "physical_line_session_keys": 4,
+        "softkeys": 4,
+        "notes": "Cisco MPP 9841 native vector hardware diagram. 4 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative. Corrected Favorite/Settings/Contacts bank, vertical volume, top360/frontarcLEDs; Calendar touch only9851/9861.",
+        "controls_reference": "https://www.cisco.com/c/dam/en/us/td/docs/voice_ip_comm/cuipph/9800-series/guides/Cisco_Desk_Phone_9800_Series_QRG.pdf"
+      },
+      {
+        "model_id": "mpp-9851",
+        "source": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/ip-phones/desk-phone-9800-series-ds.html",
+        "physical_line_session_keys": 6,
+        "softkeys": 4,
+        "notes": "Cisco MPP 9851 native vector hardware diagram. 6 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative. Corrected Favorite/Settings/Contacts bank, vertical volume, top360/frontarcLEDs; Calendar touch only9851/9861.",
+        "controls_reference": "https://www.cisco.com/c/dam/en/us/td/docs/voice_ip_comm/cuipph/9800-series/guides/Cisco_Desk_Phone_9800_Series_QRG.pdf"
+      },
+      {
+        "model_id": "mpp-9861",
+        "source": "https://www.cisco.com/c/en/us/products/collateral/collaboration-endpoints/ip-phones/desk-phone-9800-series-ds.html",
+        "physical_line_session_keys": 10,
+        "softkeys": 4,
+        "notes": "Cisco MPP 9861 native vector hardware diagram. 10 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative. Corrected Favorite/Settings/Contacts bank, vertical volume, top360/frontarcLEDs; Calendar touch only9851/9861.",
+        "controls_reference": "https://www.cisco.com/c/dam/en/us/td/docs/voice_ip_comm/cuipph/9800-series/guides/Cisco_Desk_Phone_9800_Series_QRG.pdf"
+      },
+      {
+        "model_id": "cisco-7940g",
+        "source": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/uc_system/UC8-5-1/system_description/SDFtr.html",
+        "physical_line_session_keys": 2,
+        "softkeys": 4,
+        "notes": "Cisco 7940G native vector hardware diagram. 2 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      },
+      {
+        "model_id": "cisco-7960g",
+        "source": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/uc_system/UC8-5-1/system_description/SDFtr.html",
+        "physical_line_session_keys": 6,
+        "softkeys": 4,
+        "notes": "Cisco 7960G native vector hardware diagram. 6 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      },
+      {
+        "model_id": "cisco-7945g",
+        "source": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/uc_system/UC8-5-1/system_description/SDFtr.html",
+        "physical_line_session_keys": 2,
+        "softkeys": 4,
+        "notes": "Cisco 7945G native vector hardware diagram. 2 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      },
+      {
+        "model_id": "cisco-7965g",
+        "source": "https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/uc_system/UC8-5-1/system_description/SDFtr.html",
+        "physical_line_session_keys": 6,
+        "softkeys": 4,
+        "notes": "Cisco 7965G native vector hardware diagram. 6 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative."
+      }
+    ],
+    "px-svg-fanvil-gigaset-sources": [
+      {
+        "model_id": "fanvil-x3u",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-x3u.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-x3u-preview.png",
+        "sources": [
+          "https://www.fanvil.com/products/p1/xu/20210921/5045.html",
+          "https://www.fanvil.com/upload/images/20210831/1415b008r2.png"
+        ],
+        "geometry_and_controls": "Raised2.8-inch bezel,3 left line keys,4 softkeys,12 digits;hold/transfer/conference column,contact/log and message/headset/info/redial;bottom volume/mute and speaker.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "fanvil-x5u",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-x5u.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-x5u-preview.png",
+        "sources": [
+          "https://www.fanvil.com/upload/files/20230727/11372zlrj2.pdf",
+          "https://www.provu.co.uk/products/fanvil/X5U/X5U-1-large.jpg"
+        ],
+        "geometry_and_controls": "Raised3.5-inch display,4 line keys,4 softkeys,integral lower-right2.4-inch DSS display with6 keys+page. Distinct42-key XU layout;no floating external sidecar.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "fanvil-x210",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-x210.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-x210-preview.png",
+        "sources": [
+          "https://www.fanvil.com/products/p1/x/20210921/5040.html",
+          "https://www.fanvil.com/upload/images/20220511/111766bv8j.jpg"
+        ],
+        "geometry_and_controls": "Wide chassis,4.3-inch main with5+5 keys,4 softkeys,two stacked3.5-inch DSS LCDs with8+8 keys each:32 total,three page selectors.No camera.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "fanvil-v62",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-v62.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-v62-preview.png",
+        "sources": [
+          "https://www.fanvil.com/upload/files/20220525/11300bn48v.pdf",
+          "https://manuals.plus/m/3707b429d37ea9718561ab58a382c4714b2853a7ab7498fc8ebf318dfcd0ab4c_optim.pdf"
+        ],
+        "geometry_and_controls": "Original V62 not newerG/Pro/W:wide2.7-inch monochrome192x64 display,3+3 line keys,4 softkeys.V-series home/back/contact/message and audio controls.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "fanvil-v64",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-v64.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-v64-preview.png",
+        "sources": [
+          "https://www.fanvil.com/upload/files/20220525/11300bn48v.pdf",
+          "https://www.fanvil.co.uk/products/fanvil-v64"
+        ],
+        "geometry_and_controls": "3.5-inch color display,4+4 physical line keys,4 softkeys.V-family bronze separator and navigation controls.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "fanvil-v67",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-v67.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-v67-preview.png",
+        "sources": [
+          "https://www.fanvil.com/upload/files/20240716/1536bzvv8b.pdf"
+        ],
+        "geometry_and_controls": "7-inch touch LCD,camera with shutter,27 hardware keys:12digits,5nav,home/back,contact/MWI/mute/headset/redial,2volume,speaker.No physical LCD line keys or softkeys.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "gigaset-maxwell-basic",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/gigaset/gigaset-maxwell-basic.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/gigaset-maxwell-basic-preview.png",
+        "sources": [
+          "https://teamwork.gigaset.com/gigawiki/download/attachments/780140938/Maxwellbasic_EN.pdf?api=v2",
+          "https://www.provu.co.uk/products/gigaset/MaxwellBasic/MaxwellBasic-1-large.jpg"
+        ],
+        "geometry_and_controls": "Shared Maxwell trapezoid chassis and broad stand,2.5-inch mono display,2softkeys,no line-key banks,square silver nav,10 dedicated function/audio keys.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "gigaset-maxwell-3",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/gigaset/gigaset-maxwell-3.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/gigaset-maxwell-3-preview.png",
+        "sources": [
+          "https://teamwork.gigaset.com/gigawiki/download/attachments/7405570/PartnerConfigGuide_Gigaset_Maxwell_3_Basic.pdf?api=v2",
+          "https://www.best4systems.co.uk/pdf-manuals/Gigaset/Gigaset%20Maxwell%203%20Data%20Sheet.pdf",
+          "https://www.provu.co.uk/products/gigaset/Maxwell3/Maxwell3-1-large.jpg"
+        ],
+        "geometry_and_controls": "Same real Maxwell chassis,3.5-inch color display,8illuminated keys4each side,two softkeys,ten audio/function controls.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "gigaset-maxwell-4",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/gigaset/gigaset-maxwell-4.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/gigaset-maxwell-4-preview.png",
+        "sources": [
+          "https://teamwork.gigaset.com/gigawiki/download/attachments/895845274/Maxwell4_EN.pdf?api=v2&modificationDate=1675258660000&version=2",
+          "https://www.provu.co.uk/products/gigaset/Maxwell4/Maxwell4-large.jpg"
+        ],
+        "geometry_and_controls": "Same Maxwell chassis,4.3-inch touchscreen,no physical line-key banks or softkeys. Ten function/audio keys and square silver navigation. Manufacturer PDF cached search content available,but direct download redirects login.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "fanvil-i16s",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-i16s.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-i16s-preview.png",
+        "sources": [
+          "https://www.fanvil.com/Uploads/Temp/download/20210913/613eba662e012.pdf",
+          "https://www.fanvil.com/products/p5/sip%20duijiang2/20210921/5030.html"
+        ],
+        "geometry_and_controls": "Audio-only1button i16S,not camera-equipped i16SV or2button02P variant.Aluminum wall station,perforated grille and illuminated call ring.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "fanvil-i31s",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-i31s.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-i31s-preview.png",
+        "sources": [
+          "https://www.fanvil.com/Uploads/Temp/download/20200507/5eb3b70f02aab.pdf"
+        ],
+        "geometry_and_controls": "Tall silver/black doorphone,camera between paired speaker grilles,12-key keypad,RFID CARD panel,1 illuminated call button.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "fanvil-pa2",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-pa2.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-pa2-preview.png",
+        "sources": [
+          "https://www.fanvil.com/products/p8/20230315/8425.html",
+          "https://www.fanvil.com/upload/images/20211228/173062b66z.jpg"
+        ],
+        "geometry_and_controls": "Original PA2 low flanged metal box,front terminal groups SPK/HEADSET,LED/KEY/MIC,LOGIC IN/OUT,barrel DC. Opposite-face Ethernet/video ports not shown.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      },
+      {
+        "model_id": "fanvil-pa3",
+        "svg": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/fanvil/fanvil-pa3.svg",
+        "preview": "/home/administrator/Code/phoenix/library/phoenix-device-library/phoenix_device_library/data/diagrams/previews/fanvil-pa3-preview.png",
+        "sources": [
+          "https://www.fanvil.com/products/p5/wulianwangwangguan_1/20210921/5036.html",
+          "https://www.fanvil.com/upload/images/20211228/16092p8z4f.jpg"
+        ],
+        "geometry_and_controls": "125x31mm front panel aspect:3.5mm LINE IN,SPK/LINEOUT/MIC6terminals,2volume buttons,SIP/NET LED,RJ45,2terminal power,vertical USB.Low top shell and mounting feet.",
+        "limitations": "Front or connection-face illustrative native vector;screen contents illustrative and hidden rear ports omitted. Geometry proportions are visual approximations,not measured CAD. Manufacturer PDF endpoints may time out;primary cached content/product imagery used with distributor photo cross-checks."
+      }
+    ],
+    "px-svg-grandstream-algo-sources": [
+      {
+        "model_id": "ht814",
+        "url": "https://www.grandstream.com/products/gateways-and-atas/analog-telephone-adaptors/product/ht814",
+        "image_urls": [
+          "https://www.grandstream.com/hubfs/Product%20Images/HT/ht814_ports_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/HT/ht814_front_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/HT/ht814_ports_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/HT/ht814_front_web-website.png"
+        ],
+        "shape_and_control_notes": "Four FXS + two Ethernet; seven cyan status indicators. Sloping rectangular original HT814."
+      },
+      {
+        "model_id": "ht818",
+        "url": "https://www.grandstream.com/products/gateways-and-atas/analog-telephone-adaptors/product/ht818",
+        "image_urls": [
+          "https://www.grandstream.com/hubfs/Product%20Images/HT/ht818_front_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/HT/ht818_ports_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/HT/ht818_front_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/HT/ht818_ports_web-website.png"
+        ],
+        "shape_and_control_notes": "Eight FXS + two Ethernet; eleven cyan status indicators."
+      },
+      {
+        "model_id": "dp750",
+        "url": "https://www.grandstream.com/products/ip-voice-telephony/dect-cordless/product/dp750",
+        "image_urls": [
+          "https://www.grandstream.com/hubfs/Product%20Images/DP/dp750_front_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/DP/DP750/DP750-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/DP/DP750/DP750_720_combination-2-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/DP/dp750_front_web-website.png"
+        ],
+        "shape_and_control_notes": "Landscape black base, five lower strip indicators and top paging button."
+      },
+      {
+        "model_id": "dp752",
+        "url": "https://www.grandstream.com/products/ip-voice-telephony/dect-cordless/product/dp752",
+        "image_urls": [
+          "https://www.grandstream.com/hubfs/Product%20Images/DP/dp752_front_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/DP/dp752_right_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/DP/dp752_combo_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/DP/dp752_front_web-website.png"
+        ],
+        "shape_and_control_notes": "Upright rectangular base, three top LEDs and central paging button, low pedestal."
+      },
+      {
+        "model_id": "grp2634",
+        "url": "https://www.grandstream.com/products/ip-voice-telephony/carrier-grade-ip-phones/grp-series-professional-ip-phones/product/grp2634",
+        "image_urls": [
+          "https://www.grandstream.com/hubfs/Product%20Images/GRP/GRP2634/GRP2634_frontv2_web.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/GRP/GRP2634/grp2634_feature_web.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/GRP/GRP2634/GRP2634_leftv2_web.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/GRP/GRP2634/GRP2634_side_web.png"
+        ],
+        "shape_and_control_notes": "8physical line keys (4per side),4softkeys,10paper label MPKs (5per side),12numeric keys."
+      },
+      {
+        "model_id": "grp2670",
+        "url": "https://www.grandstream.com/products/ip-voice-telephony/carrier-grade-ip-phones/grp-series-professional-ip-phones/product/grp2670",
+        "image_urls": [
+          "https://www.grandstream.com/hubfs/Product%20Images/GRP/GRP2670/GRP2670_frontv2.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/GRP/GRP2670/GRP2670_key_features_thumbnail.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/GRP/GRP2670/GRP2670_leftv2.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/GRP/GRP2670/GRP2670_side.png"
+        ],
+        "shape_and_control_notes": "Large7inch touchscreen,12virtual line tiles; no physical line keys;12key dialpad, navigation right."
+      },
+      {
+        "model_id": "gds3710",
+        "url": "https://www.grandstream.com/products/facility-management/facility-access-systems/product/gds3710",
+        "image_urls": [
+          "https://www.grandstream.com/hubfs/Product%20Images/GDS/gds3710_product_page.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/GDS/gds3710_right_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/GDS/gds3710_left_web-website.png",
+          "https://www.grandstream.com/hubfs/Product%20Images/GDS/gds3710_product_page.png"
+        ],
+        "shape_and_control_notes": "Metal door station, circular camera top,3x4keypad,RFID,call bar,lower perforated speaker."
+      },
+      {
+        "model_id": "algo-8186",
+        "url": "https://www.algosolutions.com/product/8186-ip-horn-speaker/",
+        "image_urls": [
+          "https://www.algosolutions.com/wp-content/uploads/2021/06/Algo_8186_Right_Front_Angle_Web.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2021/06/Algo_8186_Right_Front_Angle_Web.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2021/07/Algo_8186_Left_Side_Angle_Web-e1631124037841.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2023/03/PO_8186.jpg"
+        ],
+        "shape_and_control_notes": "Rectangular flared gray horn,central driver,rear electronics barrel,mounting yoke."
+      },
+      {
+        "model_id": "algo-8188",
+        "url": "https://www.algosolutions.com/product/8188-ip-ceiling-speaker/",
+        "image_urls": [
+          "https://www.algosolutions.com/wp-content/uploads/2021/07/Algo_8188_Straight_Forward_White_Web-scaled.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2021/07/Algo_8188_Straight_Forward_White_Web-scaled.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2021/07/Algo_8188_Straight_Forward_Side_Right_Web-scaled.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2023/03/PO_8188.jpg"
+        ],
+        "shape_and_control_notes": "Round flush white speaker with perforated grille; no exposed phone controls."
+      },
+      {
+        "model_id": "algo-8198",
+        "url": "https://www.algosolutions.com/product/8198-ip-poe-ceiling-speaker/",
+        "image_urls": [
+          "https://www.algosolutions.com/wp-content/uploads/2025/07/8198-BackPort-Profile-Updated.png",
+          "https://www.algosolutions.com/wp-content/uploads/2021/07/8198-BackPort-Detail-20250515A.png",
+          "https://www.algosolutions.com/wp-content/uploads/2021/07/8198-speakers-back-to-back.png",
+          "https://www.algosolutions.com/wp-content/uploads/2021/06/8198-Diagram-website.png"
+        ],
+        "shape_and_control_notes": "Same front round flush speaker family; PoE+ rear with satellite outputs hidden in front view."
+      },
+      {
+        "model_id": "algo-8039",
+        "url": "https://www.algosolutions.com/product/8039-ip-video-mullion-intercom/",
+        "image_urls": [
+          "https://www.algosolutions.com/wp-content/uploads/2026/07/Algo-8039-Front-Flush-NO-ILLUMINATION-20260805-DIGITAL-WHITE-BKGND.png",
+          "https://www.algosolutions.com/wp-content/uploads/2026/07/Algo-8039-Front-Flush-NO-ILLUMINATION-20260805-DIGITAL-WHITE-BKGND.png",
+          "https://www.algosolutions.com/wp-content/uploads/2026/07/Algo-8039-Right-Oblique-ILLUMINATION-20260805-DIGITAL-WHITE-BKGND.png",
+          "https://www.algosolutions.com/wp-content/uploads/2026/07/Algo-8039-Left-Flush-20260806-DIGITAL-WHITE-BKGND.png"
+        ],
+        "shape_and_control_notes": "Narrow mullion metal video intercom,camera,speaker grille,2x6keypad,single call button."
+      },
+      {
+        "model_id": "algo-8128",
+        "url": "https://www.algosolutions.com/product/8128-ip-visual-alerter/",
+        "image_urls": [
+          "https://www.algosolutions.com/wp-content/uploads/2021/07/Algo_8128_Straight_Forward_adobespark-1.png",
+          "https://www.algosolutions.com/wp-content/uploads/2021/07/Algo_8128_Straight_Forward_Light_On_Web.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2025/07/Algo-8128-0471_Updated.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2025/08/8128-strobe-plus-lens-covers.png"
+        ],
+        "shape_and_control_notes": "Square base,circular clear Fresnel strobe lens,two side screws."
+      },
+      {
+        "model_id": "algo-8138",
+        "url": "https://www.algosolutions.com/product/8138-ip-color-visual-alerter/",
+        "image_urls": [
+          "https://www.algosolutions.com/wp-content/uploads/2021/12/Manual-Edited-4-Amber-Norays-copy-782x782.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2021/12/Manual-Edited-4-Amber-Norays-copy.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2021/12/Manual-Edited-4-Amber-Norays-copy.jpg",
+          "https://www.algosolutions.com/wp-content/uploads/2021/12/Manual-Edited-6-Red-copy.jpg"
+        ],
+        "shape_and_control_notes": "Same circular lens/square base family,multicolor LEDs shown amber."
+      }
+    ]
+  }
+}

@@ -1,0 +1,359 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="algo-8028-title algo-8028-desc">
+  <title id="algo-8028-title">Algo 8028 SIP Doorphone Intercom</title>
+  <desc id="algo-8028-desc">Hardware-accurate vector diagram of the Algo 8028 SIP Doorphone Intercom featuring a rugged brushed stainless-steel faceplate mounted in a dark gray surface-mount bezel frame, 2 security screws at top and bottom center, precision acoustic speaker grille (circular perforated transducer baffle behind diagonal stainless slots), microphone aperture, ALGO wordmark in the center, prominent backlit tactile Call push button (id="physical-key-1") with telephone handset icon, and the companion indoor PoE Controller module below.</desc>
+
+  <defs>
+    <!-- Dark Charcoal-Gray Surface-Mount Bezel Frame Gradient -->
+    <linearGradient id="bezelFrame8028" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#363a42"/>
+      <stop offset="50%" stop-color="#23262c"/>
+      <stop offset="100%" stop-color="#14161a"/>
+    </linearGradient>
+
+    <!-- Brushed Stainless-Steel Faceplate Gradient -->
+    <linearGradient id="stainlessPlate8028" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef1f5"/>
+      <stop offset="22%" stop-color="#d8dde4"/>
+      <stop offset="46%" stop-color="#c3c9d3"/>
+      <stop offset="68%" stop-color="#e3e7ed"/>
+      <stop offset="88%" stop-color="#c9cfd8"/>
+      <stop offset="100%" stop-color="#b2b9c4"/>
+    </linearGradient>
+
+    <!-- Horizontal Metallic Sheen Overlay -->
+    <linearGradient id="stainlessSheen8028" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="18%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="85%" stop-color="#0f172a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <!-- Dark Charcoal Call-Button Pod Escutcheon Gradient -->
+    <linearGradient id="callPodGrad8028" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d3138"/>
+      <stop offset="50%" stop-color="#1e2126"/>
+      <stop offset="100%" stop-color="#14161a"/>
+    </linearGradient>
+
+    <!-- Tactile Call Button Surface Gradient -->
+    <radialGradient id="callBtnFaceGrad" cx="45%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#333842"/>
+      <stop offset="65%" stop-color="#1e2229"/>
+      <stop offset="100%" stop-color="#12151a"/>
+    </radialGradient>
+
+    <!-- Stainless Screw Head Gradient -->
+    <radialGradient id="securityScrewGrad" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+
+    <!-- Perforated Speaker Mesh Pattern Inside Acoustic Circle -->
+    <pattern id="perfMesh8028" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.1" fill="#0d1015"/>
+      <circle cx="9" cy="9" r="2.1" fill="#0d1015"/>
+    </pattern>
+
+    <!-- Drop Shadows & Backlit Call Button Glow -->
+    <filter id="chassisShadow8028" x="-12%" y="-10%" width="124%" height="126%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.38"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#0f172a" flood-opacity="0.22"/>
+    </filter>
+
+    <filter id="callBacklightGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- 1. ALGO 8028 OUTDOOR STAINLESS-STEEL DOORPHONE INTERCOM STATION         -->
+  <!-- ======================================================================= -->
+  <g id="algo-8028-door-station" filter="url(#chassisShadow8028)">
+
+    <!-- Dark Gray Surface-Mount Weatherproof Outer Bezel Box (x=210..710, y=32..562) -->
+    <rect x="210" y="32" width="500" height="530" rx="22" fill="url(#bezelFrame8028)" stroke="#0f1115" stroke-width="2.4"/>
+    <!-- Inner Molded Gasket Lip Around Stainless Plate -->
+    <rect x="220" y="42" width="480" height="510" rx="15" fill="#121418" stroke="#475569" stroke-width="1.2"/>
+
+    <!-- Brushed Stainless-Steel Front Faceplate (x=228..692, y=50..544) -->
+    <rect x="228" y="50" width="464" height="494" rx="10" fill="url(#stainlessPlate8028)" stroke="#94a3b8" stroke-width="1.6"/>
+    <rect x="228" y="50" width="464" height="494" rx="10" fill="url(#stainlessSheen8028)"/>
+
+    <!-- Fine Horizontal Brushed Stainless-Steel Grain Lines -->
+    <g stroke="#ffffff" stroke-opacity="0.28" stroke-width="0.7">
+      <line x1="232" y1="78" x2="688" y2="78"/>
+      <line x1="232" y1="116" x2="688" y2="116"/>
+      <line x1="232" y1="154" x2="688" y2="154"/>
+      <line x1="232" y1="192" x2="688" y2="192"/>
+      <line x1="232" y1="230" x2="688" y2="230"/>
+      <line x1="232" y1="268" x2="688" y2="268"/>
+      <line x1="232" y1="306" x2="688" y2="306"/>
+      <line x1="232" y1="344" x2="688" y2="344"/>
+      <line x1="232" y1="382" x2="688" y2="382"/>
+      <line x1="232" y1="420" x2="688" y2="420"/>
+      <line x1="232" y1="458" x2="688" y2="458"/>
+      <line x1="232" y1="496" x2="688" y2="496"/>
+      <line x1="232" y1="526" x2="688" y2="526"/>
+    </g>
+
+    <!-- Specular Bevel Highlight Around Stainless Perimeter -->
+    <rect x="230" y="52" width="460" height="490" rx="9" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- 2 COUNTERSUNK STAINLESS SCREWS (Top & Bottom Center, Matching Photo)  -->
+    <!-- ===================================================================== -->
+    <g id="security-mounting-screws">
+      <!-- Top Countersunk Screw at (460, 96) -->
+      <g id="screw-top" transform="translate(460, 96)">
+        <!-- Countersunk Bevel Ring in Stainless Plate -->
+        <circle cx="0" cy="0" r="16" fill="#94a3b8" stroke="#ffffff" stroke-width="1"/>
+        <circle cx="0" cy="0" r="13" fill="url(#securityScrewGrad)" stroke="#475569" stroke-width="1.2"/>
+        <!-- Crisp Phillips / Cross Drive Recess Matching Reference Photo -->
+        <path d="M -6.5 0 H 6.5 M 0 -6.5 V 6.5" stroke="#1e293b" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+      </g>
+
+      <!-- Bottom Countersunk Screw at (460, 498) -->
+      <g id="screw-bottom" transform="translate(460, 498)">
+        <circle cx="0" cy="0" r="16" fill="#94a3b8" stroke="#ffffff" stroke-width="1"/>
+        <circle cx="0" cy="0" r="13" fill="url(#securityScrewGrad)" stroke="#475569" stroke-width="1.2"/>
+        <path d="M -6.5 0 H 6.5 M 0 -6.5 V 6.5" stroke="#1e293b" stroke-width="2.6" stroke-linecap="round"/>
+        <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- PRECISION SPEAKER GRILLE (13 Rounded Diagonal Slots Cut in Stainless) -->
+    <!-- ===================================================================== -->
+    <g id="speaker-grille-assembly">
+      <!-- Clip Path Defining the Exact 13 Rounded-Pill Diagonal Laser-Cut Slots -->
+      <!-- Keeps the Brushed Stainless-Steel Faceplate 100% Clean Between Slots! -->
+      <clipPath id="diagonalSlotsClip8028">
+        <g>
+          <!-- 13 Precision 45-Degree Rounded Pill Slots (Exact Match to 8028 Photo) -->
+          <line x1="286" y1="398" x2="316" y2="428" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="286" y1="366" x2="348" y2="428" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="286" y1="334" x2="380" y2="428" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="286" y1="302" x2="412" y2="428" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="286" y1="270" x2="444" y2="428" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="286" y1="238" x2="476" y2="428" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="286" y1="206" x2="494" y2="414" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="300" y1="188" x2="494" y2="382" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="316" y1="172" x2="494" y2="350" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="348" y1="172" x2="494" y2="318" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="380" y1="172" x2="494" y2="286" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="412" y1="172" x2="494" y2="254" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="444" y1="172" x2="494" y2="222" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+          <line x1="476" y1="172" x2="494" y2="190" stroke="#000" stroke-width="9" stroke-linecap="round"/>
+        </g>
+      </clipPath>
+
+      <!-- Subtle Bottom-Right Bevel Highlight on the Laser-Cut Stainless Slot Edges -->
+      <g stroke="#ffffff" stroke-opacity="0.55" stroke-width="9.2" stroke-linecap="round">
+        <line x1="287" y1="399" x2="317" y2="429"/>
+        <line x1="287" y1="367" x2="349" y2="429"/>
+        <line x1="287" y1="335" x2="381" y2="429"/>
+        <line x1="287" y1="303" x2="413" y2="429"/>
+        <line x1="287" y1="271" x2="445" y2="429"/>
+        <line x1="287" y1="239" x2="477" y2="429"/>
+        <line x1="287" y1="207" x2="495" y2="415"/>
+        <line x1="301" y1="189" x2="495" y2="383"/>
+        <line x1="317" y1="173" x2="495" y2="351"/>
+        <line x1="349" y1="173" x2="495" y2="319"/>
+        <line x1="381" y1="173" x2="495" y2="287"/>
+        <line x1="413" y1="173" x2="495" y2="255"/>
+        <line x1="445" y1="173" x2="495" y2="223"/>
+        <line x1="477" y1="173" x2="495" y2="191"/>
+      </g>
+
+      <!-- Dark Precision Laser-Cut Diagonal Slots with Rounded Ends -->
+      <g stroke="#181b22" stroke-width="8.8" stroke-linecap="round">
+        <line x1="286" y1="398" x2="316" y2="428"/>
+        <line x1="286" y1="366" x2="348" y2="428"/>
+        <line x1="286" y1="334" x2="380" y2="428"/>
+        <line x1="286" y1="302" x2="412" y2="428"/>
+        <line x1="286" y1="270" x2="444" y2="428"/>
+        <line x1="286" y1="238" x2="476" y2="428"/>
+        <line x1="286" y1="206" x2="494" y2="414"/>
+        <line x1="300" y1="188" x2="494" y2="382"/>
+        <line x1="316" y1="172" x2="494" y2="350"/>
+        <line x1="348" y1="172" x2="494" y2="318"/>
+        <line x1="380" y1="172" x2="494" y2="286"/>
+        <line x1="412" y1="172" x2="494" y2="254"/>
+        <line x1="444" y1="172" x2="494" y2="222"/>
+        <line x1="476" y1="172" x2="494" y2="190"/>
+      </g>
+
+      <!-- Deep Dark Interior Acoustic Chamber Inside Center of Slots -->
+      <g stroke="#090b0e" stroke-width="5.6" stroke-linecap="round">
+        <line x1="286" y1="398" x2="316" y2="428"/>
+        <line x1="286" y1="366" x2="348" y2="428"/>
+        <line x1="286" y1="334" x2="380" y2="428"/>
+        <line x1="286" y1="302" x2="412" y2="428"/>
+        <line x1="286" y1="270" x2="444" y2="428"/>
+        <line x1="286" y1="238" x2="476" y2="428"/>
+        <line x1="286" y1="206" x2="494" y2="414"/>
+        <line x1="300" y1="188" x2="494" y2="382"/>
+        <line x1="316" y1="172" x2="494" y2="350"/>
+        <line x1="348" y1="172" x2="494" y2="318"/>
+        <line x1="380" y1="172" x2="494" y2="286"/>
+        <line x1="412" y1="172" x2="494" y2="254"/>
+        <line x1="444" y1="172" x2="494" y2="222"/>
+        <line x1="476" y1="172" x2="494" y2="190"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- CHAMFERED ESCUTCHEON POD: MICROPHONE GRILLE, ALGO LOGO & CALL BUTTON  -->
+    <!-- ===================================================================== -->
+    <g id="call-button-module">
+      <!-- Raised Chamfered Dark-Charcoal Polymer Pod (x=526..644, y=166..428) -->
+      <polygon points="526,166 610,166 644,200 644,398 614,428 526,428"
+               fill="url(#callPodGrad8028)" stroke="#0f1115" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Crisp Inner Chamfer Highlight -->
+      <polygon points="529,169 608,169 641,202 641,396 612,425 529,425"
+               fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" stroke-linejoin="round"/>
+
+      <!-- Upper Microphone Louver Slots + Dedicated Microphone Pinhole Aperture -->
+      <g id="microphone-aperture" stroke="#08090c" stroke-width="7.5" stroke-linecap="round">
+        <line x1="546" y1="206" x2="564" y2="188"/>
+        <line x1="546" y1="232" x2="590" y2="188"/>
+        <line x1="546" y1="258" x2="612" y2="192"/>
+        <line x1="564" y1="266" x2="620" y2="210"/>
+        <line x1="590" y1="266" x2="620" y2="236"/>
+      </g>
+      <!-- Precision Omnidirectional Microphone Pinhole Sensor -->
+      <circle cx="614" cy="264" r="4" fill="#050608" stroke="#334155" stroke-width="1"/>
+
+      <!-- Molded ALGO Wordmark in the Center of Escutcheon Pod (Above Call Button) -->
+      <text x="585" y="302" fill="#94a3b8" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="18.5" font-weight="900" font-style="italic" text-anchor="middle" letter-spacing="2.2">ALGO</text>
+
+      <!-- ================================================================= -->
+      <!-- PROGRAMMABLE TACTILE CALL PUSH BUTTON (id="physical-key-1")       -->
+      <!-- ================================================================= -->
+      <g id="physical-key-1" data-key-id="physical-key-1" transform="translate(585, 366)" style="cursor: pointer;">
+        <title>Call Push Button (Key 1)</title>
+        <!-- Outer Recessed Bezel Ring in Escutcheon Pod -->
+        <circle cx="0" cy="0" r="44" fill="#0d0f13" stroke="#333842" stroke-width="1.5"/>
+
+        <!-- Illuminated Cyan-White LED Backlight Ring Around Tactile Call Button -->
+        <circle cx="0" cy="0" r="39" fill="none" stroke="#38bdf8" stroke-width="3.2" filter="url(#callBacklightGlow)"/>
+        <circle cx="0" cy="0" r="39" fill="none" stroke="#e0f2fe" stroke-width="1.2"/>
+
+        <!-- Tactile Silicon-Rubber Call Button Cap -->
+        <circle cx="0" cy="0" r="35" fill="url(#callBtnFaceGrad)" stroke="#475569" stroke-width="1.2"/>
+
+        <!-- Crisp Illuminated Telephone Handset Receiver Icon in Center of Button (Rule 5) -->
+        <g transform="rotate(-38) scale(1.15)" filter="url(#callBacklightGlow)">
+          <path d="M -11 -2.5 C -6 -9.5, 6 -9.5, 11 -2.5" fill="none" stroke="#f8fafc" stroke-width="3.6" stroke-linecap="round"/>
+          <rect x="-14" y="-3" width="6.5" height="7.5" rx="1.8" fill="#f8fafc"/>
+          <rect x="7.5" y="-3" width="6.5" height="7.5" rx="1.8" fill="#f8fafc"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Subtle Laser-Etched Model Identification at Bottom-Left of Stainless Plate -->
+    <text x="256" y="524" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1.4">ALGO 8028 SIP DOORPHONE</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 2. ALGO 8028 INDOOR PoE DIGITAL CONTROLLER MODULE (Front Bezel View)    -->
+  <!--    Shows RESET, PoE RJ45 Jack, 4 Status LEDs (Power, Call, Link, Door   -->
+  <!--    Unlock), 2-Wire Digital Link & Door Strike Relay Terminals           -->
+  <!-- ======================================================================= -->
+  <g id="algo-8028-indoor-controller" transform="translate(150, 622)" filter="url(#chassisShadow8028)">
+    <!-- Section Title Label -->
+    <text x="12" y="-12" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.4">INDOOR PoE CONTROLLER MODULE (MODEL 8028)</text>
+
+    <!-- Extruded Aluminum Side Channels -->
+    <rect x="0" y="8" width="18" height="148" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+    <rect x="602" y="8" width="18" height="148" rx="4" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+
+    <!-- Matte Black Anodized Controller Faceplate (596 x 164) -->
+    <rect x="12" y="0" width="596" height="164" rx="14" fill="url(#bezelFrame8028)" stroke="#3b4250" stroke-width="1.8"/>
+    <rect x="16" y="4" width="588" height="156" rx="11" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- 4 Corner Torx Screws -->
+    <g fill="#14171c" stroke="#3f4654" stroke-width="1.4">
+      <circle cx="36" cy="26" r="9.5"/><circle cx="36" cy="26" r="4" fill="#07080a"/>
+      <circle cx="36" cy="138" r="9.5"/><circle cx="36" cy="138" r="4" fill="#07080a"/>
+      <circle cx="584" cy="26" r="9.5"/><circle cx="584" cy="26" r="4" fill="#07080a"/>
+      <circle cx="584" cy="138" r="9.5"/><circle cx="584" cy="138" r="4" fill="#07080a"/>
+    </g>
+
+    <!-- 1. RESET Button -->
+    <g id="controller-reset" transform="translate(82, 86)">
+      <text x="0" y="-12" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle" letter-spacing="0.5">RESET</text>
+      <circle cx="0" cy="4" r="6" fill="#07080a" stroke="#475569" stroke-width="1.4"/>
+      <circle cx="0" cy="4" r="2.5" fill="#1e293b"/>
+    </g>
+
+    <!-- 2. Shielded PoE RJ45 Ethernet Port -->
+    <g id="controller-poe-lan" transform="translate(122, 42)">
+      <rect x="0" y="0" width="82" height="76" rx="4" fill="#cbd5e1" stroke="#090b0e" stroke-width="2"/>
+      <path d="M 26 8 H 56 V 20 H 68 V 64 H 14 V 20 H 26 Z" fill="#080a0f" stroke="#334155" stroke-width="1"/>
+      <g stroke="#eab308" stroke-width="2" stroke-linecap="round">
+        <line x1="22" y1="20" x2="22" y2="34"/>
+        <line x1="27.5" y1="20" x2="27.5" y2="34"/>
+        <line x1="33" y1="20" x2="33" y2="34"/>
+        <line x1="38.5" y1="20" x2="38.5" y2="34"/>
+        <line x1="44" y1="20" x2="44" y2="34"/>
+        <line x1="49.5" y1="20" x2="49.5" y2="34"/>
+        <line x1="55" y1="20" x2="55" y2="34"/>
+        <line x1="60.5" y1="20" x2="60.5" y2="34"/>
+      </g>
+      <rect x="6" y="63" width="14" height="8" rx="1.2" fill="#eab308"/>
+      <rect x="62" y="63" width="14" height="8" rx="1.2" fill="#22c55e"/>
+      <text x="41" y="96" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">PoE LAN</text>
+    </g>
+
+    <!-- 3. 4 Status LEDs with Silkscreened Icons (Power, Phone/SIP, Intercom Link, Door Strike Unlock) -->
+    <!--    Exact Match to Algo 8028 Controller in Reference Photo -->
+    <g id="controller-status-leds" transform="translate(248, 86)">
+      <!-- LED 1: Power Standby Icon -->
+      <g id="led-power" transform="translate(0, 0)">
+        <path d="M -5.5 -26 A 7.5 7.5 0 1 0 5.5 -26" fill="none" stroke="#f1f5f9" stroke-width="2" stroke-linecap="round"/>
+        <line x1="0" y1="-31" x2="0" y2="-21" stroke="#f1f5f9" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="0" cy="4" r="6.5" fill="#22c55e" stroke="#86efac" stroke-width="1.2"/>
+      </g>
+
+      <!-- LED 2: Phone Handset (SIP Registration / Active Call) Icon -->
+      <g id="led-sip-call" transform="translate(36, 0)">
+        <g transform="translate(0, -22) rotate(-35)">
+          <path d="M -6 -1 C -3.5 -5, 3.5 -5, 6 -1" fill="none" stroke="#f1f5f9" stroke-width="2.2" stroke-linecap="round"/>
+          <rect x="-8" y="-1.5" width="3.8" height="4.2" rx="1" fill="#f1f5f9"/>
+          <rect x="4.2" y="-1.5" width="3.8" height="4.2" rx="1" fill="#f1f5f9"/>
+        </g>
+        <circle cx="0" cy="4" r="6.5" fill="#0ea5e9" stroke="#38bdf8" stroke-width="1.2"/>
+      </g>
+
+      <!-- LED 3: Door Station Digital Link Icon -->
+      <g id="led-door-link" transform="translate(72, 0)">
+        <rect x="-7" y="-30" width="14" height="16" rx="2" fill="none" stroke="#f1f5f9" stroke-width="1.8"/>
+        <circle cx="0" cy="-20" r="2.2" fill="#f1f5f9"/>
+        <line x1="-3.5" y1="-25" x2="3.5" y2="-25" stroke="#f1f5f9" stroke-width="1.5"/>
+        <circle cx="0" cy="4" r="6.5" fill="#22c55e" stroke="#86efac" stroke-width="1.2"/>
+      </g>
+
+      <!-- LED 4: Door Relay Unlock Padlock Icon -->
+      <g id="led-door-unlock" transform="translate(108, 0)">
+        <rect x="-6.5" y="-23" width="13" height="9.5" rx="1.8" fill="#f1f5f9"/>
+        <path d="M -3.5 -23 V -27.5 A 4 4 0 0 1 4.5 -27.5" fill="none" stroke="#f1f5f9" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="0" cy="4" r="6.5" fill="#334155" stroke="#64748b" stroke-width="1.2"/>
+      </g>
+    </g>
+
+    <!-- 4. ALGO MODEL 8028 Silkscreen Badge (Right Side of Controller, Matching Photo) -->
+    <g id="controller-algo-badge" transform="translate(492, 68)">
+      <text x="0" y="0" fill="#f8fafc" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="900" font-style="italic" text-anchor="middle" letter-spacing="2">ALGO</text>
+      <text x="0" y="18" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" letter-spacing="1.2">MODEL 8028</text>
+      <text x="0" y="46" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle" letter-spacing="0.6">DOOR RELAY &amp; 2-WIRE LINK</text>
+    </g>
+  </g>
+</svg>

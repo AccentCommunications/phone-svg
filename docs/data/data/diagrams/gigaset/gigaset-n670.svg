@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="gigaset-n670-title gigaset-n670-desc">
+  <title id="gigaset-n670-title">Gigaset N670 IP PRO Single/Mini-Multicell DECT Base Station</title>
+  <desc id="gigaset-n670-desc">Front-view 1:1 hardware-accurate vector diagram of the Gigaset N670 IP PRO DECT base station featuring a vertical rounded-rectangle matte-white architectural enclosure, upper horizontal parting seam, subtle lower-middle sculpted contour with central rounded-square control button, Gigaset PRO branding, and dual glowing front status LED light pipes.</desc>
+
+  <defs>
+    <!-- Soft Ambient Chassis Drop Shadow -->
+    <filter id="n670ChassisShadow" x="-16%" y="-10%" width="132%" height="128%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.20"/>
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.13"/>
+    </filter>
+
+    <!-- Status LED Glow Filter -->
+    <filter id="n670LedGlow" x="-60%" y="-40%" width="220%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Outer Molded Side & Perimeter Shell Gradient -->
+    <linearGradient id="n670OuterRimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e5e9f0"/>
+      <stop offset="6%" stop-color="#f2f5f9"/>
+      <stop offset="88%" stop-color="#dde3ec"/>
+      <stop offset="96%" stop-color="#c6cfdc"/>
+      <stop offset="100%" stop-color="#9aa5b6"/>
+    </linearGradient>
+
+    <!-- Main Matte-White Front Face Vertical Gradient -->
+    <linearGradient id="n670FrontFaceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="4%" stop-color="#f8fafc"/>
+      <stop offset="18%" stop-color="#f1f4f8"/>
+      <stop offset="84%" stop-color="#eaeff5"/>
+      <stop offset="95%" stop-color="#dde3ec"/>
+      <stop offset="100%" stop-color="#c6d0de"/>
+    </linearGradient>
+
+    <!-- Subtle Horizontal Roll-Over Sheen Across Vertical Body -->
+    <linearGradient id="n670HorizSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.50"/>
+      <stop offset="3.5%" stop-color="#ffffff" stop-opacity="0.80"/>
+      <stop offset="10%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="90%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="96.5%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.50"/>
+    </linearGradient>
+
+    <!-- Center Rounded-Square Control Button Pillow Gradient -->
+    <linearGradient id="n670ButtonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e3e8f0"/>
+      <stop offset="38%" stop-color="#eef2f7"/>
+      <stop offset="75%" stop-color="#f7f9fc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+
+    <!-- Dual Status LED Light-Pipe Housing Gradient -->
+    <linearGradient id="n670LightPipeSlotGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <!-- Active Green LED Core Gradient (Single-Cell / Mini-Multicell Ready) -->
+    <linearGradient id="n670GreenLedGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="40%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+
+    <!-- Ground Shadow Base -->
+    <radialGradient id="n670FloorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#0f172a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Grounding Contact Shadow Under Vertical Enclosure -->
+  <ellipse cx="460" cy="748" rx="215" ry="12" fill="url(#n670FloorShadow)"/>
+
+  <!-- ======================================================================= -->
+  <!-- GIGASET N670 IP PRO DECT BASE STATION HARDWARE ENCLOSURE                -->
+  <!-- ======================================================================= -->
+  <g id="gigaset-n670-chassis" filter="url(#n670ChassisShadow)">
+
+    <!-- 1. OUTER CHAMFERED SHELL CONTOUR (x=256..664, y=92..746) -->
+    <rect x="256" y="92" width="408" height="654" rx="40"
+          fill="url(#n670OuterRimGrad)" stroke="#c0c9d6" stroke-width="1.2"/>
+
+    <!-- 2. MAIN MATTE-WHITE FRONT PANEL (x=263..657, y=97..742) -->
+    <rect x="263" y="97" width="394" height="645" rx="35"
+          fill="url(#n670FrontFaceGrad)"/>
+    <rect x="263" y="97" width="394" height="645" rx="35"
+          fill="url(#n670HorizSheen)"/>
+
+    <!-- Left & Right Vertical Roll-Over Specular Ridge Highlights (Matching Ref Photo) -->
+    <path d="M 267 132 V 706" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.88"/>
+    <path d="M 653 132 V 706" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+    <path d="M 298 99 H 622" stroke="#ffffff" stroke-width="2.0" stroke-linecap="round" opacity="0.92"/>
+
+    <!-- ===================================================================== -->
+    <!-- 3. UPPER HORIZONTAL PARTING SEAM (y=206, Signature N670/N870 Cap)     -->
+    <!-- ===================================================================== -->
+    <g id="upper-cap-parting-seam">
+      <!-- Outer Side Step Notches at Seam Ends -->
+      <line x1="256" y1="206" x2="264" y2="206" stroke="#7c8798" stroke-width="1.8"/>
+      <line x1="656" y1="206" x2="664" y2="206" stroke="#7c8798" stroke-width="1.8"/>
+
+      <!-- Main Horizontal Recessed Seam Groove Across Face -->
+      <line x1="263" y1="205.5" x2="657" y2="205.5" stroke="#8e99aa" stroke-width="1.4"/>
+      <!-- Bottom Edge Specular Catch-Light Along Seam -->
+      <line x1="265" y1="207.2" x2="655" y2="207.2" stroke="#ffffff" stroke-width="1.4" opacity="0.9"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 4. GIGASET BRANDING (Upper-Right Wordmark Matching Reference Photo)   -->
+    <!-- ===================================================================== -->
+    <!-- Upper-Right 'Gigaset' Wordmark Below Seam (Exact Match to Reference Photo) -->
+    <g id="gigaset-upper-wordmark" transform="translate(556, 244)">
+      <text x="0" y="0"
+            font-family="'Helvetica Neue', 'Arial', sans-serif"
+            font-size="18.5"
+            font-weight="700"
+            letter-spacing="-0.4"
+            fill="#3f4650">G&#305;gaset</text>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. CENTRAL ROUNDED-SQUARE FUNCTION / PAGING / RESET KEY (x=460,y=566) -->
+    <!-- ===================================================================== -->
+    <g id="btn-function-reset" transform="translate(460, 566)">
+      <!-- Outer White Bevel Catch-Light -->
+      <rect x="-31.5" y="-31.5" width="63" height="63" rx="13.5"
+            fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.9"/>
+
+      <!-- Fine Dark Recessed Parting Gap Around Key -->
+      <rect x="-30" y="-30" width="60" height="60" rx="12.5"
+            fill="#64748b" stroke="#475569" stroke-width="0.8"/>
+
+      <!-- Flush Molded Rounded-Square Key Cap with Subtle Pillow Shading -->
+      <rect x="-28.8" y="-28.8" width="57.6" height="57.6" rx="11.5"
+            fill="url(#n670ButtonGrad)" stroke="#d0d8e4" stroke-width="0.9"/>
+
+      <!-- Inner Soft Specular Rim on Key Cap -->
+      <rect x="-26.5" y="-26.5" width="53" height="53" rx="10"
+            fill="none" stroke="#ffffff" stroke-width="1.1" opacity="0.75"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. DUAL FRONT STATUS LED INDICATORS (Power/LAN & DECT/Sync Status)    -->
+    <!-- ===================================================================== -->
+    <g id="status-leds">
+      <!-- Left Status LED Light-Pipe Slot (Power / LAN Status - x=436) -->
+      <g id="led-power-lan" transform="translate(436, 718)">
+        <!-- Recessed Light-Pipe Bezel Channel -->
+        <path d="M -6 -24
+                 C -6 -27.5, 6 -27.5, 6 -24
+                 V 25
+                 H -6 Z"
+              fill="#cbd5e1"/>
+        <!-- Smoked Translucent Light-Pipe Housing -->
+        <path d="M -4.8 -23
+                 C -4.8 -26, 4.8 -26, 4.8 -23
+                 V 24.5
+                 H -4.8 Z"
+              fill="url(#n670LightPipeSlotGrad)" stroke="#1e293b" stroke-width="0.8"/>
+        <!-- Glowing Green LED Light Pipe Core -->
+        <rect x="-2.6" y="-20" width="5.2" height="36" rx="2.6"
+              fill="url(#n670GreenLedGrad)" filter="url(#n670LedGlow)" opacity="0.95"/>
+        <rect x="-1.2" y="-17" width="2.4" height="26" rx="1.2"
+              fill="#dcfce7" opacity="0.85"/>
+      </g>
+
+      <!-- Right Status LED Light-Pipe Slot (DECT / Role Sync Status - x=484) -->
+      <g id="led-dect-sync" transform="translate(484, 718)">
+        <!-- Recessed Light-Pipe Bezel Channel -->
+        <path d="M -6 -24
+                 C -6 -27.5, 6 -27.5, 6 -24
+                 V 25
+                 H -6 Z"
+              fill="#cbd5e1"/>
+        <!-- Smoked Translucent Light-Pipe Housing -->
+        <path d="M -4.8 -23
+                 C -4.8 -26, 4.8 -26, 4.8 -23
+                 V 24.5
+                 H -4.8 Z"
+              fill="url(#n670LightPipeSlotGrad)" stroke="#1e293b" stroke-width="0.8"/>
+        <!-- Glowing Green LED Light Pipe Core -->
+        <rect x="-2.6" y="-20" width="5.2" height="36" rx="2.6"
+              fill="url(#n670GreenLedGrad)" filter="url(#n670LedGlow)" opacity="0.95"/>
+        <rect x="-1.2" y="-17" width="2.4" height="26" rx="1.2"
+              fill="#dcfce7" opacity="0.85"/>
+      </g>
+    </g>
+
+  </g>
+</svg>

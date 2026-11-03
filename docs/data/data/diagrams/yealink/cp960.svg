@@ -1,0 +1,417 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="cp960-title cp960-desc">
+  <title id="cp960-title">Yealink CP960 Enterprise Conference IP Phone</title>
+  <desc id="cp960-desc">Top-front hardware-accurate vector diagram of the Yealink CP960 Enterprise Conference IP Phone featuring its iconic 3-arm Y-shaped star silhouette with brushed metallic silver chassis arms, a central circular acoustic speaker dome with concentric Harman-tuned grille mesh and chrome bezel ring, 3 capacitive touch-mute buttons with glowing red/green LED rings on the 3 arms, microphone array grille tips on each arm, and an angled 5-inch color multi-touch screen (720x1280 UI showing active conference call, participants, dialpad, and soft controls) with capacitive Android-style navigation and volume controls integrated into the bottom-center arm.</desc>
+
+  <defs>
+    <!-- Brushed Metallic Anodized Silver Body Gradients -->
+    <linearGradient id="cp960SilverBody" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#dfe4ec"/>
+      <stop offset="28%" stop-color="#c3cbd6"/>
+      <stop offset="52%" stop-color="#adb6c4"/>
+      <stop offset="76%" stop-color="#96a0b0"/>
+      <stop offset="100%" stop-color="#7c8696"/>
+    </linearGradient>
+
+    <linearGradient id="cp960ArmChamfer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+
+    <linearGradient id="cp960ChromeRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="22%" stop-color="#cbd5e1"/>
+      <stop offset="48%" stop-color="#64748b"/>
+      <stop offset="75%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+
+    <radialGradient id="cp960SpeakerTrough" cx="50%" cy="45%" r="55%">
+      <stop offset="72%" stop-color="#1e2229"/>
+      <stop offset="90%" stop-color="#47505e"/>
+      <stop offset="97%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </radialGradient>
+
+    <!-- Charcoal Acoustic Mesh Speaker Grille Dome -->
+    <radialGradient id="cp960SpeakerDome" cx="44%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#5c6472"/>
+      <stop offset="42%" stop-color="#383e48"/>
+      <stop offset="82%" stop-color="#1d2127"/>
+      <stop offset="100%" stop-color="#0f1216"/>
+    </radialGradient>
+
+    <!-- Fine Acoustic Mesh Perforation Pattern -->
+    <pattern id="cp960AcousticMesh" width="5" height="5" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.05" fill="#090b0e" opacity="0.82"/>
+      <circle cx="4" cy="4" r="1.05" fill="#090b0e" opacity="0.82"/>
+      <circle cx="1.5" cy="1.2" r="0.35" fill="#94a3b8" opacity="0.22"/>
+    </pattern>
+
+    <!-- End-Tip Microphone Grille Pattern -->
+    <pattern id="cp960MicGrille" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="0.85" fill="#1e242d" opacity="0.85"/>
+      <circle cx="3.2" cy="3.2" r="0.85" fill="#1e242d" opacity="0.85"/>
+    </pattern>
+
+    <!-- Glossy Black Multi-Touch Glass Bezel -->
+    <linearGradient id="cp960GlassBezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171a20"/>
+      <stop offset="50%" stop-color="#0b0d11"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+
+    <!-- Yealink 5" Multi-Touch Conference Screen Wallpaper -->
+    <linearGradient id="cp960TouchBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="42%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+
+    <!-- Touch-Mute Capacitive Button Gradients -->
+    <radialGradient id="cp960TouchCapGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="70%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+
+    <!-- Drop Shadows & LED Ring Glows -->
+    <filter id="cp960ChassisShadow" x="-12%" y="-10%" width="124%" height="124%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+
+    <filter id="cp960DomeShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+
+    <filter id="cp960LedRingGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- YEALINK CP960 ICONIC 3-ARM Y-SHAPED STAR CONFERENCE PHONE CHASSIS       -->
+  <!-- ======================================================================= -->
+  <g filter="url(#cp960ChassisShadow)">
+
+    <!-- 1. OUTER ANODIZED SILVER 3-ARM Y-STAR CONTOUR -->
+    <!--
+      Center of speaker dome: (460, 310)
+      Upper-Left Arm extends at 150° (up-left)
+      Upper-Right Arm extends at 30° (up-right)
+      Bottom-Center Arm extends vertically down to y=792
+    -->
+    <path d="M 460 176
+             C 488 176, 514 166, 542 150
+             L 688 66
+             Q 704 57, 713 73
+             L 785 198
+             Q 794 214, 778 223
+             L 618 316
+             C 582 337, 562 372, 562 418
+             L 562 770
+             Q 562 792, 540 792
+             L 380 792
+             Q 358 792, 358 770
+             L 358 418
+             C 358 372, 338 337, 302 316
+             L 142 223
+             Q 126 214, 135 198
+             L 207 73
+             Q 216 57, 232 66
+             L 378 150
+             C 406 166, 432 176, 460 176
+             Z"
+          fill="url(#cp960SilverBody)" stroke="url(#cp960ArmChamfer)" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Inner Bevel Highlight Contour Following the Y-Arm Curves -->
+    <path d="M 460 180
+             C 488 180, 515 170, 544 153
+             L 689 69
+             Q 702 62, 709 75
+             L 781 199
+             Q 788 212, 775 220
+             L 615 313
+             C 578 335, 558 371, 558 418
+             L 558 769
+             Q 558 788, 539 788
+             L 381 788
+             Q 362 788, 362 769
+             L 362 418
+             C 362 371, 342 335, 305 313
+             L 145 220
+             Q 132 212, 139 199
+             L 211 75
+             Q 218 62, 231 69
+             L 376 153
+             C 405 170, 432 180, 460 180
+             Z"
+          fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- 2. THREE END-ARM MICROPHONE ARRAY GRILLE BANDS                        -->
+    <!-- ===================================================================== -->
+    <!-- Upper-Left Arm Tip Acoustic Microphone Grille (rotated -60° around arm tip center) -->
+    <g transform="translate(178, 152) rotate(-60)">
+      <rect x="-76" y="-16" width="152" height="28" rx="6" fill="#7c8594" stroke="#475569" stroke-width="1.2"/>
+      <rect x="-74" y="-14" width="148" height="24" rx="4" fill="url(#cp960MicGrille)"/>
+      <line x1="-76" y1="14" x2="76" y2="14" stroke="#e2e8f0" stroke-width="1.2" stroke-opacity="0.7"/>
+    </g>
+
+    <!-- Upper-Right Arm Tip Acoustic Microphone Grille (rotated +60° around arm tip center) -->
+    <g transform="translate(742, 152) rotate(60)">
+      <rect x="-76" y="-16" width="152" height="28" rx="6" fill="#7c8594" stroke="#475569" stroke-width="1.2"/>
+      <rect x="-74" y="-14" width="148" height="24" rx="4" fill="url(#cp960MicGrille)"/>
+      <line x1="-76" y1="14" x2="76" y2="14" stroke="#e2e8f0" stroke-width="1.2" stroke-opacity="0.7"/>
+    </g>
+
+    <!-- Bottom-Center Arm Tip Acoustic Microphone Grille (y=750..786) -->
+    <g id="bottom-mic-grille">
+      <rect x="366" y="750" width="188" height="34" rx="6" fill="#7c8594" stroke="#475569" stroke-width="1.2"/>
+      <rect x="368" y="752" width="184" height="30" rx="4" fill="url(#cp960MicGrille)"/>
+      <line x1="366" y1="748" x2="554" y2="748" stroke="#475569" stroke-width="1.4"/>
+      <line x1="366" y1="749.5" x2="554" y2="749.5" stroke="#f8fafc" stroke-width="1" stroke-opacity="0.65"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 3. UPPER-LEFT & UPPER-RIGHT ARM YEALINK BRANDING & TOUCH-MUTE BUTTONS -->
+    <!-- ===================================================================== -->
+    <!-- Upper-Left Arm: Yealink Wordmark + Capacitive Touch-Mute Key -->
+    <g id="touch-mute-left" transform="translate(248, 192) rotate(-60)" cursor="pointer">
+      <text x="0" y="-28" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="800" text-anchor="middle" letter-spacing="0.5">Yealink</text>
+      <!-- Subtle Recessed Metallic Bezel Ring -->
+      <circle cx="0" cy="0" r="18" fill="#64748b" stroke="#e2e8f0" stroke-width="1.2"/>
+      <!-- Inner Metallic Touch-Mute Disc -->
+      <circle cx="0" cy="0" r="15.5" fill="url(#cp960TouchCapGrad)" stroke="#94a3b8" stroke-width="0.8"/>
+      <!-- Mute Microphone with Slash Icon -->
+      <g stroke="#f8fafc" stroke-width="1.4" fill="none" stroke-linecap="round">
+        <rect x="-2" y="-6.5" width="4" height="7.5" rx="2"/>
+        <path d="M -4.5 -1 A 4.5 4.5 0 0 0 4.5 -1 M 0 3.5 V 6.5 M -3 6.5 H 3"/>
+        <line x1="-5.5" y1="5" x2="5.5" y2="-5"/>
+      </g>
+    </g>
+
+    <!-- Upper-Right Arm: Yealink Wordmark + Capacitive Touch-Mute Key -->
+    <g id="touch-mute-right" transform="translate(672, 192) rotate(60)" cursor="pointer">
+      <text x="0" y="-28" fill="#334155" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="800" text-anchor="middle" letter-spacing="0.5">Yealink</text>
+      <!-- Subtle Recessed Metallic Bezel Ring -->
+      <circle cx="0" cy="0" r="18" fill="#64748b" stroke="#e2e8f0" stroke-width="1.2"/>
+      <!-- Inner Metallic Touch-Mute Disc -->
+      <circle cx="0" cy="0" r="15.5" fill="url(#cp960TouchCapGrad)" stroke="#94a3b8" stroke-width="0.8"/>
+      <!-- Mute Microphone with Slash Icon -->
+      <g stroke="#f8fafc" stroke-width="1.4" fill="none" stroke-linecap="round">
+        <rect x="-2" y="-6.5" width="4" height="7.5" rx="2"/>
+        <path d="M -4.5 -1 A 4.5 4.5 0 0 0 4.5 -1 M 0 3.5 V 6.5 M -3 6.5 H 3"/>
+        <line x1="-5.5" y1="5" x2="5.5" y2="-5"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 4. CENTER CIRCULAR ACOUSTIC MESH SPEAKER GRILLE DOME (cx=460, cy=304) -->
+    <!-- ===================================================================== -->
+    <g id="speaker-center-dome" transform="translate(460, 304)">
+      <!-- Outer Sculpted Metallic Bowl Rim -->
+      <circle cx="0" cy="0" r="122" fill="url(#cp960SpeakerTrough)" stroke="#64748b" stroke-width="1.5"/>
+
+      <!-- Polished Chrome-Silver Inner Bezel Ring -->
+      <circle cx="0" cy="0" r="110" fill="url(#cp960ChromeRing)" stroke="#1e293b" stroke-width="1.5" filter="url(#cp960DomeShadow)"/>
+      <circle cx="0" cy="0" r="102" fill="#111418" stroke="#cbd5e1" stroke-width="1"/>
+
+      <!-- Charcoal Acoustic Mesh Speaker Grille Dome -->
+      <circle cx="0" cy="0" r="99" fill="url(#cp960SpeakerDome)"/>
+      <circle cx="0" cy="0" r="99" fill="url(#cp960AcousticMesh)"/>
+
+      <!-- Concentric Acoustic Moiré Shimmer Rings on Speaker Dome (Matches Reference Photo) -->
+      <g fill="none" stroke="#cbd5e1" stroke-opacity="0.12" stroke-width="1.2">
+        <circle cx="0" cy="0" r="14"/>
+        <circle cx="0" cy="0" r="28"/>
+        <circle cx="0" cy="0" r="42"/>
+        <circle cx="0" cy="0" r="56"/>
+        <circle cx="0" cy="0" r="70"/>
+        <circle cx="0" cy="0" r="84"/>
+      </g>
+
+      <!-- Subtle Specular Highlight Across Top Arc of Speaker Dome -->
+      <path d="M -78 -48 A 92 92 0 0 1 78 -48" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. BOTTOM-CENTER ARM: ANGLED 5" COLOR MULTI-TOUCH SCREEN MODULE       -->
+    <!--    (720x1280 UI Showing Active Conference Call / Participants /       -->
+    <!--     Dialpad / Soft Controls + Bottom Capacitive Touch Bar)            -->
+    <!-- ===================================================================== -->
+    <g id="bottom-display-arm">
+      <!-- Glossy Black Edge-to-Edge Glass Panel (x=368..552, y=444..744) -->
+      <rect x="368" y="444" width="184" height="300" rx="5" fill="url(#cp960GlassBezel)" stroke="#475569" stroke-width="1.5"/>
+
+      <!-- Active 5-Inch Vertical Color Multi-Touch LCD (x=384..536, y=462..698, 152x236) -->
+      <g id="lcd-screen" transform="translate(384, 462)">
+        <rect x="0" y="0" width="152" height="236" rx="2" fill="url(#cp960TouchBg)"/>
+
+        <!-- Top Status Bar (y=0..16) -->
+        <rect x="0" y="0" width="152" height="16" fill="#064e3b" fill-opacity="0.45"/>
+        <circle cx="8" cy="8" r="3" fill="#4ade80"/>
+        <circle cx="65" cy="8" r="2.8" fill="#4ade80"/>
+        <text x="71" y="10.5" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="6.8" font-weight="700">6057</text>
+        <text x="147" y="10.5" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="6.5" font-weight="600" text-anchor="end">10:47</text>
+
+        <!-- Upper Clock & Active Conference Header -->
+        <text x="76" y="42" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="600" text-anchor="middle" letter-spacing="0.5">10:47</text>
+        <text x="76" y="53" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="7" font-weight="600" text-anchor="middle">Wed, May 24</text>
+
+        <!-- Active Conference Call / Participants Banner Card (y=62..108) -->
+        <g id="conference-active-card" transform="translate(8, 62)">
+          <rect x="0" y="0" width="136" height="46" rx="6" fill="#0f172a" fill-opacity="0.32" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.8"/>
+          <!-- Active Conference Status Header -->
+          <circle cx="10" cy="10" r="3" fill="#4ade80"/>
+          <text x="17" y="12.5" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="7.5" font-weight="700">Active Conference (4)</text>
+          <text x="128" y="12.5" fill="#38bdf8" font-family="Inter, system-ui, sans-serif" font-size="7" font-weight="700" text-anchor="end">04:18</text>
+
+          <!-- 4 Conference Participant Avatars & Names -->
+          <g transform="translate(8, 19)" font-family="Inter, system-ui, sans-serif" font-size="6" font-weight="600" fill="#f8fafc" text-anchor="middle">
+            <g transform="translate(11, 0)">
+              <circle cx="0" cy="7" r="6.5" fill="#0284c7" stroke="#38bdf8" stroke-width="0.8"/>
+              <text x="0" y="9.2" font-size="6.5" font-weight="700">JS</text>
+              <text x="0" y="21">John S.</text>
+            </g>
+            <g transform="translate(43, 0)">
+              <circle cx="0" cy="7" r="6.5" fill="#059669" stroke="#34d399" stroke-width="0.8"/>
+              <text x="0" y="9.2" font-size="6.5" font-weight="700">AL</text>
+              <text x="0" y="21">Alisa L.</text>
+            </g>
+            <g transform="translate(75, 0)">
+              <circle cx="0" cy="7" r="6.5" fill="#7c3aed" stroke="#a78bfa" stroke-width="0.8"/>
+              <text x="0" y="9.2" font-size="6.5" font-weight="700">MK</text>
+              <text x="0" y="21">Kevin</text>
+            </g>
+            <g transform="translate(107, 0)">
+              <circle cx="0" cy="7" r="6.5" fill="#ea580c" stroke="#fb923c" stroke-width="0.8"/>
+              <text x="0" y="9.2" font-size="6.5" font-weight="700">+1</text>
+              <text x="0" y="21">Invite</text>
+            </g>
+          </g>
+        </g>
+
+        <!-- Multi-Touch App & Conference Control Tiles Grid (y=116..228) -->
+        <!-- Row 1 Tiles: Settings (Teal), Browser (Blue), Message (Amber) -->
+        <g id="touch-tiles-row-1" transform="translate(15, 116)" font-family="Inter, system-ui, sans-serif" font-size="6.5" font-weight="600" fill="#f8fafc" text-anchor="middle">
+          <!-- Settings Tile -->
+          <g transform="translate(0, 0)" cursor="pointer">
+            <rect x="0" y="0" width="28" height="24" rx="5" fill="#14b8a6" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.7"/>
+            <circle cx="14" cy="12" r="5" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-dasharray="2.2 1.4"/>
+            <circle cx="14" cy="12" r="2" fill="#ffffff"/>
+            <text x="14" y="33">Settings</text>
+          </g>
+
+          <!-- Browser / Conference Net Tile -->
+          <g transform="translate(47, 0)" cursor="pointer">
+            <rect x="0" y="0" width="28" height="24" rx="5" fill="#3b82f6" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.7"/>
+            <circle cx="14" cy="12" r="6.5" fill="none" stroke="#ffffff" stroke-width="1.3"/>
+            <ellipse cx="14" cy="12" rx="3.2" ry="6.5" fill="none" stroke="#ffffff" stroke-width="1.1"/>
+            <line x1="7.5" y1="12" x2="20.5" y2="12" stroke="#ffffff" stroke-width="1.1"/>
+            <text x="14" y="33">Browser</text>
+          </g>
+
+          <!-- Message Tile -->
+          <g transform="translate(94, 0)" cursor="pointer">
+            <rect x="0" y="0" width="28" height="24" rx="5" fill="#f59e0b" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.7"/>
+            <rect x="7.5" y="7.5" width="13" height="9" rx="1.2" fill="none" stroke="#ffffff" stroke-width="1.4"/>
+            <path d="M 8 8 L 14 12.5 L 20 8" fill="none" stroke="#ffffff" stroke-width="1.3"/>
+            <text x="14" y="33">Message</text>
+          </g>
+        </g>
+
+        <!-- Row 2 Tiles: History (Coral Red), Recorder (White/Red), Hold/Mute Soft Control (Cyan) -->
+        <g id="touch-tiles-row-2" transform="translate(15, 156)" font-family="Inter, system-ui, sans-serif" font-size="6.5" font-weight="600" fill="#f8fafc" text-anchor="middle">
+          <!-- History Tile -->
+          <g transform="translate(0, 0)" cursor="pointer">
+            <rect x="0" y="0" width="28" height="24" rx="5" fill="#ef4444" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.7"/>
+            <!-- Handset Receiver + Arrow -->
+            <path d="M 9 14 C 9 9.5, 13.5 7.5, 18.5 13" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+            <circle cx="9.5" cy="14.5" r="1.6" fill="#ffffff"/>
+            <circle cx="18.5" cy="13.5" r="1.6" fill="#ffffff"/>
+            <text x="14" y="33">History</text>
+          </g>
+
+          <!-- Recorder Tile -->
+          <g transform="translate(47, 0)" cursor="pointer">
+            <rect x="0" y="0" width="28" height="24" rx="5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.7"/>
+            <circle cx="14" cy="12" r="4.5" fill="#ef4444"/>
+            <text x="14" y="33">Recorder</text>
+          </g>
+
+          <!-- Split / Hold Soft Control Tile -->
+          <g transform="translate(94, 0)" cursor="pointer">
+            <rect x="0" y="0" width="28" height="24" rx="5" fill="#0ea5e9" stroke="#ffffff" stroke-opacity="0.3" stroke-width="0.7"/>
+            <rect x="10.5" y="7.5" width="2.5" height="9" rx="0.8" fill="#ffffff"/>
+            <rect x="15" y="7.5" width="2.5" height="9" rx="0.8" fill="#ffffff"/>
+            <text x="14" y="33">Hold</text>
+          </g>
+        </g>
+
+        <!-- Page Indicator Dots -->
+        <circle cx="72" cy="194" r="1.3" fill="#ffffff"/>
+        <circle cx="79" cy="194" r="1.3" fill="#ffffff" fill-opacity="0.45"/>
+
+        <!-- Bottom Dock Bar: Dial (Green Handset), Directory (Orange Book), Bluetooth (Blue) -->
+        <rect x="0" y="198" width="152" height="38" fill="#0369a1" fill-opacity="0.55"/>
+        <g id="touch-dock-row" transform="translate(15, 201)" font-family="Inter, system-ui, sans-serif" font-size="6.5" font-weight="600" fill="#f8fafc" text-anchor="middle">
+          <!-- Dial / Call Key (Recognizable Telephone Handset Receiver + Keypad Badge) -->
+          <g id="btn-dial" transform="translate(0, 0)" cursor="pointer">
+            <rect x="0" y="0" width="28" height="23" rx="5" fill="#22c55e" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.7"/>
+            <!-- Crisp White Handset Receiver Icon (Curved Handle + 2 Ear/Mouth Cups) -->
+            <g transform="translate(14, 11.5) rotate(-40)">
+              <path d="M -5.5 -1 C -3 -4.5, 3 -4.5, 5.5 -1" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+              <rect x="-7" y="-1.5" width="3.2" height="3.6" rx="0.9" fill="#ffffff"/>
+              <rect x="3.8" y="-1.5" width="3.2" height="3.6" rx="0.9" fill="#ffffff"/>
+            </g>
+            <text x="14" y="32">Dial</text>
+          </g>
+
+          <!-- Directory / Contacts Tile -->
+          <g id="btn-directory" transform="translate(47, 0)" cursor="pointer">
+            <rect x="0" y="0" width="28" height="23" rx="5" fill="#f97316" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.7"/>
+            <circle cx="14" cy="9" r="3" fill="#ffffff"/>
+            <path d="M 8.5 17.5 C 8.5 13.5, 19.5 13.5, 19.5 17.5" fill="#ffffff"/>
+            <text x="14" y="32">Directory</text>
+          </g>
+
+          <!-- Bluetooth / Wireless Mic Tile -->
+          <g id="btn-bluetooth" transform="translate(94, 0)" cursor="pointer">
+            <rect x="0" y="0" width="28" height="23" rx="5" fill="#06b6d4" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.7"/>
+            <polyline points="11,8 17,15 14,18 14,5 17,8 11,15" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="14" y="32">Bluetooth</text>
+          </g>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 6. CAPACITIVE TOUCH BEZEL BAR BELOW LCD: VOLUME DOWN, HOME, VOL UP-->
+      <!-- ================================================================= -->
+      <g id="capacitive-touch-bar" transform="translate(384, 718)">
+        <!-- Left: Volume Down (Speaker + Minus Icon) -->
+        <g id="btn-vol-down" transform="translate(22, 0)" cursor="pointer">
+          <polygon points="-7,-3 -4,-3 0,-6.5 0,6.5 -4,3 -7,3" fill="#e2e8f0"/>
+          <line x1="3" y1="0" x2="8" y2="0" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+
+        <!-- Center: Android Home Circle Key -->
+        <g id="btn-home" transform="translate(76, 0)" cursor="pointer">
+          <circle cx="0" cy="0" r="6" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>
+        </g>
+
+        <!-- Right: Volume Up (Speaker + Plus Icon) -->
+        <g id="btn-vol-up" transform="translate(130, 0)" cursor="pointer">
+          <polygon points="-8,-3 -5,-3 -1,-6.5 -1,6.5 -5,3 -8,3" fill="#e2e8f0"/>
+          <line x1="2" y1="0" x2="7" y2="0" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+          <line x1="4.5" y1="-2.5" x2="4.5" y2="2.5" stroke="#e2e8f0" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+
+  </g>
+</svg>

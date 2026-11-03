@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<YealinkIPPhoneDirectory>
+  <Title>Phoenix Phonebook</Title>
+{% for c in contacts %}
+  <DirectoryEntry>
+    <Name>{{ c.name }}</Name>
+    <Telephone>{{ c.number }}</Telephone>
+  </DirectoryEntry>
+{% endfor %}
+</YealinkIPPhoneDirectory>

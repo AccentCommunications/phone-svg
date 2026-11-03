@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="cam50-title cam50-desc">
+  <title id="cam50-title">Yealink CAM50 2MP HD Plug-and-Play USB Camera Module</title>
+  <desc id="cam50-desc">Front-view hardware-accurate vector diagram of the Yealink CAM50 2MP HD USB Camera Module featuring a wide rounded-rectangular obsidian camera head with integrated top privacy shutter slider, multi-coated optical glass lens assembly with emerald and magenta anti-reflective reflections, vertical mounting stem with recessed regulatory label plate, and bottom metallic USB Type-A male connector.</desc>
+
+  <defs>
+    <!-- Matte Dark Slate Camera Head & Stem Gradients -->
+    <linearGradient id="cam50HeadGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#191d24"/>
+      <stop offset="50%" stop-color="#111419"/>
+      <stop offset="100%" stop-color="#0a0c10"/>
+    </linearGradient>
+
+    <linearGradient id="cam50CrownGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="50%" stop-color="#4b5563"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+
+    <linearGradient id="cam50StemGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161920"/>
+      <stop offset="12%" stop-color="#222731"/>
+      <stop offset="88%" stop-color="#222731"/>
+      <stop offset="100%" stop-color="#14171d"/>
+    </linearGradient>
+
+    <!-- Brushed Silver Metallic USB-A Connector Gradient -->
+    <linearGradient id="cam50UsbGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="22%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="82%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+
+    <!-- Multi-Coated Optical Lens Gradients -->
+    <radialGradient id="cam50LensBarrelGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#05070a"/>
+      <stop offset="70%" stop-color="#181c23"/>
+      <stop offset="90%" stop-color="#2b313c"/>
+      <stop offset="100%" stop-color="#0d1015"/>
+    </radialGradient>
+
+    <radialGradient id="cam50OpticGlassGrad" cx="38%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.85"/>
+      <stop offset="28%" stop-color="#059669" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#0f172a" stop-opacity="0.95"/>
+      <stop offset="82%" stop-color="#be123c" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+
+    <!-- Drop Shadow -->
+    <filter id="cam50Shadow" x="-12%" y="-8%" width="124%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- YEALINK CAM50 2MP HD USB CAMERA MODULE                                  -->
+  <!-- ======================================================================= -->
+  <g id="cam50-module" filter="url(#cam50Shadow)">
+
+    <!-- 1. BOTTOM METALLIC USB TYPE-A MALE PLUG (x=414..506, y=582..668) -->
+    <g id="usb-connector">
+      <!-- Metallic Shield Collar at Stem Bottom -->
+      <rect x="348" y="572" width="224" height="16" rx="2" fill="#94a3b8" stroke="#475569" stroke-width="1"/>
+      <rect x="352" y="572" width="216" height="6" fill="#334155"/>
+      <!-- USB-A Male Tongue -->
+      <rect x="414" y="582" width="92" height="86" rx="2" fill="url(#cam50UsbGrad)" stroke="#475569" stroke-width="1.4"/>
+      <line x1="415" y1="664" x2="505" y2="664" stroke="#1e293b" stroke-width="2.5"/>
+      <!-- Two Square Locking Contact Holes -->
+      <rect x="428" y="612" width="20" height="18" rx="1.5" fill="#0f172a" stroke="#64748b" stroke-width="1"/>
+      <rect x="472" y="612" width="20" height="18" rx="1.5" fill="#0f172a" stroke="#64748b" stroke-width="1"/>
+      <!-- Internal Gold Contact Hint Inside Holes -->
+      <rect x="432" y="616" width="12" height="5" fill="#ca8a04" opacity="0.65"/>
+      <rect x="476" y="616" width="12" height="5" fill="#ca8a04" opacity="0.65"/>
+    </g>
+
+    <!-- 2. VERTICAL LOWER MOUNTING STEM & REGULATORY PLATE (x=348..572, y=316..576) -->
+    <g id="mounting-stem">
+      <!-- Outer Stem Housing -->
+      <rect x="348" y="316" width="224" height="260" rx="4" fill="url(#cam50StemGrad)" stroke="#2e3543" stroke-width="1.5"/>
+      <!-- Recessed Inner Regulatory Plate Well -->
+      <rect x="360" y="326" width="200" height="242" rx="4" fill="#181c23" stroke="#0d0f14" stroke-width="1.8"/>
+      <rect x="364" y="330" width="192" height="234" rx="3" fill="none" stroke="#2d3442" stroke-width="1"/>
+
+      <!-- Regulatory Plate Silkscreen Typography & Compliance Marks -->
+      <g fill="#64748b" font-family="Inter, system-ui, sans-serif">
+        <!-- Header Row: Yealink | USB Camera Model: CAM50 -->
+        <text x="378" y="376" font-size="18" font-weight="800" fill="#7c8798" letter-spacing="0.3">Yealink</text>
+        <text x="462" y="368" font-size="8.5" font-weight="600">USB Camera</text>
+        <text x="462" y="379" font-size="8.5" font-weight="600">Model: CAM50</text>
+        <line x1="376" y1="386" x2="544" y2="386" stroke="#475569" stroke-width="0.8"/>
+
+        <!-- FCC Part 15 Compliance Lines -->
+        <g font-size="6.2" fill="#525d6d">
+          <text x="376" y="396">This device complies with part 15 of the FCC</text>
+          <text x="376" y="404">Rules.</text>
+          <text x="376" y="413">Operation is subject to the following two</text>
+          <text x="376" y="421">conditions:</text>
+          <text x="376" y="430">(1) This device may not cause harmful</text>
+          <text x="376" y="438">interference, and</text>
+          <text x="376" y="447">(2) this device must accept any interference</text>
+          <text x="376" y="455">received, including interference that may</text>
+          <text x="376" y="463">cause undesired operation.</text>
+          <text x="376" y="473">Power supplied by IP Phone</text>
+        </g>
+
+        <!-- Compliance Logos Row: RCM Triangle, CE Mark, WEEE Crossed-Out Bin -->
+        <g stroke="#64748b" fill="none" stroke-width="1.8">
+          <!-- RCM Triangle -->
+          <polygon points="396,480 378,508 414,508" stroke-linejoin="round"/>
+          <path d="M 392 496 L 396 502 L 403 492" stroke-width="1.5"/>
+          <!-- CE Mark -->
+          <path d="M 452 482 A 13 13 0 1 0 452 508" stroke-width="2.6"/>
+          <path d="M 482 482 A 13 13 0 1 0 482 508" stroke-width="2.6"/>
+          <line x1="469" y1="495" x2="480" y2="495" stroke-width="2.6"/>
+          <!-- WEEE Bin -->
+          <rect x="506" y="482" width="18" height="22" rx="1.5" stroke-width="1.5"/>
+          <line x1="503" y1="482" x2="527" y2="482" stroke-width="1.8"/>
+          <line x1="499" y1="478" x2="531" y2="508" stroke-width="1.4"/>
+          <line x1="531" y1="478" x2="499" y2="508" stroke-width="1.4"/>
+          <rect x="502" y="510" width="26" height="3.5" fill="#64748b" stroke="none"/>
+        </g>
+
+        <text x="376" y="520" font-size="5.8" fill="#525d6d">Yealink Network Technology Co., Ltd.</text>
+        <text x="498" y="525" font-size="5.8" fill="#525d6d">Made in China</text>
+      </g>
+
+      <!-- Two Lower Recessed Circular Screw Bosses -->
+      <g>
+        <circle cx="388" cy="542" r="13" fill="#12151b" stroke="#2c3340" stroke-width="1.2"/>
+        <circle cx="388" cy="542" r="5" fill="#07090c" stroke="#1e242d" stroke-width="1"/>
+        <circle cx="532" cy="542" r="13" fill="#12151b" stroke="#2c3340" stroke-width="1.2"/>
+        <circle cx="532" cy="542" r="5" fill="#07090c" stroke="#1e242d" stroke-width="1"/>
+      </g>
+    </g>
+
+    <!-- 3. UPPER HORIZONTAL WIDE CAMERA HEAD (x=302..618, y=184..322) -->
+    <g id="camera-head">
+      <!-- Top Curved Crown & Privacy Shutter Slider Track -->
+      <path d="M 314 196
+               Q 460 176 606 196
+               L 614 206
+               L 306 206
+               Z"
+            fill="url(#cam50CrownGrad)" stroke="#475569" stroke-width="1"/>
+      <!-- Privacy Shutter Slider Slot & Raised Tab -->
+      <rect x="412" y="187" width="82" height="5.5" rx="2.5" fill="#090b0f"/>
+      <rect x="484" y="183.5" width="18" height="9" rx="3" fill="#334155" stroke="#64748b" stroke-width="0.9"/>
+
+      <!-- Main Rounded-Rectangular Obsidian Camera Faceplate (Rule 3: Clean Uniform Faceplate) -->
+      <rect x="302" y="196" width="316" height="126" rx="18" fill="url(#cam50HeadGrad)" stroke="#2c3340" stroke-width="1.8"/>
+      <rect x="305" y="199" width="310" height="120" rx="15.5" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+      <!-- Status LED Pinhole Above Lens -->
+      <circle cx="460" cy="212" r="2.2" fill="#1e293b" stroke="#090b0f" stroke-width="0.8"/>
+
+      <!-- ================================================================= -->
+      <!-- 4. CENTER 2MP HD MULTI-COATED OPTICAL GLASS LENS (cx=460, cy=259) -->
+      <!-- ================================================================= -->
+      <g id="camera-lens" transform="translate(460, 259)">
+        <!-- Outer Recessed Lens Bezel Ring -->
+        <circle cx="0" cy="0" r="38" fill="#090b0e" stroke="#272e3a" stroke-width="1.5"/>
+        <!-- Stepped Concentric Barrel Rings -->
+        <circle cx="0" cy="0" r="33" fill="url(#cam50LensBarrelGrad)" stroke="#1e242e" stroke-width="1.2"/>
+        <circle cx="0" cy="0" r="26" fill="#07090d" stroke="#334155" stroke-width="0.9"/>
+
+        <!-- Crimson & Emerald Dichroic Ring Accent -->
+        <path d="M -20 -14 A 24 24 0 0 1 16 -18" fill="none" stroke="#34d399" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+        <path d="M 20 12 A 24 24 0 0 1 -14 19" fill="none" stroke="#f43f5e" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+
+        <!-- Multi-Coated Optical Glass Element -->
+        <circle cx="0" cy="0" r="21" fill="url(#cam50OpticGlassGrad)" stroke="#0f172a" stroke-width="1.2"/>
+
+        <!-- Deep Inner Aperture Pupil -->
+        <circle cx="0" cy="0" r="9.5" fill="#020408" stroke="#1e293b" stroke-width="0.8"/>
+        <circle cx="0" cy="0" r="4.5" fill="#090d16"/>
+
+        <!-- Crisp Optical Specular Catchlights -->
+        <ellipse cx="-7" cy="-7" rx="5.5" ry="3.2" transform="rotate(-35 -7 -7)" fill="#a7f3d0" fill-opacity="0.65"/>
+        <circle cx="-10" cy="-4" r="1.8" fill="#ffffff" fill-opacity="0.85"/>
+        <ellipse cx="7" cy="7" rx="3.5" ry="1.8" transform="rotate(-35 7 7)" fill="#fda4af" fill-opacity="0.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

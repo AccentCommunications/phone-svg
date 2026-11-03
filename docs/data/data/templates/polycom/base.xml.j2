@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<device-config vendor="Polycom" model="{{ model }}" mac="{{ mac }}" revision="{{ revision }}">
+  <sip-account>
+    <username>{{ sip_username }}</username>
+    <password>{{ sip_password }}</password>
+    <server>{{ sip_server }}</server>
+    <port>{{ sip_port }}</port>
+  </sip-account>
+  <device-type mode="{{ device_type }}"/>
+  <polycomConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <reg reg.1.address="{{ sip_username }}" reg.1.auth.password="{{ sip_password }}" reg.1.server.1.address="{{ sip_server }}" reg.1.server.1.port="{{ sip_port }}" reg.1.server.1.transport="{{ sip_transport | default('TLS') }}"{% if backup_sip_server %} reg.1.server.2.address="{{ backup_sip_server }}" reg.1.server.2.port="{{ backup_sip_port | default(5060) }}" reg.1.server.2.transport="{{ backup_sip_transport | default('TLS') }}"{% endif %}/>
+    <device.net device.net.vlan.vlanId="{{ vlan_id | default('') }}" device.net.vlan.filter="{{ 1 if vlan_enabled else 0 }}"/>
+    <device.qos device.qos.voice.dscp="{{ rtp_dscp | default(46) }}" device.qos.signaling.dscp="{{ sip_dscp | default(24) }}"/>
+    <sec.srtp enable="{% if srtp_mode == 'MANDATORY' %}1{% else %}0{% endif %}"/>
+    <call call.directedCallPickupMethod="legacy" call.directedCallPickupString="{{ blf_pickup_code_prefix | default('*8') }}"/>
+{% if rls_uri %}
+    <attendant.rls attendant.uri="{{ rls_uri }}"/>
+{% endif %}
+{% if wallpaper_url %}
+    <bg bg.color.selection="1,1" bg.hiRes.color.bm.1.name="{{ wallpaper_url }}" wallpaper_url="{{ wallpaper_url }}"/>
+{% endif %}
+{% if action_url_dnd_on %}
+    <feature.actionUrl dnd_on="{{ action_url_dnd_on }}" dnd_off="{{ action_url_dnd_off }}" forward_on="{{ action_url_forward_on }}" forward_off="{{ action_url_forward_off }}"/>
+{% endif %}
+{% if digit_map %}
+    <dialplan dialplan.digitmap="{{ digit_map }}"/>
+{% endif %}
+    <lineKeys>
+{% for k in line_keys %}
+      <key index="{{ k.key_index }}" type="{{ k.key_type }}" label="{{ k.label }}" value="{{ k.value }}"{% if k.extension_id %} extension_id="{{ k.extension_id }}"{% endif %}/>
+{% endfor %}
+    </lineKeys>
+{% if expansion_modules %}
+    <attendant>
+{% for exp in expansion_modules %}
+      <expansionModule unit="{{ exp.unit_number }}" model="{{ exp.module_type }}">
+{% for k in exp['keys'] %}
+        <key index="{{ k.key_index }}" type="{{ k.key_type }}" label="{{ k.label }}" value="{{ k.value }}"{% if k.extension_id %} extension_id="{{ k.extension_id }}"{% endif %}/>
+{% endfor %}
+      </expansionModule>
+{% endfor %}
+    </attendant>
+{% endif %}
+{% if directory_url %}
+    <directory dir.corp.address="{{ directory_url }}"/>
+{% endif %}
+  </polycomConfig>
+</device-config>

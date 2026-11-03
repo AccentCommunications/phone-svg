@@ -1,0 +1,22 @@
+{
+  "vendor": "{{ vendor }}",
+  "model": "{{ model }}",
+  "mac": "{{ mac }}",
+  "revision": {{ revision }},
+  "sip_username": "{{ sip_username }}",
+  "sip_server": "{{ sip_server }}",
+  "blf_pickup_code_prefix": "{{ blf_pickup_code_prefix | default('*8') }}",
+{% if rls_uri %}
+  "rls_uri": "{{ rls_uri }}",
+{% endif %}
+{% if wallpaper_url %}
+  "wallpaper_url": "{{ wallpaper_url }}",
+{% endif %}
+{% if action_url_dnd_on %}
+  "action_url_dnd_on": "{{ action_url_dnd_on }}",
+  "action_url_dnd_off": "{{ action_url_dnd_off }}",
+  "action_url_forward_on": "{{ action_url_forward_on }}",
+  "action_url_forward_off": "{{ action_url_forward_off }}",
+{% endif %}
+  "line_keys": {{ line_keys_json }}
+}

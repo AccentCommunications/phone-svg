@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="id-zenitel-tkis-2-title id-zenitel-tkis-2-desc" data-model-id="zenitel-tkis-2" data-device-type="INTERCOM" data-programmable-keys="2" data-max-lines="1">
+  <title id="id-zenitel-tkis-2-title">Zenitel TKIS-2</title>
+  <desc id="id-zenitel-tkis-2-desc">Clean-room intercom kit module. 1 lines · 2 keys · no LCD.</desc>
+  <defs>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a4148"/>
+      <stop offset="100%" stop-color="#262c32"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d5dbe1"/>
+      <stop offset="100%" stop-color="#3a4148"/>
+    </linearGradient>
+    <linearGradient id="keyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a656e"/>
+      <stop offset="100%" stop-color="#343c44"/>
+    </linearGradient>
+    <linearGradient id="handsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c0e12"/>
+      <stop offset="18%" stop-color="#3a404a"/>
+      <stop offset="50%" stop-color="#22262c"/>
+      <stop offset="82%" stop-color="#3a404a"/>
+      <stop offset="100%" stop-color="#0c0e12"/>
+    </linearGradient>
+    <linearGradient id="lcdGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c5d0be"/>
+      <stop offset="100%" stop-color="#8ea08a"/>
+    </linearGradient>
+    <linearGradient id="mwiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fecaca"/>
+      <stop offset="45%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <filter id="chassisShadow" x="-12%" y="-12%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="handsetShadow" x="-20%" y="-8%" width="140%" height="116%">
+      <feDropShadow dx="3" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+<g id="chassis" filter="url(#chassisShadow)">
+<path d="M 160 160 H 760 V 200 H 800 V 640 H 760 V 700 H 160 V 640 H 120 V 200 H 160 Z" fill="#14532d" stroke="#052e16" stroke-width="2"/>
+<rect x="200" y="230" width="520" height="360" rx="6" fill="#166534" stroke="#052e16"/>
+</g>
+<text x="220" y="210" fill="#ecfccb" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700">Zenitel TKIS-2</text>
+<g id="line-keys">
+<g id="physical-key-1" data-key-index="1" cursor="pointer"><rect x="240" y="280" width="90" height="48" rx="8" fill="url(#keyGrad)" stroke="#ecfccb"/><rect id="led-1" x="248" y="296" width="12" height="12" rx="2" fill="#ef4444"/><text x="285" y="312" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">IN 1</text></g>
+<g id="physical-key-2" data-key-index="2" cursor="pointer"><rect x="360" y="280" width="90" height="48" rx="8" fill="url(#keyGrad)" stroke="#ecfccb"/><rect id="led-2" x="368" y="296" width="12" height="12" rx="2" fill="#ef4444"/><text x="405" y="312" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">IN 2</text></g>
+</g>
+<g id="terminal-1"><rect x="560" y="360" width="120" height="16" rx="2" fill="#f8fafc"/><text x="548" y="372" fill="#ecfccb" font-family="Liberation Sans, sans-serif" font-size="10" text-anchor="end">T1</text></g>
+<g id="terminal-2"><rect x="560" y="388" width="120" height="16" rx="2" fill="#f8fafc"/><text x="548" y="400" fill="#ecfccb" font-family="Liberation Sans, sans-serif" font-size="10" text-anchor="end">T2</text></g>
+<g id="terminal-3"><rect x="560" y="416" width="120" height="16" rx="2" fill="#f8fafc"/><text x="548" y="428" fill="#ecfccb" font-family="Liberation Sans, sans-serif" font-size="10" text-anchor="end">T3</text></g>
+<g id="terminal-4"><rect x="560" y="444" width="120" height="16" rx="2" fill="#f8fafc"/><text x="548" y="456" fill="#ecfccb" font-family="Liberation Sans, sans-serif" font-size="10" text-anchor="end">T4</text></g>
+<g id="terminal-5"><rect x="560" y="472" width="120" height="16" rx="2" fill="#f8fafc"/><text x="548" y="484" fill="#ecfccb" font-family="Liberation Sans, sans-serif" font-size="10" text-anchor="end">T5</text></g>
+<g id="terminal-6"><rect x="560" y="500" width="120" height="16" rx="2" fill="#f8fafc"/><text x="548" y="512" fill="#ecfccb" font-family="Liberation Sans, sans-serif" font-size="10" text-anchor="end">T6</text></g>
+<text x="460" y="760" fill="#bbf7d0" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">1 lines · 2 keys · no LCD</text></svg>

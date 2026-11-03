@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<directory>
+  <item_list>
+{% for c in contacts %}
+    <item>
+      <ln>{{ c.last_name or c.name }}</ln>
+      <fn>{{ c.first_name }}</fn>
+      <ct>{{ c.number }}</ct>
+      <sd>{{ c.speed_dial or loop.index }}</sd>
+    </item>
+{% endfor %}
+  </item_list>
+</directory>

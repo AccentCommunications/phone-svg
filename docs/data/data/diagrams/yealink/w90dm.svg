@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="100%" height="100%" role="img" aria-labelledby="w90dm-title w90dm-desc" data-model-id="w90dm" data-physical-line-keys="0" data-status-leds="3">
+<title id="w90dm-title">Yealink W90DM DECT Manager</title><desc id="w90dm-desc">Reference-guided front elevation of the pearl-white wall-mountable DECT manager with two external antennas, stepped enclosure, DECT/ROLE/LAN indicators and hardware reset/pairing key. No handset, LCD or programmable line keys. Amber role LED denotes manager role.</desc>
+<defs>
+ <linearGradient id="body" x2=".2" y2="1"><stop stop-color="#e2e6e8"/><stop offset=".55" stop-color="#a5aeb4"/><stop offset="1" stop-color="#65717a"/></linearGradient>
+ <linearGradient id="handset"><stop stop-color="#11171c"/><stop offset=".22" stop-color="#465059"/><stop offset=".62" stop-color="#232b32"/><stop offset="1" stop-color="#11171c"/></linearGradient>
+ <linearGradient id="key" x2="0" y2="1"><stop stop-color="#4a535c"/><stop offset="1" stop-color="#202931"/></linearGradient>
+ <linearGradient id="screen" x2=".6" y2="1"><stop stop-color="#164a63"/><stop offset=".5" stop-color="#122738"/><stop offset="1" stop-color="#0b1621"/></linearGradient>
+ <linearGradient id="white" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#d3d9db"/></linearGradient>
+ <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5"><feDropShadow dx="0" dy="12" stdDeviation="8" flood-opacity=".4"/></filter>
+ <pattern id="fabric" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#262b30"/><path d="M0 1H6M1 0V6" stroke="#434a51" stroke-width=".5"/></pattern>
+ </defs>
+<g id="antenna-1"><rect  x="241" y="92" width="28" height="246" rx="14" fill="url(#white)" stroke="#adb7bd"/><rect  x="238" y="304" width="34" height="45" rx="10" fill="#ced5d8" stroke="#a3afb6"/></g>
+<g id="antenna-2"><rect  x="652" y="92" width="28" height="246" rx="14" fill="url(#white)" stroke="#adb7bd"/><rect  x="649" y="304" width="34" height="45" rx="10" fill="#ced5d8" stroke="#a3afb6"/></g>
+<path d="M230 324Q230 297 261 293H657Q688 297 690 327L706 670Q708 707 675 715H245Q210 710 214 675Z" fill="url(#white)" stroke="#a8b4bb" stroke-width="2" filter="url(#shadow)"/>
+<path d="M235 349H682M230 685H688" fill="none" stroke="#b7c0c5" stroke-width="2"/>
+<text x="460" y="403" fill="#48565f" font-family="Liberation Sans, sans-serif" font-size="38" text-anchor="middle">Yealink</text>
+<text x="460" y="438" fill="#77858e" font-family="Liberation Sans, sans-serif" font-size="18" text-anchor="middle">W90DM</text>
+<rect id="led-1" x="357" y="502" width="16" height="7" rx="3" fill="#4c626b" stroke="#a7b3b9"/>
+<text x="365" y="537" fill="#65747c" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">DECT</text>
+<rect id="led-2" x="452" y="502" width="16" height="7" rx="3" fill="#e6a74c" stroke="#a7b3b9"/>
+<text x="460" y="537" fill="#65747c" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">ROLE</text>
+<rect id="led-3" x="547" y="502" width="16" height="7" rx="3" fill="#61ba82" stroke="#a7b3b9"/>
+<text x="555" y="537" fill="#65747c" font-family="Liberation Sans, sans-serif" font-size="12" text-anchor="middle">LAN</text>
+<circle id="pairing-reset-key" cx="460" cy="613" r="19" fill="#dfe5e7" stroke="#bac5ca"/>
+<path d="M453 610A8 8 0 1 1 455 620M453 604V611H460" fill="none" stroke="#86959d" stroke-width="1.7"/>
+<text x="460" y="784" fill="#94a3b8" font-family="Liberation Sans, sans-serif" font-size="20" text-anchor="middle">Yealink W90DM · DECT Manager</text>
+</svg>

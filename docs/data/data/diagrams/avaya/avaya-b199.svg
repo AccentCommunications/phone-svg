@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="id-avaya-b199-title id-avaya-b199-desc" data-model-id="avaya-b199" data-device-type="CONFERENCE" data-programmable-keys="12" data-max-lines="4">
+  <title id="id-avaya-b199-title">Avaya B199</title>
+  <desc id="id-avaya-b199-desc">Clean-room conference faceplate. 4 lines · 12 keys · 720×1280. Raised display island, lower skirt, no handset cord.</desc>
+  <defs>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c1e22"/>
+      <stop offset="100%" stop-color="#121417"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a3f46"/>
+      <stop offset="100%" stop-color="#1c1e22"/>
+    </linearGradient>
+    <linearGradient id="keyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a4048"/>
+      <stop offset="100%" stop-color="#22262c"/>
+    </linearGradient>
+    <linearGradient id="handsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0c0e12"/>
+      <stop offset="18%" stop-color="#3a404a"/>
+      <stop offset="50%" stop-color="#22262c"/>
+      <stop offset="82%" stop-color="#3a404a"/>
+      <stop offset="100%" stop-color="#0c0e12"/>
+    </linearGradient>
+    <linearGradient id="lcdGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d4e89"/>
+      <stop offset="100%" stop-color="#0f2a4a"/>
+    </linearGradient>
+    <linearGradient id="mwiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fecaca"/>
+      <stop offset="45%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <filter id="chassisShadow" x="-12%" y="-12%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <filter id="handsetShadow" x="-20%" y="-8%" width="140%" height="116%">
+      <feDropShadow dx="3" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+<g id="chassis" filter="url(#chassisShadow)">
+<rect x="210" y="150" width="500" height="560" rx="46" fill="#0b0d11"/>
+<rect x="228" y="132" width="464" height="520" rx="40" fill="url(#bodyGrad)" stroke="#52525b" stroke-width="1.6"/>
+<rect x="250" y="168" width="420" height="70" rx="16" fill="url(#faceGrad)"/>
+</g>
+<rect x="262" y="630" width="36" height="18" rx="8" fill="#111317" stroke="#3f3f46"/>
+<rect x="442" y="630" width="36" height="18" rx="8" fill="#111317" stroke="#3f3f46"/>
+<rect x="622" y="630" width="36" height="18" rx="8" fill="#111317" stroke="#3f3f46"/>
+<g id="lcd-screen"><rect x="350.0" y="188" width="220" height="200" rx="10" fill="#0b0d10"/>
+<rect x="355.0" y="193" width="210" height="190" rx="8" fill="url(#lcdGrad)"/>
+<text x="460" y="216" fill="#e2e8f0" font-family="Liberation Sans, sans-serif" font-size="14" font-weight="700" text-anchor="middle">AVAYA</text>
+<text x="460" y="236" fill="#e2e8f0" font-family="Liberation Sans, sans-serif" font-size="11" text-anchor="middle">B199</text></g>
+<g id="line-keys">
+<g id="physical-key-1" data-key-index="1" cursor="pointer"><rect x="290.0" y="400.0" width="50" height="18" rx="6" fill="url(#keyGrad)" stroke="#27272a" stroke-width="1"/><rect id="led-1" x="294.0" y="405.0" width="7" height="8" rx="1.5" fill="#22c55e"/><text x="315.0" y="413.0" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">1</text><line x1="315.0" y1="388.0" x2="315.0" y2="400.0" stroke="#cbd5e1" stroke-width="1.2"/></g>
+<g id="physical-key-2" data-key-index="2" cursor="pointer"><rect x="348.0" y="400.0" width="50" height="18" rx="6" fill="url(#keyGrad)" stroke="#27272a" stroke-width="1"/><rect id="led-2" x="352.0" y="405.0" width="7" height="8" rx="1.5" fill="#22c55e"/><text x="373.0" y="413.0" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">2</text><line x1="373.0" y1="388.0" x2="373.0" y2="400.0" stroke="#cbd5e1" stroke-width="1.2"/></g>
+<g id="physical-key-3" data-key-index="3" cursor="pointer"><rect x="406.0" y="400.0" width="50" height="18" rx="6" fill="url(#keyGrad)" stroke="#27272a" stroke-width="1"/><rect id="led-3" x="410.0" y="405.0" width="7" height="8" rx="1.5" fill="#22c55e"/><text x="431.0" y="413.0" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">3</text><line x1="431.0" y1="388.0" x2="431.0" y2="400.0" stroke="#cbd5e1" stroke-width="1.2"/></g>
+<g id="physical-key-4" data-key-index="4" cursor="pointer"><rect x="464.0" y="400.0" width="50" height="18" rx="6" fill="url(#keyGrad)" stroke="#27272a" stroke-width="1"/><rect id="led-4" x="468.0" y="405.0" width="7" height="8" rx="1.5" fill="#22c55e"/><text x="489.0" y="413.0" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">4</text><line x1="489.0" y1="388.0" x2="489.0" y2="400.0" stroke="#cbd5e1" stroke-width="1.2"/></g>
+<g id="physical-key-5" data-key-index="5" cursor="pointer"><rect x="522.0" y="400.0" width="50" height="18" rx="6" fill="url(#keyGrad)" stroke="#27272a" stroke-width="1"/><rect id="led-5" x="526.0" y="405.0" width="7" height="8" rx="1.5" fill="#22c55e"/><text x="547.0" y="413.0" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">5</text><line x1="547.0" y1="388.0" x2="547.0" y2="400.0" stroke="#cbd5e1" stroke-width="1.2"/></g>
+<g id="physical-key-6" data-key-index="6" cursor="pointer"><rect x="580.0" y="400.0" width="50" height="18" rx="6" fill="url(#keyGrad)" stroke="#27272a" stroke-width="1"/><rect id="led-6" x="584.0" y="405.0" width="7" height="8" rx="1.5" fill="#22c55e"/><text x="605.0" y="413.0" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">6</text><line x1="605.0" y1="388.0" x2="605.0" y2="400.0" stroke="#cbd5e1" stroke-width="1.2"/></g>
+<g id="physical-key-7" data-key-index="7" cursor="pointer"><rect x="290.0" y="424.0" width="50" height="18" rx="6" fill="url(#keyGrad)" stroke="#27272a" stroke-width="1"/><rect id="led-7" x="294.0" y="429.0" width="7" height="8" rx="1.5" fill="#22c55e"/><text x="315.0" y="437.0" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">7</text><line x1="315.0" y1="388.0" x2="315.0" y2="424.0" stroke="#cbd5e1" stroke-width="1.2"/></g>
+<g id="physical-key-8" data-key-index="8" cursor="pointer"><rect x="348.0" y="424.0" width="50" height="18" rx="6" fill="url(#keyGrad)" stroke="#27272a" stroke-width="1"/><rect id="led-8" x="352.0" y="429.0" width="7" height="8" rx="1.5" fill="#22c55e"/><text x="373.0" y="437.0" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">8</text><line x1="373.0" y1="388.0" x2="373.0" y2="424.0" stroke="#cbd5e1" stroke-width="1.2"/></g>
+</g>
+<g id="dialpad">
+<g id="key-1" transform="translate(0,0)" cursor="pointer"><polygon points="282,448 318,448 322,482 278,482" fill="#0c0e12"/><polygon points="284,450 316,450 319,479 281,479" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="300" y="469" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">1</text></g>
+<g id="key-2" transform="translate(0,0)" cursor="pointer"><polygon points="324,448 360,448 364,482 320,482" fill="#0c0e12"/><polygon points="326,450 358,450 361,479 323,479" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="342" y="463" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">2</text><text x="342" y="476" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" font-weight="700" text-anchor="middle">ABC</text></g>
+<g id="key-3" transform="translate(0,0)" cursor="pointer"><polygon points="366,448 402,448 406,482 362,482" fill="#0c0e12"/><polygon points="368,450 400,450 403,479 365,479" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="384" y="463" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">3</text><text x="384" y="476" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" font-weight="700" text-anchor="middle">DEF</text></g>
+<g id="key-4" transform="translate(0,0)" cursor="pointer"><polygon points="282,490 318,490 322,524 278,524" fill="#0c0e12"/><polygon points="284,492 316,492 319,521 281,521" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="300" y="505" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">4</text><text x="300" y="518" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" font-weight="700" text-anchor="middle">GHI</text></g>
+<g id="key-5" transform="translate(0,0)" cursor="pointer"><polygon points="324,490 360,490 364,524 320,524" fill="#0c0e12"/><polygon points="326,492 358,492 361,521 323,521" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="342" y="505" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">5</text><text x="342" y="518" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" font-weight="700" text-anchor="middle">JKL</text><circle cx="354.0" cy="504.0" r="1.5" fill="#0b0d10" stroke="#94a3b8" stroke-width="0.6"/></g>
+<g id="key-6" transform="translate(0,0)" cursor="pointer"><polygon points="366,490 402,490 406,524 362,524" fill="#0c0e12"/><polygon points="368,492 400,492 403,521 365,521" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="384" y="505" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">6</text><text x="384" y="518" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" font-weight="700" text-anchor="middle">MNO</text></g>
+<g id="key-7" transform="translate(0,0)" cursor="pointer"><polygon points="282,532 318,532 322,566 278,566" fill="#0c0e12"/><polygon points="284,534 316,534 319,563 281,563" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="300" y="547" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">7</text><text x="300" y="560" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" font-weight="700" text-anchor="middle">PQRS</text></g>
+<g id="key-8" transform="translate(0,0)" cursor="pointer"><polygon points="324,532 360,532 364,566 320,566" fill="#0c0e12"/><polygon points="326,534 358,534 361,563 323,563" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="342" y="547" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">8</text><text x="342" y="560" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" font-weight="700" text-anchor="middle">TUV</text></g>
+<g id="key-9" transform="translate(0,0)" cursor="pointer"><polygon points="366,532 402,532 406,566 362,566" fill="#0c0e12"/><polygon points="368,534 400,534 403,563 365,563" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="384" y="547" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">9</text><text x="384" y="560" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" font-weight="700" text-anchor="middle">WXYZ</text></g>
+<g id="key-star" transform="translate(0,0)" cursor="pointer"><polygon points="282,574 318,574 322,608 278,608" fill="#0c0e12"/><polygon points="284,576 316,576 319,605 281,605" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="300" y="595" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">*</text></g>
+<g id="key-0" transform="translate(0,0)" cursor="pointer"><polygon points="324,574 360,574 364,608 320,608" fill="#0c0e12"/><polygon points="326,576 358,576 361,605 323,605" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="342" y="589" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">0</text><text x="342" y="602" fill="#cbd5e1" font-family="Liberation Sans, sans-serif" font-size="7" font-weight="700" text-anchor="middle">+</text></g>
+<g id="key-pound" transform="translate(0,0)" cursor="pointer"><polygon points="366,574 402,574 406,608 362,608" fill="#0c0e12"/><polygon points="368,576 400,576 403,605 365,605" fill="url(#keyGrad)" stroke="#52525b" stroke-width="1"/><text x="384" y="595" fill="#f8fafc" font-family="Liberation Sans, sans-serif" font-size="16" font-weight="700" text-anchor="middle">#</text></g>
+</g>
+<g id="fn-mute" transform="translate(470 482.0)" cursor="pointer"><circle cx="26" cy="26" r="24" fill="#111317"/><circle cx="26" cy="26" r="20" fill="#ef4444"/><rect x="22" y="16" width="8" height="10" rx="4" fill="none" stroke="#ffffff" stroke-width="1.6"/><path d="M18 24 a8 8 0 0 0 16 0 M26 32 V35" fill="none" stroke="#ffffff" stroke-width="1.5"/><line x1="16" y1="36" x2="36" y2="16" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/></g>
+<g id="bt-badge"><rect x="250" y="148" width="28" height="14" rx="3" fill="#0f172a"/><text x="264" y="158.5" fill="#e2e8f0" font-family="Liberation Sans, sans-serif" font-size="8" font-weight="700" text-anchor="middle">BT</text></g>
+<text x="460" y="800" fill="#94a3b8" font-family="Liberation Sans, sans-serif" font-size="11" text-anchor="middle">4 lines · 12 keys · 720×1280</text>
+</svg>

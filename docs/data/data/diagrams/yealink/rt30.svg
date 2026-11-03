@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="rt30-title rt30-desc">
+  <title id="rt30-title">Yealink RT30 DECT IP Multi-Cell/Single-Cell Repeater</title>
+  <desc id="rt30-desc">Front-view hardware-accurate vector diagram of the Yealink RT30 DECT Repeater featuring a brushed metallic silver rounded-rectangular upright housing on a dark charcoal desk stand base, left-side ventilation notches, upper-center recessed circular link emblem button, right-edge vertical column of 3 green status LEDs (RELAY, DECT, POWER), lower-left Yealink logo, and lower-right RT30 model badge.</desc>
+
+  <defs>
+    <!-- Brushed Silver-Aluminum Housing Gradient -->
+    <radialGradient id="rt30SilverBodyGrad" cx="46%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#e5e9ef"/>
+      <stop offset="48%" stop-color="#cdd3dc"/>
+      <stop offset="85%" stop-color="#b4bcc8"/>
+      <stop offset="100%" stop-color="#9ca5b2"/>
+    </radialGradient>
+
+    <linearGradient id="rt30EdgeBevelGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Recessed Circular Emblem Button Gradient -->
+    <linearGradient id="rt30EmblemBtnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#dce2ea"/>
+      <stop offset="100%" stop-color="#b8c0cc"/>
+    </linearGradient>
+
+    <!-- Dark Slate Desk Stand Base Gradient -->
+    <linearGradient id="rt30StandGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e2229"/>
+      <stop offset="40%" stop-color="#373d48"/>
+      <stop offset="88%" stop-color="#252a32"/>
+      <stop offset="100%" stop-color="#14171c"/>
+    </linearGradient>
+
+    <!-- Drop Shadow & LED Glow -->
+    <filter id="rt30ChassisShadow" x="-10%" y="-6%" width="120%" height="118%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+
+    <filter id="rt30LedGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- YEALINK RT30 DECT REPEATER CHASSIS & DESK STAND                         -->
+  <!-- ======================================================================= -->
+  <g id="rt30-chassis" filter="url(#rt30ChassisShadow)">
+
+    <!-- 1. LOWER DARK CHARCOAL DESK STAND BASE (x=312..608, y=690..736) -->
+    <g id="desk-stand">
+      <!-- Stand Neck Shadow Groove -->
+      <rect x="318" y="688" width="284" height="14" rx="3" fill="#0f1217"/>
+      <!-- Main Stand Foot -->
+      <path d="M 320 698
+               L 600 698
+               Q 608 698 608 706
+               L 608 728
+               Q 608 736 598 736
+               L 322 736
+               Q 312 736 312 728
+               L 312 706
+               Q 312 698 320 698
+               Z"
+            fill="url(#rt30StandGrad)" stroke="#12151a" stroke-width="1.2"/>
+      <line x1="316" y1="706" x2="604" y2="706" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
+    </g>
+
+    <!-- 2. LEFT-SIDE VENTILATION RIBS (Visible Along Left Edge y=360..634) -->
+    <g fill="#949da9" stroke="#7d8694" stroke-width="0.8">
+      <rect x="262" y="366" width="6" height="14" rx="2"/>
+      <rect x="262" y="394" width="6" height="14" rx="2"/>
+      <rect x="262" y="422" width="6" height="14" rx="2"/>
+      <rect x="262" y="450" width="6" height="14" rx="2"/>
+      <rect x="262" y="478" width="6" height="14" rx="2"/>
+      <rect x="262" y="506" width="6" height="14" rx="2"/>
+      <rect x="262" y="534" width="6" height="14" rx="2"/>
+      <rect x="262" y="562" width="6" height="14" rx="2"/>
+      <rect x="262" y="590" width="6" height="14" rx="2"/>
+      <rect x="262" y="618" width="6" height="14" rx="2"/>
+    </g>
+
+    <!-- 3. MAIN BRUSHED-SILVER UPRIGHT HOUSING (x=265..655, y=104..694, rx=34) -->
+    <rect x="265" y="104" width="390" height="590" rx="34" fill="url(#rt30SilverBodyGrad)" stroke="#8c95a2" stroke-width="1.6"/>
+    <rect x="267" y="106" width="386" height="586" rx="32.5" fill="url(#rt30EdgeBevelGrad)" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- ===================================================================== -->
+    <!-- 4. UPPER-CENTER RECESSED LINK BUTTON / EMBLEM (cx=460, cy=206, r=35)  -->
+    <!-- ===================================================================== -->
+    <g id="physical-key-1" data-key-index="1" cursor="pointer" transform="translate(460, 206)">
+      <!-- Recessed Bevel Ring -->
+      <circle cx="0" cy="0" r="36" fill="#9ca5b2" stroke="#eef2f6" stroke-width="1.2"/>
+      <!-- Raised Silver Cap -->
+      <circle cx="0" cy="0" r="33.5" fill="url(#rt30EmblemBtnGrad)" stroke="#8b94a0" stroke-width="1"/>
+      <!-- Interlocking Double-Loop Repeater Link Symbol -->
+      <g fill="none" stroke="#374151" stroke-width="4.2" stroke-linecap="round">
+        <!-- Left Loop -->
+        <circle cx="-8.5" cy="0" r="10.5"/>
+        <!-- Right Loop -->
+        <circle cx="8.5" cy="0" r="10.5"/>
+      </g>
+      <!-- Subtle Overlap Break to Show Interlocking Geometry -->
+      <path d="M -1 -8.5 L 1 -5.5 M -1 8.5 L 1 5.5" stroke="#dce2ea" stroke-width="2.2"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. RIGHT-SIDE VERTICAL STATUS LEDs (RELAY, DECT, POWER)               -->
+    <!-- ===================================================================== -->
+    <g id="status-leds" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#374151" text-anchor="end" letter-spacing="0.4">
+      <!-- RELAY LED (y=364) -->
+      <g id="led-relay">
+        <text x="618" y="367.5">RELAY</text>
+        <circle cx="632" cy="364" r="5" fill="#166534"/>
+        <circle cx="632" cy="364" r="4" fill="#22c55e" filter="url(#rt30LedGlow)"/>
+        <circle cx="630.5" cy="362.5" r="1.3" fill="#bbf7d0"/>
+      </g>
+
+      <!-- DECT LED (y=396) -->
+      <g id="led-dect">
+        <text x="618" y="399.5">DECT</text>
+        <circle cx="632" cy="396" r="5" fill="#166534"/>
+        <circle cx="632" cy="396" r="4" fill="#22c55e" filter="url(#rt30LedGlow)"/>
+        <circle cx="630.5" cy="394.5" r="1.3" fill="#bbf7d0"/>
+      </g>
+
+      <!-- POWER LED (y=428) -->
+      <g id="led-power">
+        <text x="618" y="431.5">POWER</text>
+        <circle cx="632" cy="428" r="5" fill="#166534"/>
+        <circle cx="632" cy="428" r="4" fill="#22c55e" filter="url(#rt30LedGlow)"/>
+        <circle cx="630.5" cy="426.5" r="1.3" fill="#bbf7d0"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. LOWER BRANDING: YEALINK WORDMARK (LEFT) & RT30 BADGE (RIGHT)       -->
+    <!-- ===================================================================== -->
+    <text x="300" y="646" fill="#1f242b" font-family="Inter, system-ui, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.4">Yealink</text>
+    <text x="622" y="646" fill="#374151" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700" text-anchor="end" letter-spacing="0.6">RT30</text>
+  </g>
+</svg>

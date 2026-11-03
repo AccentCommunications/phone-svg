@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flat-profile>
+  <!-- Cisco Device Configuration: {{ model }} ({{ mac }}) Rev #{{ revision }} -->
+  <User_ID_1_>{{ sip_username }}</User_ID_1_>
+  <Password_1_>{{ sip_password }}</Password_1_>
+  <Proxy_1_>{{ sip_server }}:{{ sip_port }}</Proxy_1_>
+  <SIP_Transport_1_>{{ sip_transport | default('TLS') }}</SIP_Transport_1_>
+  <Call_Pickup_Code>{{ blf_pickup_code_prefix | default('*8') }}</Call_Pickup_Code>
+{% if rls_uri %}
+  <RLS_URI>{{ rls_uri }}</RLS_URI>
+{% endif %}
+{% if wallpaper_url %}
+  <BMP_Picture_Download_URL>{{ wallpaper_url }}</BMP_Picture_Download_URL>
+{% endif %}
+{% if action_url_dnd_on %}
+  <Action_URL_DND_On>{{ action_url_dnd_on }}</Action_URL_DND_On>
+  <Action_URL_DND_Off>{{ action_url_dnd_off }}</Action_URL_DND_Off>
+  <Action_URL_Forward_On>{{ action_url_forward_on }}</Action_URL_Forward_On>
+  <Action_URL_Forward_Off>{{ action_url_forward_off }}</Action_URL_Forward_Off>
+{% endif %}
+{% if backup_sip_server %}
+  <!-- Backup SIP Server Redundancy (DEV-038) -->
+  <Backup_Proxy_1_>{{ backup_sip_server }}:{{ backup_sip_port | default(5060) }}</Backup_Proxy_1_>
+{% endif %}
+  <!-- Network, VLAN & QoS (DEV-038) -->
+  <Enable_VLAN>{{ 'Yes' if vlan_enabled else 'No' }}</Enable_VLAN>
+{% if vlan_id %}
+  <VLAN_ID>{{ vlan_id }}</VLAN_ID>
+  <VLAN_Priority>{{ vlan_priority | default(5) }}</VLAN_Priority>
+{% endif %}
+  <SIP_TOS_DiffServ_Value>{{ sip_dscp | default(24) }}</SIP_TOS_DiffServ_Value>
+  <RTP_TOS_DiffServ_Value>{{ rtp_dscp | default(46) }}</RTP_TOS_DiffServ_Value>
+{% if digit_map %}
+  <Dial_Plan_1_>{{ digit_map }}</Dial_Plan_1_>
+{% endif %}
+{% if device_type == "ATA_FAX" %}
+  <Echo_Canc_Enable_1_>No</Echo_Canc_Enable_1_>
+  <Silence_Supp_Enable_1_>No</Silence_Supp_Enable_1_>
+  <Fax_Enable_T38_1_>Yes</Fax_Enable_T38_1_>
+  <Jitter_Buffer_1_>fixed_300ms</Jitter_Buffer_1_>
+{% endif %}
+{% for k in line_keys %}
+{% if k.key_type in ("BLF", "blf_extension", "PARK_ORBIT", "park_orbit", "executive_delegate_toggle") %}
+  <Unit_1_Key_{{ k.key_index }}_>fnc=blf+sd;sub={{ k.value }};ext={{ k.extension_id or k.value }};nme={{ k.label }}</Unit_1_Key_{{ k.key_index }}_>
+{% elif k.key_type == "DTMF" %}
+  <Unit_1_Key_{{ k.key_index }}_>fnc=dtmf;digits={{ k.value }};nme={{ k.label }}</Unit_1_Key_{{ k.key_index }}_>
+{% else %}
+  <Unit_1_Key_{{ k.key_index }}_>fnc=sd;sub={{ k.value }};nme={{ k.label }}</Unit_1_Key_{{ k.key_index }}_>
+{% endif %}
+{% endfor %}
+{% if expansion_modules %}
+  <!-- Expansion Modules / Sidecars (DEV-026) -->
+{% for exp in expansion_modules %}
+  <!-- Sidecar Unit {{ exp.unit_number }} ({{ exp.module_type }}) -->
+{% for k in exp['keys'] %}
+{% if k.key_type in ("BLF", "blf_extension") %}
+  <Unit_{{ exp.unit_number + 1 }}_Key_{{ k.key_index }}_>fnc=blf+sd;sub={{ k.value }};ext={{ k.extension_id or k.value }};nme={{ k.label }}</Unit_{{ exp.unit_number + 1 }}_Key_{{ k.key_index }}_>
+{% elif k.key_type == "DTMF" %}
+  <Unit_{{ exp.unit_number + 1 }}_Key_{{ k.key_index }}_>fnc=dtmf;digits={{ k.value }};nme={{ k.label }}</Unit_{{ exp.unit_number + 1 }}_Key_{{ k.key_index }}_>
+{% else %}
+  <Unit_{{ exp.unit_number + 1 }}_Key_{{ k.key_index }}_>fnc=sd;sub={{ k.value }};nme={{ k.label }}</Unit_{{ exp.unit_number + 1 }}_Key_{{ k.key_index }}_>
+{% endif %}
+{% endfor %}
+{% endfor %}
+{% endif %}
+</flat-profile>

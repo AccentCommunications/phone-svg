@@ -1,0 +1,384 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="algo-8301-title algo-8301-desc">
+  <title id="algo-8301-title">Algo 8301 IP Paging Adapter &amp; Scheduler</title>
+  <desc id="algo-8301-desc">Hardware-accurate vector diagram of the Algo 8301 IP Paging Adapter &amp; Scheduler showing the rugged extruded-aluminum enclosure with side mounting flanges and T-slot channels, top silkscreen with ALGO 8301 Paging Adapter &amp; Scheduler branding, Front I/O Panel (Reset pinhole, PoE RJ45 network port, SIP/MCAST/INPUT/OUTPUT status LEDs, blue 3.5mm AUX IN and green 3.5mm AUX OUT jacks), and Rear I/O Panel (Balanced XLR Line Out &amp; Line In connectors and Euroblock terminal strip for Relay Input, Relay Output, and 8-Ohm Page Port).</desc>
+
+  <defs>
+    <!-- Brushed Clear-Anodized Extruded Aluminum Deck Gradient -->
+    <linearGradient id="aluDeckGrad8301" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5ebf2"/>
+      <stop offset="28%" stop-color="#d5dde7"/>
+      <stop offset="56%" stop-color="#c6d0dc"/>
+      <stop offset="82%" stop-color="#d7dfe9"/>
+      <stop offset="100%" stop-color="#b9c3d0"/>
+    </linearGradient>
+
+    <!-- Extruded Aluminum Side Rail Flanges Gradient -->
+    <linearGradient id="aluRailLeftGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b95a5"/>
+      <stop offset="35%" stop-color="#cbd3df"/>
+      <stop offset="70%" stop-color="#eef2f6"/>
+      <stop offset="100%" stop-color="#9aa4b4"/>
+    </linearGradient>
+
+    <linearGradient id="aluRailRightGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9aa4b4"/>
+      <stop offset="30%" stop-color="#eef2f6"/>
+      <stop offset="65%" stop-color="#cbd3df"/>
+      <stop offset="100%" stop-color="#8b95a5"/>
+    </linearGradient>
+
+    <!-- Matte Black Anodized Front/Rear Faceplate Gradient -->
+    <linearGradient id="blackBezelGrad8301" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d3139"/>
+      <stop offset="18%" stop-color="#1e2127"/>
+      <stop offset="85%" stop-color="#15171c"/>
+      <stop offset="100%" stop-color="#0c0e11"/>
+    </linearGradient>
+
+    <!-- Brushed Metal Shield & Connector Gradients -->
+    <linearGradient id="metalShieldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & Status LED Glows -->
+    <filter id="chassisShadow8301" x="-10%" y="-10%" width="120%" height="126%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.36"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.2"/>
+    </filter>
+
+    <filter id="ledGlow8301" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- 1. ALGO 8301 EXTRUDED-ALUMINUM TOP ENCLOSURE WITH MOUNTING FLANGES      -->
+  <!-- ======================================================================= -->
+  <g id="algo-8301-top-enclosure" transform="translate(150, 34)" filter="url(#chassisShadow8301)">
+
+    <!-- Left & Right Wall/Rack Side Mounting Flanges with Keyhole Slots -->
+    <g id="side-mounting-flanges">
+      <!-- Left Flange Wing -->
+      <path d="M 38 38 H 8 Q 0 38 0 46 V 314 Q 0 322 8 322 H 38 Z" fill="#23272f" stroke="#3f4654" stroke-width="1.4"/>
+      <circle cx="18" cy="82" r="6.5" fill="#0b0d10" stroke="#475569" stroke-width="1.2"/>
+      <rect x="14.5" y="70" width="7" height="12" rx="3.5" fill="#0b0d10"/>
+      <circle cx="18" cy="278" r="6.5" fill="#0b0d10" stroke="#475569" stroke-width="1.2"/>
+      <rect x="14.5" y="266" width="7" height="12" rx="3.5" fill="#0b0d10"/>
+
+      <!-- Right Flange Wing -->
+      <path d="M 582 38 H 612 Q 620 38 620 46 V 314 Q 620 322 612 322 H 582 Z" fill="#23272f" stroke="#3f4654" stroke-width="1.4"/>
+      <circle cx="602" cy="82" r="6.5" fill="#0b0d10" stroke="#475569" stroke-width="1.2"/>
+      <rect x="598.5" y="70" width="7" height="12" rx="3.5" fill="#0b0d10"/>
+      <circle cx="602" cy="278" r="6.5" fill="#0b0d10" stroke="#475569" stroke-width="1.2"/>
+      <rect x="598.5" y="266" width="7" height="12" rx="3.5" fill="#0b0d10"/>
+    </g>
+
+    <!-- Top & Bottom Black Cast-Aluminum End Caps (Front & Rear Bezels Visible from Top) -->
+    <rect x="32" y="8" width="556" height="22" rx="5" fill="#181b20" stroke="#333842" stroke-width="1.2"/>
+    <rect x="32" y="330" width="556" height="22" rx="5" fill="#181b20" stroke="#333842" stroke-width="1.2"/>
+
+    <!-- Extruded Aluminum Side Channel Rails (Left & Right Ribbed Profile) -->
+    <rect x="36" y="24" width="26" height="312" fill="url(#aluRailLeftGrad)" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="44" y1="24" x2="44" y2="336" stroke="#64748b" stroke-width="1.6"/>
+    <line x1="53" y1="24" x2="53" y2="336" stroke="#ffffff" stroke-width="1.4" opacity="0.8"/>
+
+    <rect x="558" y="24" width="26" height="312" fill="url(#aluRailRightGrad)" stroke="#94a3b8" stroke-width="1"/>
+    <line x1="576" y1="24" x2="576" y2="336" stroke="#64748b" stroke-width="1.6"/>
+    <line x1="567" y1="24" x2="567" y2="336" stroke="#ffffff" stroke-width="1.4" opacity="0.8"/>
+
+    <!-- Main Brushed Anodized Aluminum Center Deck (x=62..558, y=24..336) -->
+    <rect x="62" y="24" width="496" height="312" fill="url(#aluDeckGrad8301)" stroke="#94a3b8" stroke-width="1.2"/>
+
+    <!-- Subtle Brushed Grain Lines on Aluminum Deck -->
+    <g stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.8">
+      <line x1="64" y1="56" x2="556" y2="56"/>
+      <line x1="64" y1="112" x2="556" y2="112"/>
+      <line x1="64" y1="168" x2="556" y2="168"/>
+      <line x1="64" y1="224" x2="556" y2="224"/>
+      <line x1="64" y1="280" x2="556" y2="280"/>
+    </g>
+
+    <!-- Iconic Bold Dark Charcoal Silkscreen: ALGO + 8301 Paging Adapter & Scheduler -->
+    <g id="algo-8301-top-silkscreen" transform="translate(310, 156)">
+      <text x="0" y="0" fill="#2c323d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="78" font-weight="900" text-anchor="middle" letter-spacing="6">ALGO</text>
+      <text x="0" y="38" fill="#3b4252" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="800" text-anchor="middle" letter-spacing="2.8">8301 IP PAGING ADAPTER &amp; SCHEDULER</text>
+      <line x1="-168" y1="52" x2="168" y2="52" stroke="#64748b" stroke-width="1.2" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- Top Edge Port Callout Guides (Aligning with Rear Panel) -->
+    <g fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" letter-spacing="0.8">
+      <text x="148" y="42">BALANCED LINE OUT / IN</text>
+      <text x="334" y="42">RELAY IN / OUT &amp; PAGE PORT</text>
+      <text x="492" y="42">10/100 PoE NETWORK</text>
+    </g>
+
+    <!-- Bottom Edge Port Callout Guides (Aligning with Front Panel) -->
+    <g fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle" letter-spacing="0.7">
+      <text x="114" y="324">RESET</text>
+      <text x="196" y="324">PoE LAN (RJ45)</text>
+      <text x="320" y="324">SIP / MCAST / IN / OUT</text>
+      <text x="478" y="324">AUX IN / AUX OUT (3.5mm)</text>
+    </g>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 2. ALGO 8301 FRONT I/O PANEL (Exact Match to Reference Photo)           -->
+  <!--    Shows 4 Torx End-Cap Screws, RESET, PoE RJ45, Vertical Labels for    -->
+  <!--    SIP / MCAST / INPUT / OUTPUT LEDs, Blue AUX IN & Green AUX OUT 3.5mm -->
+  <!-- ======================================================================= -->
+  <g id="algo-8301-front-panel" transform="translate(116, 424)" filter="url(#chassisShadow8301)">
+    <!-- Section Label Badge -->
+    <text x="12" y="-10" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.4">FRONT PANEL — NETWORK, STATUS LEDS &amp; 3.5MM AUX AUDIO</text>
+
+    <!-- Extruded Aluminum Side Ribs Flanking Front Bezel -->
+    <rect x="0" y="8" width="22" height="148" rx="4" fill="url(#aluRailLeftGrad)" stroke="#64748b" stroke-width="1"/>
+    <rect x="666" y="8" width="22" height="148" rx="4" fill="url(#aluRailRightGrad)" stroke="#64748b" stroke-width="1"/>
+
+    <!-- Black Anodized Cast End-Cap Faceplate (660 x 164) -->
+    <rect x="14" y="0" width="660" height="164" rx="16" fill="url(#blackBezelGrad8301)" stroke="#3b4250" stroke-width="1.8"/>
+    <rect x="18" y="4" width="652" height="156" rx="13" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- 4 Corner Black Oxide Torx Screws Securing Faceplate (Exact Match to Photo) -->
+    <g id="front-corner-torx-screws" fill="#14171c" stroke="#3f4654" stroke-width="1.5">
+      <!-- Top-Left Screw -->
+      <g transform="translate(42, 28)">
+        <circle cx="0" cy="0" r="13" fill="#0d0f13"/>
+        <circle cx="0" cy="0" r="9.5"/>
+        <polygon points="0,-5 4.3,-2.5 4.3,2.5 0,5 -4.3,2.5 -4.3,-2.5" fill="#07080a" stroke="#475569" stroke-width="0.9"/>
+      </g>
+      <!-- Bottom-Left Screw -->
+      <g transform="translate(42, 136)">
+        <circle cx="0" cy="0" r="13" fill="#0d0f13"/>
+        <circle cx="0" cy="0" r="9.5"/>
+        <polygon points="0,-5 4.3,-2.5 4.3,2.5 0,5 -4.3,2.5 -4.3,-2.5" fill="#07080a" stroke="#475569" stroke-width="0.9"/>
+      </g>
+      <!-- Top-Right Screw -->
+      <g transform="translate(646, 28)">
+        <circle cx="0" cy="0" r="13" fill="#0d0f13"/>
+        <circle cx="0" cy="0" r="9.5"/>
+        <polygon points="0,-5 4.3,-2.5 4.3,2.5 0,5 -4.3,2.5 -4.3,-2.5" fill="#07080a" stroke="#475569" stroke-width="0.9"/>
+      </g>
+      <!-- Bottom-Right Screw -->
+      <g transform="translate(646, 136)">
+        <circle cx="0" cy="0" r="13" fill="#0d0f13"/>
+        <circle cx="0" cy="0" r="9.5"/>
+        <polygon points="0,-5 4.3,-2.5 4.3,2.5 0,5 -4.3,2.5 -4.3,-2.5" fill="#07080a" stroke="#475569" stroke-width="0.9"/>
+      </g>
+    </g>
+
+    <!-- 1. RESET Pinhole Button (Left of Ethernet Port, Matching Photo) -->
+    <g id="btn-reset" transform="translate(92, 82)">
+      <text x="0" y="-14" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" letter-spacing="0.6">RESET</text>
+      <circle cx="0" cy="4" r="6.5" fill="#07080a" stroke="#475569" stroke-width="1.4"/>
+      <circle cx="0" cy="4" r="2.8" fill="#1e293b"/>
+    </g>
+
+    <!-- 2. Shielded PoE RJ45 Ethernet Jack (Metallic Shield with Bottom LEDs) -->
+    <g id="port-poe-rj45" transform="translate(132, 38)">
+      <!-- Brushed Stainless RJ45 Shield Frame -->
+      <rect x="0" y="0" width="88" height="82" rx="4" fill="url(#metalShieldGrad)" stroke="#090b0e" stroke-width="2.2"/>
+      <!-- Dark Inner RJ45 Modular Cavity (Latch on Top) -->
+      <path d="M 28 8 H 60 V 22 H 74 V 68 H 14 V 22 H 28 Z" fill="#080a0f" stroke="#334155" stroke-width="1"/>
+      <!-- 8 Gold Contact Pins -->
+      <g stroke="#eab308" stroke-width="2.2" stroke-linecap="round">
+        <line x1="23" y1="22" x2="23" y2="38"/>
+        <line x1="29" y1="22" x2="29" y2="38"/>
+        <line x1="35" y1="22" x2="35" y2="38"/>
+        <line x1="41" y1="22" x2="41" y2="38"/>
+        <line x1="47" y1="22" x2="47" y2="38"/>
+        <line x1="53" y1="22" x2="53" y2="38"/>
+        <line x1="59" y1="22" x2="59" y2="38"/>
+        <line x1="65" y1="22" x2="65" y2="38"/>
+      </g>
+      <!-- Left Amber & Right Green Link/Act LEDs at Bottom Corners of Shield (Matching Photo) -->
+      <rect x="6" y="68" width="16" height="9" rx="1.5" fill="#eab308" stroke="#0f172a" stroke-width="1"/>
+      <rect x="66" y="68" width="16" height="9" rx="1.5" fill="#22c55e" stroke="#0f172a" stroke-width="1"/>
+      <text x="44" y="102" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.6">PoE NETWORK</text>
+    </g>
+
+    <!-- 3. 4 Status LEDs with Vertical Rotated Labels (SIP, MCAST, INPUT, OUTPUT) -->
+    <!--    Exact Match to Algo 8301 Reference Photo -->
+    <g id="status-leds-8301" transform="translate(264, 108)">
+      <!-- LED 1: SIP -->
+      <g id="led-sip" transform="translate(0, 0)">
+        <text x="4" y="-16" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800" text-anchor="start" letter-spacing="0.8" transform="rotate(-90 4 -16)">SIP</text>
+        <circle cx="0" cy="0" r="7" fill="#0ea5e9" stroke="#38bdf8" stroke-width="1.5" filter="url(#ledGlow8301)"/>
+        <circle cx="-2" cy="-2" r="2.2" fill="#e0f2fe"/>
+      </g>
+
+      <!-- LED 2: MCAST -->
+      <g id="led-mcast" transform="translate(36, 0)">
+        <text x="4" y="-16" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800" text-anchor="start" letter-spacing="0.8" transform="rotate(-90 4 -16)">MCAST</text>
+        <circle cx="0" cy="0" r="7" fill="#0ea5e9" stroke="#38bdf8" stroke-width="1.5" filter="url(#ledGlow8301)"/>
+        <circle cx="-2" cy="-2" r="2.2" fill="#e0f2fe"/>
+      </g>
+
+      <!-- LED 3: INPUT -->
+      <g id="led-input" transform="translate(72, 0)">
+        <text x="4" y="-16" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800" text-anchor="start" letter-spacing="0.8" transform="rotate(-90 4 -16)">INPUT</text>
+        <circle cx="0" cy="0" r="7" fill="#334155" stroke="#64748b" stroke-width="1.5"/>
+        <circle cx="-2" cy="-2" r="2" fill="#94a3b8" opacity="0.5"/>
+      </g>
+
+      <!-- LED 4: OUTPUT -->
+      <g id="led-output" transform="translate(108, 0)">
+        <text x="4" y="-16" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800" text-anchor="start" letter-spacing="0.8" transform="rotate(-90 4 -16)">OUTPUT</text>
+        <circle cx="0" cy="0" r="7" fill="#22c55e" stroke="#86efac" stroke-width="1.5" filter="url(#ledGlow8301)"/>
+        <circle cx="-2" cy="-2" r="2.2" fill="#dcfce7"/>
+      </g>
+    </g>
+
+    <!-- 4. Color-Coded 3.5mm TRS Audio Jacks: AUX IN (Light Blue) & AUX OUT (Lime Green) -->
+    <!-- AUX IN (Blue Ring 3.5mm Jack) -->
+    <g id="port-aux-in" transform="translate(454, 96)">
+      <text x="0" y="-42" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle" letter-spacing="0.6">AUX</text>
+      <text x="0" y="-28" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle" letter-spacing="0.6">IN</text>
+      <circle cx="0" cy="0" r="20" fill="#090b0f" stroke="#334155" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="13.5" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="7.5" fill="#05070a"/>
+      <path d="M -5 -10 A 11 11 0 0 1 5 -10" fill="none" stroke="#bae6fd" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- AUX OUT (Green Ring 3.5mm Jack) -->
+    <g id="port-aux-out" transform="translate(532, 96)">
+      <text x="0" y="-42" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle" letter-spacing="0.6">AUX</text>
+      <text x="0" y="-28" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="800" text-anchor="middle" letter-spacing="0.6">OUT</text>
+      <circle cx="0" cy="0" r="20" fill="#090b0f" stroke="#334155" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="13.5" fill="#84cc16" stroke="#4d7c0f" stroke-width="1.5"/>
+      <circle cx="0" cy="0" r="7.5" fill="#05070a"/>
+      <path d="M -5 -10 A 11 11 0 0 1 5 -10" fill="none" stroke="#d9f99d" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Front Panel Model Stamp -->
+    <text x="598" y="86" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800" text-anchor="middle" letter-spacing="0.8">8301</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 3. ALGO 8301 REAR I/O PANEL (Balanced XLR Line Out/In & Euroblock)      -->
+  <!-- ======================================================================= -->
+  <g id="algo-8301-rear-panel" transform="translate(116, 636)" filter="url(#chassisShadow8301)">
+    <!-- Section Label Badge -->
+    <text x="12" y="-10" fill="#475569" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="800" letter-spacing="1.4">REAR PANEL — BALANCED XLR LINE OUT / IN &amp; EUROBLOCK TERMINAL STRIP</text>
+
+    <!-- Extruded Aluminum Side Ribs Flanking Rear Bezel -->
+    <rect x="0" y="8" width="22" height="148" rx="4" fill="url(#aluRailLeftGrad)" stroke="#64748b" stroke-width="1"/>
+    <rect x="666" y="8" width="22" height="148" rx="4" fill="url(#aluRailRightGrad)" stroke="#64748b" stroke-width="1"/>
+
+    <!-- Black Anodized Cast End-Cap Rear Faceplate (660 x 164) -->
+    <rect x="14" y="0" width="660" height="164" rx="16" fill="url(#blackBezelGrad8301)" stroke="#3b4250" stroke-width="1.8"/>
+    <rect x="18" y="4" width="652" height="156" rx="13" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- 4 Corner Black Oxide Torx Screws -->
+    <g fill="#14171c" stroke="#3f4654" stroke-width="1.5">
+      <g transform="translate(42, 28)">
+        <circle cx="0" cy="0" r="13" fill="#0d0f13"/><circle cx="0" cy="0" r="9.5"/>
+        <polygon points="0,-5 4.3,-2.5 4.3,2.5 0,5 -4.3,2.5 -4.3,-2.5" fill="#07080a" stroke="#475569" stroke-width="0.9"/>
+      </g>
+      <g transform="translate(42, 136)">
+        <circle cx="0" cy="0" r="13" fill="#0d0f13"/><circle cx="0" cy="0" r="9.5"/>
+        <polygon points="0,-5 4.3,-2.5 4.3,2.5 0,5 -4.3,2.5 -4.3,-2.5" fill="#07080a" stroke="#475569" stroke-width="0.9"/>
+      </g>
+      <g transform="translate(646, 28)">
+        <circle cx="0" cy="0" r="13" fill="#0d0f13"/><circle cx="0" cy="0" r="9.5"/>
+        <polygon points="0,-5 4.3,-2.5 4.3,2.5 0,5 -4.3,2.5 -4.3,-2.5" fill="#07080a" stroke="#475569" stroke-width="0.9"/>
+      </g>
+      <g transform="translate(646, 136)">
+        <circle cx="0" cy="0" r="13" fill="#0d0f13"/><circle cx="0" cy="0" r="9.5"/>
+        <polygon points="0,-5 4.3,-2.5 4.3,2.5 0,5 -4.3,2.5 -4.3,-2.5" fill="#07080a" stroke="#475569" stroke-width="0.9"/>
+      </g>
+    </g>
+
+    <!-- 1. Balanced Isolated XLR-Mini LINE OUT Connector (To Legacy Amplifier) -->
+    <g id="port-xlr-line-out" transform="translate(106, 78)">
+      <text x="0" y="-44" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle" letter-spacing="0.5">XLR LINE OUT</text>
+      <!-- Locking Metallic XLR Barrel -->
+      <circle cx="0" cy="0" r="28" fill="url(#metalShieldGrad)" stroke="#090b0e" stroke-width="2"/>
+      <!-- Top Push-Lock Release Tab -->
+      <rect x="-8" y="-31" width="16" height="7" rx="2" fill="#cbd5e1" stroke="#1e293b" stroke-width="1"/>
+      <!-- Inner Insulated 3-Pin Balanced Socket -->
+      <circle cx="0" cy="0" r="18.5" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+      <!-- Keyway Notch at Top -->
+      <rect x="-4" y="-19.5" width="8" height="4.5" fill="#0f172a"/>
+      <!-- 3 Balanced Gold XLR Pins (1: GND, 2: HOT +, 3: COLD -) -->
+      <circle cx="-7.5" cy="-3.5" r="3.4" fill="#eab308" stroke="#713f12" stroke-width="1"/>
+      <circle cx="7.5" cy="-3.5" r="3.4" fill="#eab308" stroke="#713f12" stroke-width="1"/>
+      <circle cx="0" cy="8.5" r="3.4" fill="#eab308" stroke="#713f12" stroke-width="1"/>
+      <text x="0" y="48" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle">BALANCED OUT</text>
+    </g>
+
+    <!-- 2. Balanced Isolated XLR-Mini LINE IN Connector -->
+    <g id="port-xlr-line-in" transform="translate(200, 78)">
+      <text x="0" y="-44" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle" letter-spacing="0.5">XLR LINE IN</text>
+      <circle cx="0" cy="0" r="28" fill="url(#metalShieldGrad)" stroke="#090b0e" stroke-width="2"/>
+      <rect x="-8" y="-31" width="16" height="7" rx="2" fill="#cbd5e1" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="0" cy="0" r="18.5" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+      <rect x="-4" y="-19.5" width="8" height="4.5" fill="#0f172a"/>
+      <circle cx="-7.5" cy="-3.5" r="3.4" fill="#eab308" stroke="#713f12" stroke-width="1"/>
+      <circle cx="7.5" cy="-3.5" r="3.4" fill="#eab308" stroke="#713f12" stroke-width="1"/>
+      <circle cx="0" cy="8.5" r="3.4" fill="#eab308" stroke="#713f12" stroke-width="1"/>
+      <text x="0" y="48" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" text-anchor="middle">BALANCED IN</text>
+    </g>
+
+    <!-- 3. Pluggable 8-Position Euroblock Terminal Strip (Relay In, Relay Out, Line Out, Page Port) -->
+    <g id="port-euroblock-strip" transform="translate(274, 48)">
+      <text x="156" y="-14" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle" letter-spacing="0.5">EUROBLOCK TERMINALS (RELAY IN / RELAY OUT / 8&#937; PAGE PORT)</text>
+
+      <!-- Industrial Green Pluggable Euroblock Header (312 x 62) -->
+      <rect x="0" y="0" width="312" height="62" rx="5" fill="#15803d" stroke="#052e16" stroke-width="2"/>
+      <rect x="6" y="6" width="300" height="28" rx="2.5" fill="#166534" stroke="#14532d" stroke-width="1"/>
+
+      <!-- 8 Captive Screw Terminals + Wire Cage Apertures -->
+      <g transform="translate(24, 20)">
+        <!-- Terminal 1 & 2: RELAY INPUT -->
+        <circle cx="0" cy="0" r="9.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+        <line x1="-6" y1="-2" x2="6" y2="2" stroke="#1e293b" stroke-width="1.8"/>
+        <rect x="-7" y="18" width="14" height="10" rx="1.5" fill="#052e16"/>
+
+        <circle cx="38" cy="0" r="9.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+        <line x1="32" y1="2" x2="44" y2="-2" stroke="#1e293b" stroke-width="1.8"/>
+        <rect x="31" y="18" width="14" height="10" rx="1.5" fill="#052e16"/>
+
+        <!-- Terminal 3 & 4: RELAY OUTPUT -->
+        <circle cx="76" cy="0" r="9.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+        <line x1="70" y1="-2" x2="82" y2="2" stroke="#1e293b" stroke-width="1.8"/>
+        <rect x="69" y="18" width="14" height="10" rx="1.5" fill="#052e16"/>
+
+        <circle cx="114" cy="0" r="9.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+        <line x1="108" y1="2" x2="120" y2="-2" stroke="#1e293b" stroke-width="1.8"/>
+        <rect x="107" y="18" width="14" height="10" rx="1.5" fill="#052e16"/>
+
+        <!-- Terminal 5 & 6: BALANCED LINE OUT (+/-) -->
+        <circle cx="152" cy="0" r="9.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+        <line x1="146" y1="-2" x2="158" y2="2" stroke="#1e293b" stroke-width="1.8"/>
+        <rect x="145" y="18" width="14" height="10" rx="1.5" fill="#052e16"/>
+
+        <circle cx="190" cy="0" r="9.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+        <line x1="184" y1="2" x2="196" y2="-2" stroke="#1e293b" stroke-width="1.8"/>
+        <rect x="183" y="18" width="14" height="10" rx="1.5" fill="#052e16"/>
+
+        <!-- Terminal 7 & 8: 8-OHM PAGE PORT -->
+        <circle cx="228" cy="0" r="9.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+        <line x1="222" y1="-2" x2="234" y2="2" stroke="#1e293b" stroke-width="1.8"/>
+        <rect x="221" y="18" width="14" height="10" rx="1.5" fill="#052e16"/>
+
+        <circle cx="266" cy="0" r="9.5" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+        <line x1="260" y1="2" x2="272" y2="-2" stroke="#1e293b" stroke-width="1.8"/>
+        <rect x="259" y="18" width="14" height="10" rx="1.5" fill="#052e16"/>
+      </g>
+
+      <!-- Terminal Silkscreen Pair Labels -->
+      <g fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">
+        <text x="43" y="78">RELAY IN</text>
+        <text x="119" y="78">RELAY OUT</text>
+        <text x="195" y="78">LINE OUT (+/-)</text>
+        <text x="271" y="78">8&#937; PAGE PORT</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="spa112-title spa112-desc">
+  <title id="spa112-title">Cisco SPA112 2-Port Phone Adapter (ATA)</title>
+  <desc id="spa112-desc">Hardware-accurate vector diagram of the Cisco SPA112 2-Port Phone Adapter showing the compact matte-charcoal square top enclosure with sculpted center channel, embossed silver CISCO bridge logo, front-edge bevel with 4 glowing green status LEDs (Power, Internet, Phone 1, Phone 2), and the rear I/O panel below with PHONE 1 (RJ11), PHONE 2 (RJ11), ETHERNET / INTERNET (blue RJ45), RESET pinhole, and DC 5V barrel power jack.</desc>
+
+  <defs>
+    <!-- Matte Charcoal-Slate Cisco SPA Enclosure Gradients -->
+    <linearGradient id="spaBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#353940"/>
+      <stop offset="50%" stop-color="#26292f"/>
+      <stop offset="100%" stop-color="#191b20"/>
+    </linearGradient>
+
+    <linearGradient id="spaCenterBandGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c4048"/>
+      <stop offset="50%" stop-color="#2c3037"/>
+      <stop offset="100%" stop-color="#1f2228"/>
+    </linearGradient>
+
+    <linearGradient id="frontBevelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2f333b"/>
+      <stop offset="100%" stop-color="#14161a"/>
+    </linearGradient>
+
+    <!-- Rear Port Panel Gradients -->
+    <linearGradient id="rearPanelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#31353d"/>
+      <stop offset="18%" stop-color="#23262c"/>
+      <stop offset="85%" stop-color="#181a1f"/>
+      <stop offset="100%" stop-color="#101215"/>
+    </linearGradient>
+
+    <linearGradient id="rj11GrayGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+
+    <linearGradient id="rj45BlueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+
+    <!-- Drop Shadow & Green LED Glow -->
+    <filter id="chassisShadow" x="-10%" y="-8%" width="120%" height="122%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="greenLedGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- 1. CISCO SPA112 TOP VIEW ENCLOSURE (x=206..714, y=54..554)              -->
+  <!-- ======================================================================= -->
+  <g id="spa112-top-enclosure" filter="url(#chassisShadow)">
+
+    <!-- Outer Matte-Charcoal Square Enclosure Shell (508 x 500) -->
+    <rect x="206" y="54" width="508" height="500" rx="44" fill="url(#spaBodyGrad)" stroke="#474c56" stroke-width="2"/>
+    <rect x="209" y="57" width="502" height="494" rx="41" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- Raised Center Architectural Band (Signature Cisco Small Business Top Channel) -->
+    <path d="M 332 56 H 588 V 484 H 332 Z" fill="url(#spaCenterBandGrad)"/>
+    <!-- Left & Right Sculpted Seam Grooves Flanking Center Band -->
+    <line x1="332" y1="68" x2="332" y2="484" stroke="#111317" stroke-width="3.5"/>
+    <line x1="334.5" y1="68" x2="334.5" y2="484" stroke="#525864" stroke-width="1" stroke-opacity="0.6"/>
+    <line x1="588" y1="68" x2="588" y2="484" stroke="#111317" stroke-width="3.5"/>
+    <line x1="585.5" y1="68" x2="585.5" y2="484" stroke="#525864" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- Center Embossed Silver CISCO Bridge Logo & Wordmark -->
+    <g id="cisco-top-logo" transform="translate(460, 258)">
+      <!-- 9 Bridge Bars (. | || | || | .) -->
+      <g stroke="#cbd5e1" stroke-width="5.2" stroke-linecap="round" opacity="0.88">
+        <line x1="-64" y1="-6" x2="-64" y2="-18"/>
+        <line x1="-48" y1="-2" x2="-48" y2="-30"/>
+        <line x1="-32" y1="2"  x2="-32" y2="-46"/>
+        <line x1="-16" y1="-2" x2="-16" y2="-30"/>
+        <line x1="0"   y1="-6" x2="0"   y2="-18"/>
+        <line x1="16"  y1="-2" x2="16"  y2="-30"/>
+        <line x1="32"  y1="2"  x2="32"  y2="-46"/>
+        <line x1="48"  y1="-2" x2="48"  y2="-30"/>
+        <line x1="64"  y1="-6" x2="64"  y2="-18"/>
+      </g>
+      <text x="0" y="34" fill="#cbd5e1" opacity="0.9" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="900" text-anchor="middle" letter-spacing="5">CISCO</text>
+    </g>
+
+    <!-- Product Series Title on Lower Center Channel -->
+    <text x="460" y="458" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="13.5" font-weight="600" text-anchor="middle" letter-spacing="0.6">2-Port Phone Adapter</text>
+    <text x="676" y="102" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="end" letter-spacing="1.2">SPA112</text>
+
+    <!-- ===================================================================== -->
+    <!-- FRONT-EDGE BEVEL WITH 4 GLOWING GREEN STATUS LEDS                     -->
+    <!--   1. Power   2. Internet   3. Phone 1   4. Phone 2                    -->
+    <!-- ===================================================================== -->
+    <path d="M 208 484
+             H 712
+             L 708 518
+             Q 704 552 670 552
+             H 250
+             Q 216 552 212 518
+             Z"
+          fill="url(#frontBevelGrad)" stroke="#3b4049" stroke-width="1.2"/>
+    <line x1="210" y1="484" x2="710" y2="484" stroke="#525866" stroke-width="1.2" stroke-opacity="0.7"/>
+
+    <!-- 4 Status LEDs & Silkscreened Icons Centered Along Front Bevel -->
+    <g id="front-status-leds" transform="translate(0, 514)" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#e2e8f0" text-anchor="middle">
+
+      <!-- LED 1: Power (x=304) -->
+      <g id="led-power" transform="translate(304, 0)">
+        <!-- Silkscreened Power Icon -->
+        <g transform="translate(0, -14)">
+          <path d="M -5.5 -4 A 7.5 7.5 0 1 0 5.5 -4" fill="none" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
+          <line x1="0" y1="-9" x2="0" y2="-1" stroke="#e2e8f0" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+        <!-- Glowing Green Pill LED -->
+        <rect x="-8" y="2" width="16" height="6" rx="3" fill="#4ade80" filter="url(#greenLedGlow)"/>
+        <text x="0" y="23">Power</text>
+      </g>
+
+      <!-- LED 2: Internet (x=408) -->
+      <g id="led-internet" transform="translate(408, 0)">
+        <!-- Silkscreened Globe/Network Icon -->
+        <g transform="translate(0, -14)">
+          <circle cx="0" cy="0" r="7.5" fill="none" stroke="#e2e8f0" stroke-width="1.6"/>
+          <ellipse cx="0" cy="0" rx="3.5" ry="7.5" fill="none" stroke="#e2e8f0" stroke-width="1.3"/>
+          <line x1="-7" y1="-2" x2="7" y2="-2" stroke="#e2e8f0" stroke-width="1.2"/>
+          <line x1="-7" y1="2.5" x2="7" y2="2.5" stroke="#e2e8f0" stroke-width="1.2"/>
+        </g>
+        <!-- Glowing Green Pill LED -->
+        <rect x="-8" y="2" width="16" height="6" rx="3" fill="#4ade80" filter="url(#greenLedGlow)"/>
+        <text x="0" y="23">Internet</text>
+      </g>
+
+      <!-- LED 3: Phone 1 (x=512) -->
+      <g id="led-phone-1" transform="translate(512, 0)">
+        <!-- Silkscreened Handset + "1" Icon -->
+        <g transform="translate(0, -14)">
+          <path d="M -7 -1 C -4 -5, 4 -5, 7 -1" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+          <rect x="-8.5" y="-1.5" width="3.8" height="4.2" rx="1" fill="#e2e8f0"/>
+          <rect x="4.7" y="-1.5" width="3.8" height="4.2" rx="1" fill="#e2e8f0"/>
+          <text x="13" y="3" font-size="9.5" font-weight="800">1</text>
+        </g>
+        <!-- Glowing Green Pill LED -->
+        <rect x="-8" y="2" width="16" height="6" rx="3" fill="#4ade80" filter="url(#greenLedGlow)"/>
+        <text x="0" y="23">Phone 1</text>
+      </g>
+
+      <!-- LED 4: Phone 2 (x=616) -->
+      <g id="led-phone-2" transform="translate(616, 0)">
+        <!-- Silkscreened Handset + "2" Icon -->
+        <g transform="translate(0, -14)">
+          <path d="M -7 -1 C -4 -5, 4 -5, 7 -1" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+          <rect x="-8.5" y="-1.5" width="3.8" height="4.2" rx="1" fill="#e2e8f0"/>
+          <rect x="4.7" y="-1.5" width="3.8" height="4.2" rx="1" fill="#e2e8f0"/>
+          <text x="13" y="3" font-size="9.5" font-weight="800">2</text>
+        </g>
+        <!-- Glowing Green Pill LED -->
+        <rect x="-8" y="2" width="16" height="6" rx="3" fill="#4ade80" filter="url(#greenLedGlow)"/>
+        <text x="0" y="23">Phone 2</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 2. CISCO SPA112 REAR I/O PORT PANEL (x=196..724, y=608..772)            -->
+  <!--    Shows PHONE 1 (RJ11), PHONE 2 (RJ11), ETHERNET/INTERNET (RJ45),      -->
+  <!--    RESET Pinhole, and DC 5V Barrel Power Port                           -->
+  <!-- ======================================================================= -->
+  <g id="spa112-rear-io-panel" transform="translate(196, 608)" filter="url(#chassisShadow)">
+    <!-- Rubber Base Feet -->
+    <rect x="36" y="160" width="54" height="8" rx="4" fill="#090a0d"/>
+    <rect x="438" y="160" width="54" height="8" rx="4" fill="#090a0d"/>
+
+    <!-- Main Rear Chassis Molding (528 x 162) -->
+    <rect x="0" y="0" width="528" height="162" rx="18" fill="url(#rearPanelGrad)" stroke="#434852" stroke-width="1.8"/>
+    <line x1="14" y1="14" x2="514" y2="14" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.2"/>
+    <line x1="12" y1="148" x2="516" y2="148" stroke="#090b0e" stroke-width="2"/>
+
+    <!-- ================================================================= -->
+    <!-- PORT 1: PHONE 1 RJ11 ANALOG FXS JACK                              -->
+    <!-- ================================================================= -->
+    <g id="port-phone-1" transform="translate(38, 26)">
+      <!-- Handset + "1" Silkscreened Above Port -->
+      <g transform="translate(35, 12)">
+        <path d="M -7 -1 C -4 -5, 4 -5, 7 -1" fill="none" stroke="#f8fafc" stroke-width="2.2" stroke-linecap="round"/>
+        <rect x="-8.5" y="-1.5" width="4" height="4.5" rx="1" fill="#f8fafc"/>
+        <rect x="4.5" y="-1.5" width="4" height="4.5" rx="1" fill="#f8fafc"/>
+      </g>
+      <!-- Gray RJ11 Jack Bezel (70 x 70) -->
+      <rect x="0" y="28" width="70" height="70" rx="4" fill="url(#rj11GrayGrad)" stroke="#0f1319" stroke-width="2"/>
+      <!-- Recessed RJ11 Latch & Cavity -->
+      <path d="M 23 32 H 47 V 44 H 57 V 86 H 13 V 44 H 23 Z" fill="#0d1015" stroke="#475569" stroke-width="1"/>
+      <!-- 4 Gold RJ11 Contact Pins -->
+      <g stroke="#eab308" stroke-width="2.2" stroke-linecap="round">
+        <line x1="26" y1="72" x2="26" y2="86"/>
+        <line x1="32" y1="72" x2="32" y2="86"/>
+        <line x1="38" y1="72" x2="38" y2="86"/>
+        <line x1="44" y1="72" x2="44" y2="86"/>
+      </g>
+      <text x="35" y="115" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" letter-spacing="0.5">PHONE 1</text>
+    </g>
+
+    <!-- ================================================================= -->
+    <!-- PORT 2: PHONE 2 RJ11 ANALOG FXS JACK                              -->
+    <!-- ================================================================= -->
+    <g id="port-phone-2" transform="translate(132, 26)">
+      <!-- Handset + "2" Silkscreened Above Port -->
+      <g transform="translate(35, 12)">
+        <path d="M -7 -1 C -4 -5, 4 -5, 7 -1" fill="none" stroke="#f8fafc" stroke-width="2.2" stroke-linecap="round"/>
+        <rect x="-8.5" y="-1.5" width="4" height="4.5" rx="1" fill="#f8fafc"/>
+        <rect x="4.5" y="-1.5" width="4" height="4.5" rx="1" fill="#f8fafc"/>
+      </g>
+      <!-- Gray RJ11 Jack Bezel (70 x 70) -->
+      <rect x="0" y="28" width="70" height="70" rx="4" fill="url(#rj11GrayGrad)" stroke="#0f1319" stroke-width="2"/>
+      <!-- Recessed RJ11 Latch & Cavity -->
+      <path d="M 23 32 H 47 V 44 H 57 V 86 H 13 V 44 H 23 Z" fill="#0d1015" stroke="#475569" stroke-width="1"/>
+      <!-- 4 Gold RJ11 Contact Pins -->
+      <g stroke="#eab308" stroke-width="2.2" stroke-linecap="round">
+        <line x1="26" y1="72" x2="26" y2="86"/>
+        <line x1="32" y1="72" x2="32" y2="86"/>
+        <line x1="38" y1="72" x2="38" y2="86"/>
+        <line x1="44" y1="72" x2="44" y2="86"/>
+      </g>
+      <text x="35" y="115" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" letter-spacing="0.5">PHONE 2</text>
+    </g>
+
+    <!-- ================================================================= -->
+    <!-- PORT 3: ETHERNET / INTERNET 10/100 RJ45 JACK (Blue Housing)       -->
+    <!-- ================================================================= -->
+    <g id="port-internet" transform="translate(232, 26)">
+      <!-- Network Symbol Above Port -->
+      <g transform="translate(43, 12)">
+        <circle cx="0" cy="0" r="8" fill="none" stroke="#f8fafc" stroke-width="1.6"/>
+        <ellipse cx="0" cy="0" rx="3.8" ry="8" fill="none" stroke="#f8fafc" stroke-width="1.3"/>
+        <line x1="-7.5" y1="-2.2" x2="7.5" y2="-2.2" stroke="#f8fafc" stroke-width="1.2"/>
+        <line x1="-7.5" y1="2.5" x2="7.5" y2="2.5" stroke="#f8fafc" stroke-width="1.2"/>
+      </g>
+
+      <!-- Blue RJ45 Jack Bezel (86 x 70) -->
+      <rect x="0" y="28" width="86" height="70" rx="4" fill="url(#rj45BlueGrad)" stroke="#0f1319" stroke-width="2"/>
+      <!-- Left & Right Link/Activity LEDs -->
+      <rect x="6" y="33" width="16" height="10" rx="1.5" fill="#4ade80" stroke="#0f172a" stroke-width="1"/>
+      <rect x="64" y="33" width="16" height="10" rx="1.5" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+      <!-- Recessed RJ45 Latch & Cavity -->
+      <path d="M 29 32 H 57 V 44 H 69 V 86 H 17 V 44 H 29 Z" fill="#0b1320" stroke="#0369a1" stroke-width="1"/>
+      <!-- 8 Gold RJ45 Contact Pins -->
+      <g stroke="#eab308" stroke-width="2" stroke-linecap="round">
+        <line x1="25.5" y1="72" x2="25.5" y2="85"/>
+        <line x1="30.5" y1="72" x2="30.5" y2="85"/>
+        <line x1="35.5" y1="72" x2="35.5" y2="85"/>
+        <line x1="40.5" y1="72" x2="40.5" y2="85"/>
+        <line x1="45.5" y1="72" x2="45.5" y2="85"/>
+        <line x1="50.5" y1="72" x2="50.5" y2="85"/>
+        <line x1="55.5" y1="72" x2="55.5" y2="85"/>
+        <line x1="60.5" y1="72" x2="60.5" y2="85"/>
+      </g>
+      <text x="43" y="115" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" letter-spacing="0.5">INTERNET</text>
+    </g>
+
+    <!-- ================================================================= -->
+    <!-- PORT 4: RECESSED FACTORY RESET PINHOLE                            -->
+    <!-- ================================================================= -->
+    <g id="port-reset" transform="translate(366, 72)">
+      <circle cx="0" cy="16" r="8" fill="#090b0e" stroke="#474c56" stroke-width="1.5"/>
+      <circle cx="0" cy="16" r="3.2" fill="#1e2229"/>
+      <text x="0" y="69" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" letter-spacing="0.5">RESET</text>
+    </g>
+
+    <!-- ================================================================= -->
+    <!-- PORT 5: DC 5V BARREL POWER INPUT JACK                             -->
+    <!-- ================================================================= -->
+    <g id="port-dc5v" transform="translate(446, 54)">
+      <!-- Recessed Circular Barrel Jack Housing -->
+      <rect x="-26" y="4" width="52" height="68" rx="6" fill="#14171c" stroke="#383c44" stroke-width="1.5"/>
+      <circle cx="0" cy="36" r="17" fill="#080a0d" stroke="#475569" stroke-width="1.5"/>
+      <circle cx="0" cy="36" r="11" fill="#11141a" stroke="#334155" stroke-width="1"/>
+      <!-- Center Positive Metallic Pin -->
+      <circle cx="0" cy="36" r="4.2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+      <text x="0" y="87" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="800" text-anchor="middle" letter-spacing="0.5">DC 5V</text>
+    </g>
+  </g>
+</svg>

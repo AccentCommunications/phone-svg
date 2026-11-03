@@ -1,0 +1,442 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="gxv3370-title gxv3370-desc">
+  <title id="gxv3370-title">Grandstream GXV3370 IP Video Phone for Android</title>
+  <desc id="gxv3370-desc">Front-view hardware vector diagram of the Grandstream GXV3370 16-Line 7-Inch Touch Screen IP Video Phone for Android featuring a wide matte dark-charcoal landscape chassis with a stepped upper handset silhouette, sculpted ergonomic handset with silver side contour rim and bottom (( HD )) emblem, top-right curved green LED status lens, GRANDSTREAM wordmark, recessed black inner bezel with large circular rotatable camera wheel housing at top center, 7-inch (1024x600) capacitive touchscreen showing the My account and 4x3 dialpad/Audio call/Video call interface, and 5 bottom capacitive touch keys.</desc>
+
+  <defs>
+    <!-- Matte Dark-Charcoal Outer Chassis Gradient -->
+    <linearGradient id="outerChassisGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3c3f45"/>
+      <stop offset="45%" stop-color="#303338"/>
+      <stop offset="100%" stop-color="#25282c"/>
+    </linearGradient>
+
+    <!-- Subtle Outer Rim Bevel Highlight -->
+    <linearGradient id="chassisRimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5a5f68"/>
+      <stop offset="50%" stop-color="#3f434a"/>
+      <stop offset="100%" stop-color="#222529"/>
+    </linearGradient>
+
+    <!-- Recessed Inner Black Display Bezel (Clean Uniform Surface, Zero Glare Polygons) -->
+    <linearGradient id="innerBezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#191b1f"/>
+      <stop offset="50%" stop-color="#14161a"/>
+      <stop offset="100%" stop-color="#0f1114"/>
+    </linearGradient>
+
+    <!-- Rotatable Circular Camera Wheel Gradient -->
+    <radialGradient id="cameraWheelGrad" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#3a3d44"/>
+      <stop offset="65%" stop-color="#1b1d22"/>
+      <stop offset="100%" stop-color="#0b0c0e"/>
+    </radialGradient>
+
+    <!-- Sculpted Ergonomic Handset Back Gradient -->
+    <linearGradient id="gxv3370HandsetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#282b30"/>
+      <stop offset="15%" stop-color="#454951"/>
+      <stop offset="36%" stop-color="#34373d"/>
+      <stop offset="55%" stop-color="#292c31"/>
+      <stop offset="78%" stop-color="#35383f"/>
+      <stop offset="91%" stop-color="#525760"/>
+      <stop offset="100%" stop-color="#2d3036"/>
+    </linearGradient>
+
+    <linearGradient id="gxv3370HandsetVertShade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="9%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="88%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <!-- Metallic Chrome/Silver Handset Side Perimeter Rim -->
+    <linearGradient id="handsetChromeRim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="30%" stop-color="#f8fafc"/>
+      <stop offset="70%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+
+    <!-- 7-Inch Touchscreen Wallpaper Gradient -->
+    <linearGradient id="screenSkyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1d3f8a"/>
+      <stop offset="55%" stop-color="#2960a8"/>
+      <stop offset="100%" stop-color="#48b2e2"/>
+    </linearGradient>
+
+    <!-- Touch Dialpad Key Tile Gradient -->
+    <linearGradient id="touchKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d8e0e9"/>
+      <stop offset="100%" stop-color="#c3cedb"/>
+    </linearGradient>
+
+    <!-- Green Audio / Video Call Tile Gradient -->
+    <linearGradient id="callTileGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7ec084"/>
+      <stop offset="100%" stop-color="#65ab6c"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & Glows -->
+    <filter id="chassisShadow" x="-8%" y="-8%" width="120%" height="122%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+
+    <filter id="handsetShadow" x="-15%" y="-5%" width="140%" height="114%">
+      <feDropShadow dx="6" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+
+    <filter id="ledGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- GRANDSTREAM GXV3370 HARDWARE CHASSIS (Stepped Upper Handset Silhouette) -->
+  <!-- ======================================================================= -->
+  <g filter="url(#chassisShadow)">
+
+    <!-- 1. WIDE LANDSCAPE MATTE DARK-CHARCOAL DESKTOP CHASSIS (x=136..876, y=224..696) -->
+    <rect x="136" y="224" width="740" height="472" rx="18"
+          fill="url(#outerChassisGrad)" stroke="url(#chassisRimGrad)" stroke-width="1.8"/>
+
+    <!-- Subtle Inner Perimeter Highlight on Main Chassis -->
+    <rect x="138" y="226" width="736" height="468" rx="16.5"
+          fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+
+    <!-- Top-Right Corner Curved Green Status / MWI LED Lens -->
+    <path d="M 844 224
+             L 858 224
+             Q 876 224 876 242
+             L 876 246
+             L 867 246
+             Q 865 233 852 232
+             L 844 232 Z"
+          fill="#34d399" stroke="#10b981" stroke-width="0.8" filter="url(#ledGlow)"/>
+    <path d="M 846 225.5 L 858 225.5 Q 873 225.5 874 240"
+          fill="none" stroke="#a7f3d0" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Recessed Handset Cradle Well & Speaker/Mic Perforation Dots Beside Handset Waist -->
+    <rect x="146" y="242" width="154" height="440" rx="22" fill="#17191d" stroke="#282b31" stroke-width="1.2"/>
+    <g fill="#121417" opacity="0.85">
+      <circle cx="305" cy="436" r="1.4"/>
+      <circle cx="305" cy="442" r="1.4"/>
+      <circle cx="305" cy="448" r="1.4"/>
+      <circle cx="305" cy="454" r="1.4"/>
+      <circle cx="305" cy="460" r="1.4"/>
+      <circle cx="309" cy="440" r="1.3"/>
+      <circle cx="309" cy="446" r="1.3"/>
+      <circle cx="309" cy="452" r="1.3"/>
+      <circle cx="309" cy="458" r="1.3"/>
+    </g>
+
+    <!-- GRANDSTREAM Silver Wordmark Above Right Side of Recessed Bezel -->
+    <text x="838" y="278" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="end" letter-spacing="1.6">GRANDSTREAM</text>
+
+    <!-- ===================================================================== -->
+    <!-- 2. RECESSED BLACK INNER DISPLAY BEZEL WITH TOP CAMERA WHEEL CONTOUR   -->
+    <!-- ===================================================================== -->
+    <!-- Outer Bezel Recess Groove -->
+    <path d="M 358 290
+             L 546 290
+             Q 590 310 634 290
+             L 822 290
+             Q 840 290 840 308
+             L 840 614
+             Q 840 632 822 632
+             L 358 632
+             Q 340 632 340 614
+             L 340 308
+             Q 340 290 358 290 Z"
+          fill="url(#innerBezelGrad)" stroke="#090a0c" stroke-width="1.6"/>
+
+    <!-- Crisp Subtle Bezel Rim Highlight -->
+    <path d="M 358 291
+             L 546 291
+             Q 590 311 634 291
+             L 822 291
+             Q 838.5 291 838.5 308
+             L 838.5 614
+             Q 838.5 630.5 822 630.5
+             L 358 630.5
+             Q 341.5 630.5 341.5 614
+             L 341.5 308
+             Q 341.5 291 358 291 Z"
+          fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- ===================================================================== -->
+    <!-- 3. LARGE CIRCULAR ROTATABLE CAMERA WHEEL HOUSING (Top Center, cx=590) -->
+    <!-- ===================================================================== -->
+    <g id="camera-wheel-module" transform="translate(590, 266)">
+      <!-- Outer Recessed Circular/Elliptical Wheel Housing -->
+      <ellipse cx="0" cy="0" rx="36" ry="27" fill="url(#cameraWheelGrad)" stroke="#111317" stroke-width="1.6"/>
+      <ellipse cx="0" cy="0" rx="34.5" ry="25.5" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="0.9"/>
+
+      <!-- Center Vertical Pill Lens & Sensor Slot -->
+      <rect x="-7.5" y="-17" width="15" height="34" rx="7.5" fill="#23262d" stroke="#0f1115" stroke-width="1.2"/>
+      <!-- Top Sensor Dot -->
+      <circle cx="0" cy="-9.5" r="1.6" fill="#111318"/>
+      <!-- Main Camera Lens Aperture -->
+      <circle cx="0" cy="0" r="4.8" fill="#0d0f14" stroke="#383c46" stroke-width="0.9"/>
+      <circle cx="0" cy="0" r="2.2" fill="#0f172a"/>
+      <circle cx="-0.8" cy="-0.8" r="0.9" fill="#38bdf8" opacity="0.7"/>
+      <!-- Bottom Privacy Indicator Slot -->
+      <rect x="-2.5" y="8" width="5" height="3.5" rx="1.2" fill="#14161b"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 4. 7-INCH (1024x600) CAPACITIVE TOUCHSCREEN UI (x=368..812, y=318..576)-->
+    <!-- ===================================================================== -->
+    <g id="touchscreen-7inch" transform="translate(368, 318)">
+      <!-- Screen Outer Frame -->
+      <rect x="-2" y="-2" width="448" height="262" rx="2.5" fill="#05070a" stroke="#22262e" stroke-width="1"/>
+      <!-- Active 1024x600 LCD Viewport (444 x 258) -->
+      <rect x="0" y="0" width="444" height="258" fill="url(#screenSkyGrad)"/>
+
+      <!-- Subtle Bottom Light Glow on Wallpaper -->
+      <path d="M 0 232 Q 220 205 444 225 L 444 258 L 0 258 Z" fill="#7dd3fc" fill-opacity="0.18"/>
+
+      <!-- Top Status Bar (Screen Cast Icon + 17:07 on Top Right) -->
+      <g id="status-bar" font-family="Inter, system-ui, sans-serif">
+        <rect x="399" y="5.5" width="9" height="7" rx="1" fill="none" stroke="#f8fafc" stroke-width="1.1"/>
+        <path d="M 399 10.5 A 3 3 0 0 1 402 12.5" fill="none" stroke="#f8fafc" stroke-width="1"/>
+        <text x="437" y="13" fill="#f8fafc" font-size="9.5" font-weight="600" text-anchor="end">17:07</text>
+      </g>
+
+      <!-- Main Translucent Navy Dialer & Account Workspace Card (x=18..426, y=24..246) -->
+      <rect x="18" y="24" width="408" height="222" rx="2" fill="#0d1b36" fill-opacity="0.58"/>
+      <!-- Left Account Pane Darker Backing (x=18..132, y=24..246) -->
+      <rect x="18" y="24" width="114" height="222" fill="#09152b" fill-opacity="0.32"/>
+      <!-- Account Header Bottom Divider -->
+      <line x1="18" y1="54" x2="132" y2="54" stroke="#334155" stroke-opacity="0.6" stroke-width="1"/>
+
+      <!-- "My account" Badge + Green Label + Dropdown Arrow -->
+      <g id="my-account-header" transform="translate(31, 39)" font-family="Inter, system-ui, sans-serif">
+        <circle cx="0" cy="0" r="7.5" fill="#84cc16"/>
+        <path d="M -3 -3 C -4 -2, -3.5 1, -1 3 C 1 5, 3.5 5.5, 4.5 4 L 3 2.5 L 1.5 3.2 C 0.5 2.5, -1 1, -1.5 0 L -0.8 -1.5 Z" fill="#ffffff"/>
+        <text x="13" y="3.5" fill="#84cc16" font-size="10" font-weight="600">My account</text>
+        <polygon points="79,-1.5 85,-1.5 82,2.5" fill="#e2e8f0"/>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- ON-SCREEN 4x3 TOUCH DIALPAD + AUDIO/VIDEO CALL TILES (x=140..418) -->
+      <!-- ================================================================= -->
+      <g id="onscreen-dialpad" transform="translate(140, 66)" font-family="Inter, system-ui, sans-serif" text-anchor="middle">
+
+        <!-- ROW 1 (y=0, h=40): 1, 2 ABC, 3 DEF -->
+        <g id="ui-key-1" data-key-id="key_1" transform="translate(0, 0)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="23" fill="#334155" font-size="18" font-weight="500">1</text>
+        </g>
+        <g id="ui-key-2" data-key-id="key_2" transform="translate(70, 0)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="18" font-weight="500">2</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">ABC</text>
+        </g>
+        <g id="ui-key-3" data-key-id="key_3" transform="translate(140, 0)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="18" font-weight="500">3</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">DEF</text>
+        </g>
+
+        <!-- ROW 2 (y=44, h=40): 4 GHI, 5 JKL, 6 MNO -->
+        <g id="ui-key-4" data-key-id="key_4" transform="translate(0, 44)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="18" font-weight="500">4</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">GHI</text>
+        </g>
+        <g id="ui-key-5" data-key-id="key_5" transform="translate(70, 44)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="18" font-weight="500">5</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">JKL</text>
+        </g>
+        <g id="ui-key-6" data-key-id="key_6" transform="translate(140, 44)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="18" font-weight="500">6</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">MNO</text>
+        </g>
+
+        <!-- ROW 3 (y=88, h=40): 7 PQRS, 8 TUV, 9 WXYZ -->
+        <g id="ui-key-7" data-key-id="key_7" transform="translate(0, 88)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="18" font-weight="500">7</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">PQRS</text>
+        </g>
+        <g id="ui-key-8" data-key-id="key_8" transform="translate(70, 88)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="18" font-weight="500">8</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">TUV</text>
+        </g>
+        <g id="ui-key-9" data-key-id="key_9" transform="translate(140, 88)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="18" font-weight="500">9</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">WXYZ</text>
+        </g>
+
+        <!-- ROW 4 (y=132, h=40): * ., 0 OPER, # SEND -->
+        <g id="ui-key-star" data-key-id="key_star" transform="translate(0, 132)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="24" fill="#334155" font-size="22" font-weight="500">*</text>
+          <text x="33" y="32" fill="#64748b" font-size="9" font-weight="700">.</text>
+        </g>
+        <g id="ui-key-0" data-key-id="key_0" transform="translate(70, 132)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="18" font-weight="500">0</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">OPER</text>
+        </g>
+        <g id="ui-key-pound" data-key-id="key_pound" transform="translate(140, 132)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <text x="33" y="21" fill="#334155" font-size="17" font-weight="600">#</text>
+          <text x="33" y="32" fill="#64748b" font-size="6.8" font-weight="600" letter-spacing="0.5">SEND</text>
+        </g>
+
+        <!-- RIGHT ACTION COLUMN (x=210, w=66): Audio call, Video call, Keyboard -->
+        <!-- 1. Audio call (y=0, h=62) -->
+        <g id="ui-audio-call" transform="translate(210, 0)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="62" rx="2.5" fill="url(#callTileGrad)"/>
+          <!-- Handset Receiver + Mic Icon -->
+          <g transform="translate(33, 22)">
+            <path d="M -6 -6 C -8 -4, -7 1, -3 5 C 1 9, 6 10, 8 8 L 5.5 5.5 L 3 6.8 C 1 5.8, -2 2.8, -3 0.8 L -1.5 -1.8 Z" fill="#ffffff"/>
+            <rect x="1.5" y="-5.5" width="3.2" height="5" rx="1.6" fill="#ffffff"/>
+            <path d="M 0.5 -2.5 A 2.6 2.6 0 0 0 5.7 -2.5" fill="none" stroke="#ffffff" stroke-width="1"/>
+          </g>
+          <text x="33" y="45" fill="#ffffff" font-size="9" font-weight="600">Audio call</text>
+        </g>
+
+        <!-- 2. Video call (y=66, h=62) -->
+        <g id="ui-video-call" transform="translate(210, 66)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="62" rx="2.5" fill="url(#callTileGrad)"/>
+          <!-- Handset Receiver + Video Camera Icon -->
+          <g transform="translate(33, 22)">
+            <path d="M -6 -6 C -8 -4, -7 1, -3 5 C 1 9, 6 10, 8 8 L 5.5 5.5 L 3 6.8 C 1 5.8, -2 2.8, -3 0.8 L -1.5 -1.8 Z" fill="#ffffff"/>
+            <rect x="0.5" y="-5" width="5.5" height="4.2" rx="0.8" fill="#ffffff"/>
+            <polygon points="6,-3.8 8.2,-5 8.2,-1.6 6,-2.8" fill="#ffffff"/>
+          </g>
+          <text x="33" y="45" fill="#ffffff" font-size="9" font-weight="600">Video call</text>
+        </g>
+
+        <!-- 3. Keyboard Toggle Tile (y=132, h=40) -->
+        <g id="ui-keyboard-toggle" transform="translate(210, 132)" cursor="pointer">
+          <rect x="0" y="0" width="66" height="40" rx="2.5" fill="url(#touchKeyGrad)"/>
+          <g transform="translate(33, 20)">
+            <rect x="-9" y="-6" width="18" height="12" rx="1.5" fill="#475569"/>
+            <g fill="#e2e8f0">
+              <rect x="-6.5" y="-3.5" width="2.2" height="2"/>
+              <rect x="-3" y="-3.5" width="2.2" height="2"/>
+              <rect x="0.5" y="-3.5" width="2.2" height="2"/>
+              <rect x="4" y="-3.5" width="2.2" height="2"/>
+              <rect x="-6.5" y="-0.5" width="2.2" height="2"/>
+              <rect x="-3" y="-0.5" width="2.2" height="2"/>
+              <rect x="0.5" y="-0.5" width="2.2" height="2"/>
+              <rect x="4" y="-0.5" width="2.2" height="2"/>
+              <rect x="-4.5" y="2.5" width="9" height="1.8"/>
+            </g>
+          </g>
+        </g>
+
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. FIVE CAPACITIVE TOUCH BUTTONS ON BOTTOM INNER BEZEL (y=602)        -->
+    <!-- ===================================================================== -->
+    <g id="capacitive-touch-keys" transform="translate(0, 602)" fill="none" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <!-- 1. Volume - (x=430) -->
+      <g id="touch-vol-down" data-key-id="vol_down" transform="translate(430, 0)" cursor="pointer">
+        <polygon points="-8,-3 -4,-3 1,-7.5 1,7.5 -4,3 -8,3"/>
+        <line x1="4" y1="0" x2="9" y2="0"/>
+      </g>
+
+      <!-- 2. Volume + (x=510) -->
+      <g id="touch-vol-up" data-key-id="vol_up" transform="translate(510, 0)" cursor="pointer">
+        <polygon points="-10,-3 -6,-3 -1,-7.5 -1,7.5 -6,3 -10,3"/>
+        <path d="M 2 -2.5 C 3.5 -1, 3.5 1, 2 2.5"/>
+        <path d="M 4.5 -5 C 7 -2, 7 2, 4.5 5"/>
+        <line x1="9" y1="0" x2="13.5" y2="0"/>
+        <line x1="11.25" y1="-2.25" x2="11.25" y2="2.25"/>
+      </g>
+
+      <!-- 3. Home House Key (x=590) -->
+      <g id="touch-home" data-key-id="home" transform="translate(590, 0)" cursor="pointer">
+        <path d="M -8.5 0.5 L 0 -7 L 8.5 0.5"/>
+        <path d="M -6 -1.5 V 7 H -2 V 2.5 H 2 V 7 H 6 V -1.5"/>
+      </g>
+
+      <!-- 4. Menu Lines Key (x=670) -->
+      <g id="touch-menu" data-key-id="menu" transform="translate(670, 0)" cursor="pointer">
+        <path d="M -8 -3.5 V -5.5 H 8"/>
+        <line x1="-5" y1="-1.5" x2="8" y2="-1.5"/>
+        <line x1="-5" y1="2" x2="8" y2="2"/>
+        <line x1="-8" y1="5.5" x2="8" y2="5.5"/>
+      </g>
+
+      <!-- 5. Back Return Arrow Key (x=750) -->
+      <g id="touch-back" data-key-id="back" transform="translate(750, 0)" cursor="pointer">
+        <path d="M -6 -2 H 4 A 4.2 4.2 0 0 1 4 6.4 H -5"/>
+        <polyline points="-2.5,-4.8 -6.5,-2 -2.5,0.8"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. SCULPTED ERGONOMIC ON-HOOK HANDSET (Silver Perimeter Rim + ((HD))) -->
+    <!-- ===================================================================== -->
+    <g id="handset" filter="url(#handsetShadow)">
+      <!-- Outer Metallic Silver/Chrome Side Contour Rim Along Handset Perimeter -->
+      <path d="M 222 92
+               C 276 92, 304 106, 304 148
+               C 304 220, 286 318, 286 410
+               C 286 502, 298 588, 298 638
+               C 298 672, 272 686, 222 686
+               C 172 686, 150 672, 150 638
+               C 150 588, 156 502, 156 410
+               C 156 318, 150 220, 150 148
+               C 150 106, 174 92, 222 92 Z"
+            fill="url(#handsetChromeRim)" stroke="#64748b" stroke-width="1"/>
+
+      <!-- Main Contoured Matte Charcoal Handset Back Surface -->
+      <path d="M 220 94
+               C 271 94, 298 108, 298 148
+               C 298 220, 281 318, 281 410
+               C 281 502, 293 588, 293 636
+               C 293 668, 268 682, 220 682
+               C 172 682, 153 668, 153 636
+               C 153 588, 159 502, 159 410
+               C 159 318, 153 220, 153 148
+               C 153 108, 175 94, 220 94 Z"
+            fill="url(#gxv3370HandsetGrad)" stroke="#383c44" stroke-width="1.2"/>
+
+      <path d="M 220 94
+               C 271 94, 298 108, 298 148
+               C 298 220, 281 318, 281 410
+               C 281 502, 293 588, 293 636
+               C 293 668, 268 682, 220 682
+               C 172 682, 153 668, 153 636
+               C 153 588, 159 502, 159 410
+               C 159 318, 153 220, 153 148
+               C 153 108, 175 94, 220 94 Z"
+            fill="url(#gxv3370HandsetVertShade)"/>
+
+      <!-- Sculpted Longitudinal Specular Highlight Ridges Along Left & Right Handset Contours -->
+      <path d="M 164 126 C 166 225, 170 320, 170 410 C 170 500, 165 585, 164 646"
+            fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 284 126 C 276 225, 268 320, 268 410 C 268 500, 275 585, 280 646"
+            fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="2.6" stroke-linecap="round"/>
+
+      <!-- Silver "(( HD ))" Acoustic Emblem at Bottom of Handset (Matches GXV3370 Hardware) -->
+      <g id="handset-hd-emblem" transform="translate(222, 632)">
+        <!-- Left Soundwave Arcs (( -->
+        <path d="M -18 -5.5 A 7.5 7.5 0 0 0 -18 5.5" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-linecap="round"/>
+        <path d="M -22 -8 A 11 11 0 0 0 -22 8" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-linecap="round"/>
+        <!-- Center HD Wordmark -->
+        <text x="0" y="5" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="800" text-anchor="middle" letter-spacing="0.8">HD</text>
+        <!-- Right Soundwave Arcs )) -->
+        <path d="M 18 -5.5 A 7.5 7.5 0 0 1 18 5.5" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-linecap="round"/>
+        <path d="M 22 -8 A 11 11 0 0 1 22 8" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+    </g>
+
+  </g>
+</svg>

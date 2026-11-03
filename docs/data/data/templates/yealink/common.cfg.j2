@@ -1,0 +1,8 @@
+#!version:1.0.0.1
+# Yealink Common Configuration Profile - Family {{ family | default('T4xU') }}
+auto_provision.pnp_enable = 1
+auto_provision.custom.protect = 1
+local_time.ntp_server1 = {{ ntp_server | default('pool.ntp.org') }}
+local_time.time_zone = {{ time_zone | default('-5') }}
+local_time.time_zone_name = {{ time_zone_name | default('United States-Eastern Time') }}
+security.trust_certificates = 0

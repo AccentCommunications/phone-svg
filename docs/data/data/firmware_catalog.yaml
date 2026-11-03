@@ -1,0 +1,157 @@
+# Declarative Firmware Manifest Registry (B10)
+firmware_catalog:
+  - vendor: Polycom
+    model: VVX 450
+    family: VVX
+    version: "6.4.6.2650"
+    sha256: "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    min_stepstone_version: "5.9.8.0001"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2024-21887"
+      - "CVE-2023-44487"
+    filename: "polycom-vvx-6.4.6.2650.sip.ld"
+    download_url: "https://firmware.phoenix.local/polycom/polycom-vvx-6.4.6.2650.sip.ld"
+  - vendor: Polycom
+    model: Edge E450
+    family: Edge-E
+    version: "8.2.0.1234"
+    sha256: "a1b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0"
+    min_stepstone_version: "8.0.0.0001"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2024-3094"
+    filename: "poly-edge-e-8.2.0.1234.sip.ld"
+    download_url: "https://firmware.phoenix.local/polycom/poly-edge-e-8.2.0.1234.sip.ld"
+  - vendor: Polycom
+    model: Edge E450
+    family: Edge-E
+    version: "8.3.0-rc1"
+    sha256: "b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01a"
+    min_stepstone_version: "8.2.0.1234"
+    release_channel: canary
+    cve_fixes: []
+    filename: "poly-edge-e-8.3.0-rc1.sip.ld"
+    download_url: "https://firmware.phoenix.local/polycom/poly-edge-e-8.3.0-rc1.sip.ld"
+  - vendor: Yealink
+    model: T46U
+    family: T4U
+    version: "108.86.0.70"
+    sha256: "c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01a2b"
+    min_stepstone_version: "108.85.0.20"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2024-27350"
+      - "CVE-2023-38545"
+    filename: "T46U-108.86.0.70.rom"
+    download_url: "https://firmware.phoenix.local/yealink/T46U-108.86.0.70.rom"
+  - vendor: Yealink
+    model: T54W
+    family: T5W
+    version: "96.86.0.95"
+    sha256: "d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01a2b3c"
+    min_stepstone_version: "96.84.0.15"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2024-27350"
+    filename: "T54W-96.86.0.95.rom"
+    download_url: "https://firmware.phoenix.local/yealink/T54W-96.86.0.95.rom"
+  - vendor: Yealink
+    model: T54W
+    family: T5W
+    version: "96.87.0.10-canary"
+    sha256: "e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01a2b3c4d"
+    min_stepstone_version: "96.86.0.95"
+    release_channel: canary
+    cve_fixes:
+      - "CVE-2025-0101"
+    filename: "T54W-96.87.0.10-canary.rom"
+    download_url: "https://firmware.phoenix.local/yealink/T54W-96.87.0.10-canary.rom"
+  - vendor: Cisco
+    model: "8841"
+    family: MPP-8800
+    version: "12.0.5"
+    sha256: "f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01a2b3c4d5e"
+    min_stepstone_version: "11.3.7"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2024-20356"
+    filename: "cmterm-68xx.78xx.88xx.12-0-5MPP0101-123.loads"
+    download_url: "https://firmware.phoenix.local/cisco/cmterm-68xx.78xx.88xx.12-0-5MPP0101-123.loads"
+  - vendor: Cisco
+    model: SPA504G
+    family: SPA500
+    version: "7.6.2SR5"
+    sha256: "0718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01a2b3c4d5e6f"
+    min_stepstone_version: "7.5.2b"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2023-20126"
+    filename: "spa50x-30x-7-6-2SR5.bin"
+    download_url: "https://firmware.phoenix.local/cisco/spa50x-30x-7-6-2SR5.bin"
+  - vendor: Grandstream
+    model: GRP2615
+    family: GRP2600
+    version: "1.0.11.23"
+    sha256: "18293a4b5c6d7e8f90123456789abcdef0123456789abcdef01a2b3c4d5e6f70"
+    min_stepstone_version: "1.0.7.19"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2024-24691"
+    filename: "grp2615fw.bin"
+    download_url: "https://firmware.phoenix.local/grandstream/grp2615fw.bin"
+  - vendor: Snom
+    model: D785
+    family: D7xx
+    version: "10.1.169.16"
+    sha256: "293a4b5c6d7e8f90123456789abcdef0123456789abcdef01a2b3c4d5e6f7081"
+    min_stepstone_version: "10.1.46.16"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2023-41109"
+    filename: "snomD785-10.1.169.16-SIP-r.bin"
+    download_url: "https://firmware.phoenix.local/snom/snomD785-10.1.169.16-SIP-r.bin"
+  - vendor: Fanvil
+    model: X6U
+    family: X-Series
+    version: "2.12.15"
+    sha256: "3a4b5c6d7e8f90123456789abcdef0123456789abcdef01a2b3c4d5e6f708192"
+    min_stepstone_version: "2.4.0"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2024-1001"
+    filename: "x6u-2.12.15.z"
+    download_url: "https://firmware.phoenix.local/fanvil/x6u-2.12.15.z"
+  - vendor: Mitel
+    model: 6869i
+    family: 6800i
+    version: "6.3.0.1020"
+    sha256: "4b5c6d7e8f90123456789abcdef0123456789abcdef01a2b3c4d5e6f708192a3"
+    min_stepstone_version: "5.1.0.2040"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2024-41713"
+    filename: "6869i.st"
+    download_url: "https://firmware.phoenix.local/mitel/6869i.st"
+  - vendor: Avaya
+    model: J179
+    family: J-Series
+    version: "4.1.0.0.7"
+    sha256: "5c6d7e8f90123456789abcdef0123456789abcdef01a2b3c4d5e6f708192a3b4"
+    min_stepstone_version: "4.0.0.0"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2023-37921"
+    filename: "FW_S_J179_R4_1_0_0_7.bin"
+    download_url: "https://firmware.phoenix.local/avaya/FW_S_J179_R4_1_0_0_7.bin"
+  - vendor: Sangoma
+    model: P330
+    family: P-Series
+    version: "4.18.2"
+    sha256: "6d7e8f90123456789abcdef0123456789abcdef01a2b3c4d5e6f708192a3b4c5"
+    min_stepstone_version: "4.0.0"
+    release_channel: stable
+    cve_fixes:
+      - "CVE-2024-2201"
+    filename: "p330-4.18.2.rom"
+    download_url: "https://firmware.phoenix.local/sangoma/p330-4.18.2.rom"

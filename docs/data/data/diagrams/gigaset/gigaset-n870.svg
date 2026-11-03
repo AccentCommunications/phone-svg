@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="gigaset-n870-title gigaset-n870-desc">
+  <title id="gigaset-n870-title">Gigaset N870 IP PRO Multi-Cell DECT Base Station</title>
+  <desc id="gigaset-n870-desc">Front-view 1:1 hardware-accurate vector diagram of the Gigaset N870 IP PRO Multi-Cell DECT base station featuring a vertical rounded-rectangle matte-white architectural enclosure with rear mounting rim, sculpted upper cap parting seam and lower shell contour, central rounded-square function/reset key, Gigaset PRO N870 Multi-Cell branding, and dual multi-color (cyan-blue DECT Manager and emerald-green DECT sync) status LED light pipes.</desc>
+
+  <defs>
+    <!-- Soft Ambient Chassis Drop Shadow -->
+    <filter id="n870ChassisShadow" x="-16%" y="-10%" width="132%" height="128%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.22"/>
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+
+    <!-- Multi-Color Status LED Glow Filter -->
+    <filter id="n870LedGlow" x="-60%" y="-40%" width="220%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Outer Multi-Cell Mounting Rim & Chamfered Shell Gradient -->
+    <linearGradient id="n870OuterRimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e7ef"/>
+      <stop offset="6%" stop-color="#f1f4f9"/>
+      <stop offset="88%" stop-color="#d8dfe9"/>
+      <stop offset="96%" stop-color="#bfc9d7"/>
+      <stop offset="100%" stop-color="#939fb0"/>
+    </linearGradient>
+
+    <!-- Main Matte-White Front Face Vertical Gradient -->
+    <linearGradient id="n870FrontFaceGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="4%" stop-color="#f8fafc"/>
+      <stop offset="18%" stop-color="#f0f4f8"/>
+      <stop offset="84%" stop-color="#e8edf4"/>
+      <stop offset="95%" stop-color="#dae1eb"/>
+      <stop offset="100%" stop-color="#c3cddb"/>
+    </linearGradient>
+
+    <!-- Subtle Horizontal Roll-Over Sheen Across Vertical Body -->
+    <linearGradient id="n870HorizSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.52"/>
+      <stop offset="3.5%" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="10%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="90%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="96.5%" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0.52"/>
+    </linearGradient>
+
+    <!-- Center Rounded-Square Control Button Pillow Gradient -->
+    <linearGradient id="n870ButtonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e1e7f0"/>
+      <stop offset="38%" stop-color="#edf1f7"/>
+      <stop offset="75%" stop-color="#f7f9fc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+
+    <!-- Dual Status LED Light-Pipe Housing Gradient -->
+    <linearGradient id="n870LightPipeSlotGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <!-- Left LED: Multi-Cell DECT Manager / Integrator Blue-Cyan LED Core -->
+    <linearGradient id="n870BlueLedGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="40%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+
+    <!-- Right LED: Multi-Cell DECT Air-Sync Active Emerald Green LED Core -->
+    <linearGradient id="n870GreenLedGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="40%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+
+    <!-- Ground Shadow Base -->
+    <radialGradient id="n870FloorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.36"/>
+      <stop offset="65%" stop-color="#0f172a" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Grounding Contact Shadow Under Vertical Enclosure -->
+  <ellipse cx="460" cy="748" rx="218" ry="12.5" fill="url(#n870FloorShadow)"/>
+
+  <!-- ======================================================================= -->
+  <!-- GIGASET N870 IP PRO MULTI-CELL DECT BASE STATION HARDWARE ENCLOSURE     -->
+  <!-- ======================================================================= -->
+  <g id="gigaset-n870-chassis" filter="url(#n870ChassisShadow)">
+
+    <!-- 0. SUBTLE REAR WALL-MOUNTING PLATE COLLAR FLANGE -->
+    <rect x="252" y="96" width="416" height="646" rx="42"
+          fill="#d2dae6" stroke="#aeb8c7" stroke-width="1"/>
+
+    <!-- 1. OUTER CHAMFERED SHELL CONTOUR (x=256..664, y=92..746) -->
+    <rect x="256" y="92" width="408" height="654" rx="40"
+          fill="url(#n870OuterRimGrad)" stroke="#bcc6d4" stroke-width="1.2"/>
+
+    <!-- 2. MAIN MATTE-WHITE FRONT PANEL (x=263..657, y=97..742) -->
+    <rect x="263" y="97" width="394" height="645" rx="35"
+          fill="url(#n870FrontFaceGrad)"/>
+    <rect x="263" y="97" width="394" height="645" rx="35"
+          fill="url(#n870HorizSheen)"/>
+
+    <!-- Left & Right Vertical Roll-Over Specular Ridge Highlights (Matching Ref Photo) -->
+    <path d="M 267 132 V 706" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" opacity="0.88"/>
+    <path d="M 653 132 V 706" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+    <path d="M 298 99 H 622" stroke="#ffffff" stroke-width="2.0" stroke-linecap="round" opacity="0.92"/>
+
+    <!-- ===================================================================== -->
+    <!-- 3. UPPER HORIZONTAL PARTING SEAM (y=206, Signature N870 Cap)          -->
+    <!-- ===================================================================== -->
+    <g id="upper-cap-parting-seam">
+      <!-- Outer Side Step Notches at Seam Ends -->
+      <line x1="256" y1="206" x2="264" y2="206" stroke="#788395" stroke-width="1.8"/>
+      <line x1="656" y1="206" x2="664" y2="206" stroke="#788395" stroke-width="1.8"/>
+
+      <!-- Main Horizontal Recessed Seam Groove Across Face -->
+      <line x1="263" y1="205.5" x2="657" y2="205.5" stroke="#8a95a6" stroke-width="1.4"/>
+      <!-- Bottom Edge Specular Catch-Light Along Seam -->
+      <line x1="265" y1="207.2" x2="655" y2="207.2" stroke="#ffffff" stroke-width="1.4" opacity="0.92"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 4. GIGASET BRANDING (Upper-Right Wordmark Matching Reference Photo)   -->
+    <!-- ===================================================================== -->
+    <!-- Upper-Right 'Gigaset' Wordmark Below Seam (Exact Match to Reference Photo) -->
+    <g id="gigaset-upper-wordmark" transform="translate(556, 244)">
+      <text x="0" y="0"
+            font-family="'Helvetica Neue', 'Arial', sans-serif"
+            font-size="18.5"
+            font-weight="700"
+            letter-spacing="-0.4"
+            fill="#3b424c">G&#305;gaset</text>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. CENTRAL ROUNDED-SQUARE FUNCTION / PAGING / RESET KEY (x=460,y=566) -->
+    <!-- ===================================================================== -->
+    <g id="btn-function-reset" transform="translate(460, 566)">
+      <!-- Outer White Bevel Catch-Light -->
+      <rect x="-31.5" y="-31.5" width="63" height="63" rx="13.5"
+            fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.9"/>
+
+      <!-- Fine Dark Recessed Parting Gap Around Key -->
+      <rect x="-30" y="-30" width="60" height="60" rx="12.5"
+            fill="#64748b" stroke="#475569" stroke-width="0.8"/>
+
+      <!-- Flush Molded Rounded-Square Key Cap with Subtle Pillow Shading -->
+      <rect x="-28.8" y="-28.8" width="57.6" height="57.6" rx="11.5"
+            fill="url(#n870ButtonGrad)" stroke="#ced6e2" stroke-width="0.9"/>
+
+      <!-- Inner Soft Specular Rim on Key Cap -->
+      <rect x="-26.5" y="-26.5" width="53" height="53" rx="10"
+            fill="none" stroke="#ffffff" stroke-width="1.1" opacity="0.78"/>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. DUAL MULTI-COLOR FRONT STATUS LED INDICATORS (N870 Multi-Cell)     -->
+    <!-- ===================================================================== -->
+    <g id="status-leds">
+      <!-- Left Status LED Light-Pipe Slot (Multi-Cell Role / LAN Status - Cyan-Blue - x=436) -->
+      <g id="led-power-lan" transform="translate(436, 718)">
+        <!-- Recessed Light-Pipe Bezel Channel -->
+        <path d="M -6 -24
+                 C -6 -27.5, 6 -27.5, 6 -24
+                 V 25
+                 H -6 Z"
+              fill="#cbd5e1"/>
+        <!-- Smoked Translucent Light-Pipe Housing -->
+        <path d="M -4.8 -23
+                 C -4.8 -26, 4.8 -26, 4.8 -23
+                 V 24.5
+                 H -4.8 Z"
+              fill="url(#n870LightPipeSlotGrad)" stroke="#1e293b" stroke-width="0.8"/>
+        <!-- Glowing Cyan-Blue Multi-Cell Manager LED Light Pipe Core -->
+        <rect x="-2.6" y="-20" width="5.2" height="36" rx="2.6"
+              fill="url(#n870BlueLedGrad)" filter="url(#n870LedGlow)" opacity="0.96"/>
+        <rect x="-1.2" y="-17" width="2.4" height="26" rx="1.2"
+              fill="#e0f2fe" opacity="0.88"/>
+      </g>
+
+      <!-- Right Status LED Light-Pipe Slot (DECT Multi-Cell Air Sync Status - Emerald Green - x=484) -->
+      <g id="led-dect-sync" transform="translate(484, 718)">
+        <!-- Recessed Light-Pipe Bezel Channel -->
+        <path d="M -6 -24
+                 C -6 -27.5, 6 -27.5, 6 -24
+                 V 25
+                 H -6 Z"
+              fill="#cbd5e1"/>
+        <!-- Smoked Translucent Light-Pipe Housing -->
+        <path d="M -4.8 -23
+                 C -4.8 -26, 4.8 -26, 4.8 -23
+                 V 24.5
+                 H -4.8 Z"
+              fill="url(#n870LightPipeSlotGrad)" stroke="#1e293b" stroke-width="0.8"/>
+        <!-- Glowing Emerald-Green Sync LED Light Pipe Core -->
+        <rect x="-2.6" y="-20" width="5.2" height="36" rx="2.6"
+              fill="url(#n870GreenLedGrad)" filter="url(#n870LedGlow)" opacity="0.96"/>
+        <rect x="-1.2" y="-17" width="2.4" height="26" rx="1.2"
+              fill="#dcfce7" opacity="0.88"/>
+      </g>
+    </g>
+
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+# Algo SIP Endpoint Configuration for Model {{ model }} (MAC: {{ mac }})
+# Revision: {{ revision }}
+
+sip.server = {{ sip_server }}
+sip.port = {{ sip_port }}
+sip.extension = {{ sip_username }}
+sip.auth.id = {{ sip_username }}
+sip.auth.password = {{ sip_password }}
+sip.transport = {{ sip_transport }}
+
+# Telephony Features
+sip.t38.enable = {{ t38_support_flag }}
+
+# Auto-Provisioning
+prov.server = http://{{ sip_server }}/prov/
+prov.firmware.server = http://{{ sip_server }}/firmware/Algo/{{ model }}/

@@ -1,0 +1,708 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="vvx250-title vvx250-desc">
+  <title id="vvx250-title">Polycom VVX 250 4-Line Business IP Phone</title>
+  <desc id="vvx250-desc">Front-view hardware-accurate vector diagram of the Polycom VVX 250 4-Line Business IP Phone featuring a stepped upper silhouette, sculpted matte charcoal on-hook HD Voice handset with triangular side facets, sleek black upper display bezel with Polycom logo and top-right MWI LED bar, 2.8-inch color LCD (320x240) with 4 left-mounted staggered physical dual-color LED line keys and horizontal bezel pointers, 4 softkeys, 5-way slender crescent navigation cluster flanked by Back and Home keys, 12 round concave keypad keys, left-side Transfer, Hold, and vertical Volume rocker bar, right-side illuminated Headset and Speakerphone keys, and signature bottom-right triangular illuminated Mute key.</desc>
+
+  <defs>
+    <!-- Matte Charcoal Trapezoidal Base Chassis Gradients -->
+    <linearGradient id="chassisBodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c3036"/>
+      <stop offset="55%" stop-color="#23272c"/>
+      <stop offset="100%" stop-color="#191c20"/>
+    </linearGradient>
+
+    <linearGradient id="cradleDeckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#282c32"/>
+      <stop offset="100%" stop-color="#171a1e"/>
+    </linearGradient>
+
+    <!-- Clean Uniform Glossy Black Display Bezel (Rule 3: No Glare Polygon) -->
+    <linearGradient id="bezelCleanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111418"/>
+      <stop offset="100%" stop-color="#080a0d"/>
+    </linearGradient>
+
+    <filter id="ledGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Polycom Sculpted Handset Back Gradients (Rule 2: Smooth Back, Zero Cords/Circles) -->
+    <linearGradient id="handsetCenterGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#262a30"/>
+      <stop offset="18%" stop-color="#32373f"/>
+      <stop offset="50%" stop-color="#2c3037"/>
+      <stop offset="82%" stop-color="#32373f"/>
+      <stop offset="100%" stop-color="#262a30"/>
+    </linearGradient>
+
+    <linearGradient id="handsetLeftFacetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#181b1f"/>
+      <stop offset="65%" stop-color="#2b3037"/>
+      <stop offset="100%" stop-color="#3a4049"/>
+    </linearGradient>
+
+    <linearGradient id="handsetRightFacetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a4049"/>
+      <stop offset="35%" stop-color="#2b3037"/>
+      <stop offset="100%" stop-color="#16191d"/>
+    </linearGradient>
+
+    <linearGradient id="handsetTopBottomSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.11"/>
+      <stop offset="7%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="91%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Physical Button Gradients (Rule 4: Clean Vertical Linear Gradients) -->
+    <linearGradient id="lineKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#434851"/>
+      <stop offset="100%" stop-color="#262a30"/>
+    </linearGradient>
+
+    <linearGradient id="softKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#484e58"/>
+      <stop offset="50%" stop-color="#343940"/>
+      <stop offset="100%" stop-color="#23272c"/>
+    </linearGradient>
+
+    <linearGradient id="dialKeyCapGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#393e46"/>
+      <stop offset="55%" stop-color="#2a2e35"/>
+      <stop offset="100%" stop-color="#1e2126"/>
+    </linearGradient>
+
+    <linearGradient id="funcKeyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3b4048"/>
+      <stop offset="100%" stop-color="#21252a"/>
+    </linearGradient>
+
+    <linearGradient id="navCrescentGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3d434c"/>
+      <stop offset="100%" stop-color="#20242a"/>
+    </linearGradient>
+
+    <linearGradient id="muteTriangleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#252930"/>
+      <stop offset="100%" stop-color="#14171b"/>
+    </linearGradient>
+
+    <!-- Polycom VVX 250 Color LCD Gradients -->
+    <linearGradient id="vvxColorBgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131920"/>
+      <stop offset="100%" stop-color="#1b222c"/>
+    </linearGradient>
+
+    <linearGradient id="vvxActiveRowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b4f6c"/>
+      <stop offset="100%" stop-color="#093f57"/>
+    </linearGradient>
+
+    <!-- Drop Shadows & LED Glows -->
+    <filter id="chassisShadow" x="-8%" y="-8%" width="116%" height="118%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="handsetShadow" x="-15%" y="-5%" width="135%" height="112%">
+      <feDropShadow dx="4" dy="8" stdDeviation="7" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- POLYCOM VVX 250 HARDWARE CHASSIS (True Stepped Silhouette, Rule 1)      -->
+  <!-- ======================================================================= -->
+  <g id="phone-chassis" filter="url(#chassisShadow)">
+
+    <!-- Bottom Rubber Support Feet -->
+    <ellipse cx="268" cy="768" rx="18" ry="6" fill="#0f1114"/>
+    <ellipse cx="732" cy="768" rx="18" ry="6" fill="#0f1114"/>
+
+    <!-- 1. MAIN TRAPEZOIDAL BODY DECK (Tapers outward slightly toward bottom) -->
+    <!-- Left Cradle Top at y=148, step notch at x=364..374, Display Top at y=150 -->
+    <path d="M 182 148
+             L 358 148
+             Q 364 148 364 154
+             L 364 160
+             L 374 160
+             L 374 154
+             Q 374 150 380 150
+             L 788 150
+             Q 804 150 805 166
+             L 836 744
+             Q 837 764 817 764
+             L 167 764
+             Q 147 764 148 744
+             L 166 164
+             Q 167 148 182 148
+             Z"
+          fill="url(#chassisBodyGrad)" stroke="#3b4048" stroke-width="1.5"/>
+
+    <!-- 2. LEFT HANDSET CRADLE SECTION OVERLAY & VERTICAL SEAM -->
+    <path d="M 182 148
+             L 358 148
+             Q 364 148 364 154
+             L 364 764
+             L 167 764
+             Q 147 764 148 744
+             L 166 164
+             Q 167 148 182 148
+             Z"
+          fill="url(#cradleDeckGrad)" stroke="#383d45" stroke-width="1.2"/>
+
+    <!-- Deep Vertical Seam Between Handset Cradle & Right Keypad/Display Deck (x=366..372) -->
+    <line x1="366" y1="154" x2="366" y2="754" stroke="#0c0e11" stroke-width="3.5"/>
+    <line x1="369" y1="354" x2="369" y2="754" stroke="#454b54" stroke-width="1" stroke-opacity="0.55"/>
+
+    <!-- Bottom Horizontal Bevel Rim Across Chassis -->
+    <line x1="150" y1="752" x2="834" y2="752" stroke="#111317" stroke-width="2"/>
+    <line x1="152" y1="754" x2="832" y2="754" stroke="#3c424b" stroke-width="1" stroke-opacity="0.5"/>
+
+    <!-- Speakerphone Acoustic Vent Slots Along Both Sides of Handset Cradle -->
+    <g id="cradle-vent-slots" fill="#101216">
+      <!-- Left Vent Column (x=166..176, y=282..570) -->
+      <rect x="166" y="284" width="9" height="6" rx="3"/>
+      <rect x="165.5" y="298" width="9" height="6" rx="3"/>
+      <rect x="165" y="312" width="9" height="6" rx="3"/>
+      <rect x="164.5" y="326" width="9" height="6" rx="3"/>
+      <rect x="164" y="340" width="9" height="6" rx="3"/>
+      <rect x="163.5" y="354" width="9" height="6" rx="3"/>
+      <rect x="163" y="368" width="9" height="6" rx="3"/>
+      <rect x="162.5" y="382" width="9" height="6" rx="3"/>
+      <rect x="162" y="396" width="9" height="6" rx="3"/>
+      <rect x="161.5" y="410" width="9" height="6" rx="3"/>
+      <rect x="161" y="424" width="9" height="6" rx="3"/>
+      <rect x="160.5" y="438" width="9" height="6" rx="3"/>
+      <rect x="160" y="452" width="9" height="6" rx="3"/>
+      <rect x="159.5" y="466" width="9" height="6" rx="3"/>
+      <rect x="159" y="480" width="9" height="6" rx="3"/>
+      <rect x="158.5" y="494" width="9" height="6" rx="3"/>
+      <rect x="158" y="508" width="9" height="6" rx="3"/>
+      <rect x="157.5" y="522" width="9" height="6" rx="3"/>
+      <rect x="157" y="536" width="9" height="6" rx="3"/>
+      <rect x="156.5" y="550" width="9" height="6" rx="3"/>
+      <rect x="156" y="564" width="9" height="6" rx="3"/>
+
+      <!-- Right Vent Column (x=351..360, y=284..564) -->
+      <rect x="351" y="284" width="9" height="6" rx="3"/>
+      <rect x="351" y="298" width="9" height="6" rx="3"/>
+      <rect x="351" y="312" width="9" height="6" rx="3"/>
+      <rect x="351" y="326" width="9" height="6" rx="3"/>
+      <rect x="351" y="340" width="9" height="6" rx="3"/>
+      <rect x="351" y="354" width="9" height="6" rx="3"/>
+      <rect x="351" y="368" width="9" height="6" rx="3"/>
+      <rect x="351" y="382" width="9" height="6" rx="3"/>
+      <rect x="351" y="396" width="9" height="6" rx="3"/>
+      <rect x="351" y="410" width="9" height="6" rx="3"/>
+      <rect x="351" y="424" width="9" height="6" rx="3"/>
+      <rect x="351" y="438" width="9" height="6" rx="3"/>
+      <rect x="351" y="452" width="9" height="6" rx="3"/>
+      <rect x="351" y="466" width="9" height="6" rx="3"/>
+      <rect x="351" y="480" width="9" height="6" rx="3"/>
+      <rect x="351" y="494" width="9" height="6" rx="3"/>
+      <rect x="351" y="508" width="9" height="6" rx="3"/>
+      <rect x="351" y="522" width="9" height="6" rx="3"/>
+      <rect x="351" y="536" width="9" height="6" rx="3"/>
+      <rect x="351" y="550" width="9" height="6" rx="3"/>
+      <rect x="351" y="564" width="9" height="6" rx="3"/>
+    </g>
+
+    <!-- Lower Handset Cradle Pocket Well -->
+    <rect x="172" y="582" width="178" height="154" rx="12" fill="#13161a" stroke="#2a2f36" stroke-width="1.2"/>
+
+    <!-- ===================================================================== -->
+    <!-- 3. ON-HOOK POLYCOM SCULPTED HD VOICE HANDSET (Rule 2: Smooth Back)    -->
+    <!-- ===================================================================== -->
+    <g id="handset" filter="url(#handsetShadow)">
+      <!-- Outer Sculpted Handset Silhouette (Rises to y=74 above cradle top y=148) -->
+      <path d="M 261 74
+               C 312 74, 340 78, 342 100
+               L 350 704
+               C 350 724, 326 730, 261 730
+               C 196 730, 172 724, 172 704
+               L 180 100
+               C 182 78, 210 74, 261 74 Z"
+            fill="url(#handsetCenterGrad)" stroke="#434952" stroke-width="1.4"/>
+
+      <!-- Polycom Signature Left Angled Chamfer Facet (Widens toward top & bottom) -->
+      <path d="M 180 100
+               C 181 84, 194 77, 212 75
+               L 204 195
+               L 201 585
+               L 210 728
+               C 184 726, 172 718, 172 704
+               Z"
+            fill="url(#handsetLeftFacetGrad)"/>
+
+      <!-- Polycom Signature Right Angled Chamfer Facet (Widens toward top & bottom) -->
+      <path d="M 342 100
+               C 341 84, 328 77, 310 75
+               L 318 195
+               L 321 585
+               L 312 728
+               C 338 726, 350 718, 350 704
+               Z"
+            fill="url(#handsetRightFacetGrad)"/>
+
+      <!-- Top & Bottom Specular Shading Overlay -->
+      <path d="M 261 74
+               C 312 74, 340 78, 342 100
+               L 350 704
+               C 350 724, 326 730, 261 730
+               C 196 730, 172 724, 172 704
+               L 180 100
+               C 182 78, 210 74, 261 74 Z"
+            fill="url(#handsetTopBottomSheen)"/>
+
+      <!-- Crisp Longitudinal Facet Ridge Highlights (Rule 2) -->
+      <path d="M 212 76 L 204 195 L 201 585 L 210 726"
+            fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M 310 76 L 318 195 L 321 585 L 312 726"
+            fill="none" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.6" stroke-linecap="round"/>
+
+      <!-- Embossed "HD voice" Mark on Lower Handset Back (Matches Reference Hardware) -->
+      <g transform="translate(261, 680)" font-family="Inter, system-ui, sans-serif" text-anchor="middle">
+        <text x="-19" y="0" fill="#121418" font-size="16" font-weight="900" letter-spacing="0.4">HD</text>
+        <text x="-19.5" y="-0.6" fill="#525864" fill-opacity="0.6" font-size="16" font-weight="900" letter-spacing="0.4">HD</text>
+        <text x="16" y="0" fill="#121418" font-size="13.5" font-weight="500" letter-spacing="0.6">voice</text>
+        <text x="15.5" y="-0.5" fill="#525864" fill-opacity="0.6" font-size="13.5" font-weight="500" letter-spacing="0.6">voice</text>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 4. UPPER DISPLAY BEZEL PANEL (2.8" Color LCD + 4 Staggered Line Keys) -->
+    <!-- ===================================================================== -->
+    <g id="display-module">
+      <!-- Clean Uniform Glossy Black Display Bezel (x=374..813, y=150..352) -->
+      <path d="M 374 154
+               Q 374 150 380 150
+               L 788 150
+               Q 804 150 805 166
+               L 813 352
+               L 374 352
+               Z"
+            fill="url(#bezelCleanGrad)" stroke="#060709" stroke-width="1.4"/>
+
+      <!-- Horizontal Seam Between Upper Glossy Bezel and Lower Matte Deck (y=352) -->
+      <line x1="373" y1="352" x2="813" y2="352" stroke="#06080a" stroke-width="2.5"/>
+      <line x1="373" y1="354" x2="813" y2="354" stroke="#3c424b" stroke-width="1" stroke-opacity="0.5"/>
+
+      <!-- Top-Right Red Message Waiting Indicator (MWI) Vertical LED Lens -->
+      <rect id="mwi-led" x="782" y="150" width="6.5" height="22" rx="2" fill="#ef4444" filter="url(#ledGlow)"/>
+      <rect x="783.8" y="152" width="3" height="16" rx="1" fill="#fca5a5" opacity="0.85"/>
+
+      <!-- Centered Polycom Logo & Wordmark Above LCD -->
+      <g id="brand-logo" transform="translate(596, 174)">
+        <!-- Polycom 3-Triangle Spiral Ring Icon -->
+        <g transform="translate(-38, -1)">
+          <circle cx="0" cy="0" r="8.2" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+          <polygon points="-3.5,-4.5 5.5,-1.5 -1.5,5.5" fill="none" stroke="#f97316" stroke-width="1.5" stroke-linejoin="round"/>
+          <circle cx="0.5" cy="-0.5" r="1.5" fill="#f97316"/>
+        </g>
+        <text x="6" y="4" fill="#f1f5f9" font-family="Inter, system-ui, sans-serif" font-size="14.5" font-weight="600" text-anchor="middle" letter-spacing="0.3">Polycom</text>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 4 LEFT STAGGERED PHYSICAL LINE KEYS (id="physical-key-1..4")      -->
+      <!-- + HORIZONTAL WHITE BEZEL POINTER LINES TO LCD ROWS (Rule 3)       -->
+      <!-- ================================================================= -->
+      <!--
+        In the real Polycom VVX 250 hardware (polycom-vvx-250_ref.png):
+        - Key 1 & Key 3 are in the outer-left column (x=394..420)
+        - Key 2 & Key 4 are in the inner-left column (x=426..452)
+        - White horizontal pointer lines extend from each key's bottom-right into the LCD row!
+        LCD VPK row vertical centers in global coordinates:
+          Row 1: y = 217
+          Row 2: y = 238
+          Row 3: y = 259
+          Row 4: y = 280
+      -->
+      <g id="left-physical-keys">
+        <!-- Physical Line Key 1 (Outer-left column, Row 1: y=207..219, pointer at y=217) -->
+        <g id="physical-key-1" data-key-index="1" cursor="pointer">
+          <rect x="392" y="206" width="28" height="12" rx="4.5" fill="url(#lineKeyGrad)" stroke="#07090b" stroke-width="1.2"/>
+          <rect x="396" y="209.5" width="16" height="5" rx="2" fill="#22c55e" filter="url(#ledGlow)"/>
+          <line x1="422" y1="217" x2="467" y2="217" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+
+        <!-- Physical Line Key 2 (Inner-left column, Row 2: y=227..239, pointer at y=238) -->
+        <g id="physical-key-2" data-key-index="2" cursor="pointer">
+          <rect x="424" y="227" width="28" height="12" rx="4.5" fill="url(#lineKeyGrad)" stroke="#07090b" stroke-width="1.2"/>
+          <rect x="428" y="230.5" width="16" height="5" rx="2" fill="#22c55e" filter="url(#ledGlow)"/>
+          <line x1="454" y1="238" x2="467" y2="238" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+
+        <!-- Physical Line Key 3 (Outer-left column, Row 3: y=248..260, pointer at y=259) -->
+        <g id="physical-key-3" data-key-index="3" cursor="pointer">
+          <rect x="392" y="248" width="28" height="12" rx="4.5" fill="url(#lineKeyGrad)" stroke="#07090b" stroke-width="1.2"/>
+          <rect x="396" y="251.5" width="16" height="5" rx="2" fill="#22c55e" filter="url(#ledGlow)"/>
+          <line x1="422" y1="259" x2="467" y2="259" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+
+        <!-- Physical Line Key 4 (Inner-left column, Row 4: y=269..281, pointer at y=280) -->
+        <g id="physical-key-4" data-key-index="4" cursor="pointer">
+          <rect x="424" y="269" width="28" height="12" rx="4.5" fill="url(#lineKeyGrad)" stroke="#07090b" stroke-width="1.2"/>
+          <rect x="428" y="272.5" width="16" height="5" rx="2" fill="#22c55e" filter="url(#ledGlow)"/>
+          <line x1="454" y1="280" x2="467" y2="280" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 2.8" COLOR LCD DISPLAY (320x240, 4:3 Aspect Ratio: 224x120 Area)  -->
+      <!-- Positioned at x=470..698 (width 228), y=192..314 (height 122)     -->
+      <!-- ================================================================= -->
+      <g id="lcd-screen" transform="translate(470, 192)">
+        <!-- Deep Recessed LCD Frame -->
+        <rect x="-2" y="-2" width="232" height="126" rx="2.5" fill="#040507" stroke="#1e242d" stroke-width="1"/>
+        <!-- Active 2.8" Color LCD Canvas (228 x 122) -->
+        <rect x="0" y="0" width="228" height="122" fill="url(#vvxColorBgGrad)"/>
+
+        <!-- Top Header Bar ("Main Menu" centered, matching reference photo) -->
+        <rect x="0" y="0" width="228" height="15" fill="#0d1217"/>
+        <line x1="0" y1="15" x2="228" y2="15" stroke="#263240" stroke-width="0.8"/>
+        <text x="114" y="11" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle">Main Menu</text>
+
+        <!-- Row 1 (y_local = 15..35, center = 25 -> y_global = 217): Selected Teal Row "1  New Call" -->
+        <g id="lcd-row-1" transform="translate(0, 15)">
+          <rect x="0" y="0" width="228" height="20" fill="url(#vvxActiveRowGrad)"/>
+          <text x="6" y="13.5" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="600">1</text>
+          <!-- Off-Hook Handset Icon -->
+          <path d="M 18 6.5 C 16.5 8, 16.5 12, 20 14.5 C 22 16, 25 15.5, 26.5 14 L 24.5 12 L 22.5 13 C 21 12, 19.5 10.5, 19 9 L 20.5 7.5 Z" fill="#f8fafc"/>
+          <text x="33" y="13.5" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="600">New Call</text>
+        </g>
+
+        <!-- Row 2 (y_local = 36..56, center = 46 -> y_global = 238): "2  Messages" -->
+        <g id="lcd-row-2" transform="translate(0, 36)">
+          <text x="6" y="13.5" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="600">2</text>
+          <!-- Voicemail Reel Badge -->
+          <rect x="16" y="5" width="13" height="9.5" rx="1.8" fill="#e2e8f0"/>
+          <circle cx="19.8" cy="9.8" r="2" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+          <circle cx="25.2" cy="9.8" r="2" fill="none" stroke="#0f172a" stroke-width="1.2"/>
+          <line x1="19.8" y1="11.8" x2="25.2" y2="11.8" stroke="#0f172a" stroke-width="1.2"/>
+          <text x="33" y="13.5" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="500">Messages</text>
+        </g>
+
+        <!-- Row 3 (y_local = 57..77, center = 67 -> y_global = 259): "3  Directories" -->
+        <g id="lcd-row-3" transform="translate(0, 57)">
+          <text x="6" y="13.5" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="600">3</text>
+          <!-- Directory Address Book Badge -->
+          <rect x="16" y="4.5" width="13" height="11" rx="1.5" fill="#e2e8f0"/>
+          <circle cx="22.5" cy="8.5" r="1.8" fill="#0f172a"/>
+          <path d="M 19.5 13.5 C 19.5 11.2, 25.5 11.2, 25.5 13.5" fill="#0f172a"/>
+          <text x="33" y="13.5" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="500">Directories</text>
+        </g>
+
+        <!-- Row 4 (y_local = 78..98, center = 88 -> y_global = 280): "4  DND" -->
+        <g id="lcd-row-4" transform="translate(0, 78)">
+          <text x="6" y="13.5" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="600">4</text>
+          <!-- DND Stop Circle Badge -->
+          <circle cx="22.5" cy="10" r="5.5" fill="#e2e8f0"/>
+          <line x1="19.5" y1="10" x2="25.5" y2="10" stroke="#0f172a" stroke-width="1.8" stroke-linecap="round"/>
+          <text x="33" y="13.5" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="500">DND</text>
+        </g>
+
+        <!-- Row 5 (y_local = 99..119): "5  Forward" -->
+        <g id="lcd-row-5" transform="translate(0, 99)">
+          <text x="6" y="13.5" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="8" font-weight="600">5</text>
+          <!-- Forward Arrow Icon -->
+          <path d="M 18 10 H 26 M 23 7 L 26.5 10 L 23 13" fill="none" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="33" y="13.5" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="8.5" font-weight="500">Forward</text>
+        </g>
+      </g>
+
+      <!-- ================================================================= -->
+      <!-- 4 PILL SOFTKEYS BELOW LCD SCREEN (Inside Upper Display Bezel)     -->
+      <!-- ================================================================= -->
+      <g id="softkeys-row" transform="translate(476, 330)">
+        <rect id="softkey-1" x="0"   y="0" width="42" height="12" rx="5" fill="url(#softKeyGrad)" stroke="#07090b" stroke-width="1.2" cursor="pointer"/>
+        <rect id="softkey-2" x="58"  y="0" width="42" height="12" rx="5" fill="url(#softKeyGrad)" stroke="#07090b" stroke-width="1.2" cursor="pointer"/>
+        <rect id="softkey-3" x="116" y="0" width="42" height="12" rx="5" fill="url(#softKeyGrad)" stroke="#07090b" stroke-width="1.2" cursor="pointer"/>
+        <rect id="softkey-4" x="174" y="0" width="42" height="12" rx="5" fill="url(#softKeyGrad)" stroke="#07090b" stroke-width="1.2" cursor="pointer"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 5. NAVIGATION ROW: BACK KEY (<) + 5-WAY SLENDER CRESCENT NAVIGATION   -->
+    <!--    CLUSTER + HOME KEY (House Icon) IN UNIFIED HORIZONTAL RECESS       -->
+    <!-- ===================================================================== -->
+    <g id="navigation-row" transform="translate(596, 422)">
+      <!-- Unified Recessed Horizontal Stadium Bay Flanking the Center Circle -->
+      <path d="M -112 -24
+               H -54
+               A 59 59 0 0 1 54 -24
+               H 112
+               A 14 14 0 0 1 126 -10
+               V 10
+               A 14 14 0 0 1 112 24
+               H 54
+               A 59 59 0 0 1 -54 24
+               H -112
+               A 14 14 0 0 1 -126 10
+               V -10
+               A 14 14 0 0 1 -112 -24 Z"
+            fill="#121519" stroke="#31363f" stroke-width="1.3"/>
+
+      <!-- Left Wing Button: Back Key (<) -->
+      <g id="btn-back" transform="translate(-90, 0)" cursor="pointer">
+        <rect x="-28" y="-18" width="56" height="36" rx="9" fill="url(#funcKeyGrad)" stroke="#0c0e12" stroke-width="1.4"/>
+        <rect x="-26.5" y="-16.5" width="53" height="33" rx="8" fill="none" stroke="#4c525c" stroke-width="0.7" stroke-opacity="0.6"/>
+        <!-- Crisp Left Chevron '<' -->
+        <polyline points="4,-8 -5,0 4,8" fill="none" stroke="#f8fafc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Right Wing Button: Home Key (House Icon) -->
+      <g id="btn-home" transform="translate(90, 0)" cursor="pointer">
+        <rect x="-28" y="-18" width="56" height="36" rx="9" fill="url(#funcKeyGrad)" stroke="#0c0e12" stroke-width="1.4"/>
+        <rect x="-26.5" y="-16.5" width="53" height="33" rx="8" fill="none" stroke="#4c525c" stroke-width="0.7" stroke-opacity="0.6"/>
+        <!-- Crisp House Outline Icon -->
+        <path d="M -8 1 L 0 -7 L 8 1 M -5.5 -0.5 V 7.5 H 5.5 V -0.5" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="-1.8" y="2.5" width="3.6" height="5" fill="#f8fafc"/>
+      </g>
+
+      <!-- Center 5-Way Circular Navigation Cluster (Rule 4: Slender Crescent Keys) -->
+      <g id="nav-cluster">
+        <!-- Outer Recessed Circular Well -->
+        <circle cx="0" cy="0" r="55" fill="#0f1216" stroke="#2d323a" stroke-width="1.2"/>
+
+        <!-- 4 Slender Crescent Directional Keys (r_outer=50, r_inner=27, with clear gaps) -->
+        <!-- UP CRESCENT KEY (-128° to -52°) -->
+        <path id="nav-up" d="M -30.8 -39.4 A 50 50 0 0 1 30.8 -39.4 L 16.6 -21.3 A 27 27 0 0 0 -16.6 -21.3 Z"
+              fill="url(#navCrescentGrad)" stroke="#0b0d10" stroke-width="1.3" stroke-linejoin="round" cursor="pointer"/>
+        <!-- DOWN CRESCENT KEY (52° to 128°) -->
+        <path id="nav-down" d="M 30.8 39.4 A 50 50 0 0 1 -30.8 39.4 L -16.6 21.3 A 27 27 0 0 0 16.6 21.3 Z"
+              fill="url(#navCrescentGrad)" stroke="#0b0d10" stroke-width="1.3" stroke-linejoin="round" cursor="pointer"/>
+        <!-- LEFT CRESCENT KEY (142° to 218°) -->
+        <path id="nav-left" d="M -39.4 30.8 A 50 50 0 0 1 -39.4 -30.8 L -21.3 -16.6 A 27 27 0 0 0 -21.3 16.6 Z"
+              fill="url(#navCrescentGrad)" stroke="#0b0d10" stroke-width="1.3" stroke-linejoin="round" cursor="pointer"/>
+        <!-- RIGHT CRESCENT KEY (-38° to 38°) -->
+        <path id="nav-right" d="M 39.4 -30.8 A 50 50 0 0 1 39.4 30.8 L 21.3 16.6 A 27 27 0 0 0 21.3 -16.6 Z"
+              fill="url(#navCrescentGrad)" stroke="#0b0d10" stroke-width="1.3" stroke-linejoin="round" cursor="pointer"/>
+
+        <!-- Subtle Molded Directional Carets / Indents on Crescent Keys -->
+        <polygon points="0,-42 -4.2,-35.5 4.2,-35.5" fill="#cbd5e1" opacity="0.85"/>
+        <polygon points="0,42 -4.2,35.5 4.2,35.5" fill="#cbd5e1" opacity="0.85"/>
+        <polygon points="-42,0 -35.5,-4.2 -35.5,4.2" fill="#cbd5e1" opacity="0.85"/>
+        <polygon points="42,0 35.5,-4.2 35.5,4.2" fill="#cbd5e1" opacity="0.85"/>
+
+        <!-- Center Select / OK Button Inside Recessed Channel -->
+        <circle cx="0" cy="0" r="23" fill="#111418" stroke="#2c313a" stroke-width="1"/>
+        <circle id="nav-ok" cx="0" cy="0" r="19" fill="url(#dialKeyCapGrad)" stroke="#474d57" stroke-width="1" cursor="pointer"/>
+        <!-- Polycom Center Rounded-Square Select Emblem -->
+        <rect x="-5.5" y="-5.5" width="11" height="11" rx="3" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-opacity="0.75"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 6. LEFT FUNCTION COLUMN: TRANSFER, HOLD, AND VERTICAL VOLUME ROCKER   -->
+    <!-- ===================================================================== -->
+    <g id="left-function-column" transform="translate(432, 530)">
+      <!-- 1. Transfer Key (Rule 5: Dual Mini Telephone Handsets with Right Arrow) -->
+      <g id="fn-transfer" transform="translate(0, 0)" cursor="pointer">
+        <circle cx="0" cy="0" r="22.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="20" fill="url(#funcKeyGrad)" stroke="#484e58" stroke-width="1"/>
+        <!-- Left Tilted Mini Handset Receiver -->
+        <g transform="translate(-8.5, 0) rotate(-25)">
+          <path d="M -2.5 -6 C -5.5 -3, -5.5 3, -2.5 6" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+          <rect x="-3.2" y="-7.5" width="3.5" height="3" rx="0.8" fill="#f8fafc"/>
+          <rect x="-3.2" y="4.5" width="3.5" height="3" rx="0.8" fill="#f8fafc"/>
+        </g>
+        <!-- Center Right Arrow (→) -->
+        <line x1="-3.5" y1="0" x2="3.5" y2="0" stroke="#f8fafc" stroke-width="1.7" stroke-linecap="round"/>
+        <polygon points="5.5,0 1.8,-2.8 1.8,2.8" fill="#f8fafc"/>
+        <!-- Right Tilted Mini Handset Receiver -->
+        <g transform="translate(9.5, 0) rotate(-25)">
+          <path d="M -2.5 -6 C -5.5 -3, -5.5 3, -2.5 6" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+          <rect x="-3.2" y="-7.5" width="3.5" height="3" rx="0.8" fill="#f8fafc"/>
+          <rect x="-3.2" y="4.5" width="3.5" height="3" rx="0.8" fill="#f8fafc"/>
+        </g>
+      </g>
+
+      <!-- 2. Hold Key (Handset Receiver + Pause Bars ||) at y=58 -->
+      <g id="fn-hold" transform="translate(0, 58)" cursor="pointer">
+        <circle cx="0" cy="0" r="22.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="20" fill="url(#funcKeyGrad)" stroke="#484e58" stroke-width="1"/>
+        <!-- Tilted Handset Receiver on Left -->
+        <g transform="translate(-4.5, 1.5) rotate(-35)">
+          <path d="M -2.5 -6.5 C -6 -3, -6 3, -2.5 6.5" fill="none" stroke="#f8fafc" stroke-width="2.1" stroke-linecap="round"/>
+          <rect x="-3.2" y="-8" width="3.8" height="3.2" rx="0.9" fill="#f8fafc"/>
+          <rect x="-3.2" y="4.8" width="3.8" height="3.2" rx="0.9" fill="#f8fafc"/>
+        </g>
+        <!-- Pause Bars (||) at Upper Right -->
+        <rect x="3.5" y="-7.5" width="2.4" height="7.5" rx="0.8" fill="#f8fafc"/>
+        <rect x="7.8" y="-7.5" width="2.4" height="7.5" rx="0.8" fill="#f8fafc"/>
+      </g>
+
+      <!-- 3. Vertical Volume Rocker Pill (+ on top, - on bottom) at y=96..196 -->
+      <g id="volume-bar" transform="translate(0, 146)" cursor="pointer">
+        <rect x="-18.5" y="-50" width="37" height="100" rx="18.5" fill="#101317"/>
+        <rect x="-16" y="-47.5" width="32" height="95" rx="16" fill="url(#funcKeyGrad)" stroke="#484e58" stroke-width="1"/>
+        <!-- Center Horizontal Rocker Divider Groove -->
+        <line x1="-14" y1="-8" x2="14" y2="-8" stroke="#13161b" stroke-width="1.5"/>
+        <line x1="-14" y1="8" x2="14" y2="8" stroke="#13161b" stroke-width="1.5"/>
+        <!-- Plus (+) Symbol on Top Half -->
+        <line x1="-6" y1="-28" x2="6" y2="-28" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="0" y1="-34" x2="0" y2="-22" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round"/>
+        <!-- Minus (-) Symbol on Bottom Half -->
+        <line x1="-6" y1="28" x2="6" y2="28" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 7. CENTER 12 ROUND CONCAVE KEYPAD KEYS (Rule 4: Clean Linear Shading) -->
+    <!-- ===================================================================== -->
+    <g id="round-dialpad" transform="translate(520, 530)" font-family="Inter, system-ui, sans-serif" text-anchor="middle">
+      <!-- Row 1: 1, 2 ABC, 3 DEF -->
+      <g id="key-1" transform="translate(0, 0)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="7" fill="#f8fafc" font-size="19.5" font-weight="700">1</text>
+      </g>
+      <g id="key-2" transform="translate(76, 0)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="-7.5" fill="#cbd5e1" font-size="6.8" font-weight="700" letter-spacing="0.6">ABC</text>
+        <text x="0" y="10" fill="#f8fafc" font-size="19.5" font-weight="700">2</text>
+      </g>
+      <g id="key-3" transform="translate(152, 0)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="-7.5" fill="#cbd5e1" font-size="6.8" font-weight="700" letter-spacing="0.6">DEF</text>
+        <text x="0" y="10" fill="#f8fafc" font-size="19.5" font-weight="700">3</text>
+      </g>
+
+      <!-- Row 2: 4 GHI, 5 JKL (with tactile nibs), 6 MNO -->
+      <g id="key-4" transform="translate(0, 58)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="-7.5" fill="#cbd5e1" font-size="6.8" font-weight="700" letter-spacing="0.6">GHI</text>
+        <text x="0" y="10" fill="#f8fafc" font-size="19.5" font-weight="700">4</text>
+      </g>
+      <g id="key-5" transform="translate(76, 58)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="-7.5" fill="#cbd5e1" font-size="6.8" font-weight="700" letter-spacing="0.6">JKL</text>
+        <text x="0" y="10" fill="#f8fafc" font-size="19.5" font-weight="700">5</text>
+        <!-- Tactile Nibs Flanking '5' (Matches Polycom Reference Hardware, Rule 4) -->
+        <circle cx="-12" cy="3" r="1.4" fill="#64748b" stroke="#111317" stroke-width="0.5"/>
+        <circle cx="12" cy="3" r="1.4" fill="#64748b" stroke="#111317" stroke-width="0.5"/>
+      </g>
+      <g id="key-6" transform="translate(152, 58)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="-7.5" fill="#cbd5e1" font-size="6.8" font-weight="700" letter-spacing="0.5">MNO</text>
+        <text x="0" y="10" fill="#f8fafc" font-size="19.5" font-weight="700">6</text>
+      </g>
+
+      <!-- Row 3: 7 PQRS, 8 TUV, 9 WXYZ -->
+      <g id="key-7" transform="translate(0, 116)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="-7.5" fill="#cbd5e1" font-size="6.5" font-weight="700" letter-spacing="0.4">PQRS</text>
+        <text x="0" y="10" fill="#f8fafc" font-size="19.5" font-weight="700">7</text>
+      </g>
+      <g id="key-8" transform="translate(76, 116)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="-7.5" fill="#cbd5e1" font-size="6.8" font-weight="700" letter-spacing="0.6">TUV</text>
+        <text x="0" y="10" fill="#f8fafc" font-size="19.5" font-weight="700">8</text>
+      </g>
+      <g id="key-9" transform="translate(152, 116)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="-7.5" fill="#cbd5e1" font-size="6.4" font-weight="700" letter-spacing="0.4">WXYZ</text>
+        <text x="0" y="10" fill="#f8fafc" font-size="19.5" font-weight="700">9</text>
+      </g>
+
+      <!-- Row 4: *, 0, # -->
+      <g id="key-star" transform="translate(0, 174)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <!-- Crisp 6-Pointed Asterisk -->
+        <g stroke="#f8fafc" stroke-width="2.2" stroke-linecap="round">
+          <line x1="0" y1="-7.5" x2="0" y2="7.5"/>
+          <line x1="-6.5" y1="-3.8" x2="6.5" y2="3.8"/>
+          <line x1="-6.5" y1="3.8" x2="6.5" y2="-3.8"/>
+        </g>
+      </g>
+      <g id="key-0" transform="translate(76, 174)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="7" fill="#f8fafc" font-size="19.5" font-weight="700">0</text>
+      </g>
+      <g id="key-pound" transform="translate(152, 174)" cursor="pointer">
+        <circle cx="0" cy="0" r="24.5" fill="#101317"/>
+        <circle cx="0" cy="0" r="22" fill="url(#dialKeyCapGrad)" stroke="#4a505a" stroke-width="1"/>
+        <text x="0" y="7" fill="#f8fafc" font-size="18.5" font-weight="700">#</text>
+      </g>
+    </g>
+
+    <!-- ===================================================================== -->
+    <!-- 8. RIGHT AUDIO COLUMN: ILLUMINATED HEADSET, SPEAKERPHONE, AND         -->
+    <!--    POLYCOM SIGNATURE CORNER TRIANGULAR MUTE BUTTON                    -->
+    <!-- ===================================================================== -->
+    <g id="right-audio-controls">
+      <!-- 1. Headset Button (Round Silver/Green Illuminated Ring at x=756, y=560) -->
+      <g id="fn-headset" transform="translate(756, 560)" cursor="pointer">
+        <circle cx="0" cy="0" r="22.5" fill="#101317"/>
+        <!-- Glowing Green Status Ring -->
+        <circle cx="0" cy="0" r="20" fill="#10b981" filter="url(#ledGlow)"/>
+        <!-- Silver-White Inner Translucent Ring + Dark Center Cap -->
+        <circle cx="0" cy="0" r="18.5" fill="none" stroke="#a7f3d0" stroke-width="2"/>
+        <circle cx="0" cy="0" r="14.5" fill="url(#funcKeyGrad)" stroke="#0f172a" stroke-width="1"/>
+        <!-- Crisp Headset Icon -->
+        <path d="M -6.5 2 V -1 A 6.5 6.5 0 0 1 6.5 -1 V 2" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round"/>
+        <rect x="-8" y="0" width="2.8" height="5" rx="1.2" fill="#6ee7b7"/>
+        <rect x="5.2" y="0" width="2.8" height="5" rx="1.2" fill="#6ee7b7"/>
+        <path d="M 6.5 4.5 Q 6.5 7.5 1.5 7.5" fill="none" stroke="#6ee7b7" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- 2. Speakerphone Button (Round Silver/Green Illuminated Ring at x=759, y=624) -->
+      <g id="fn-speaker" transform="translate(759, 624)" cursor="pointer">
+        <circle cx="0" cy="0" r="22.5" fill="#101317"/>
+        <!-- Glowing Green Status Ring -->
+        <circle cx="0" cy="0" r="20" fill="#10b981" filter="url(#ledGlow)"/>
+        <circle cx="0" cy="0" r="18.5" fill="none" stroke="#a7f3d0" stroke-width="2"/>
+        <circle cx="0" cy="0" r="14.5" fill="url(#funcKeyGrad)" stroke="#0f172a" stroke-width="1"/>
+        <!-- Crisp Speakerphone Icon -->
+        <polygon points="-7,-2.5 -3.5,-2.5 1,-6.5 1,6.5 -3.5,2.5 -7,2.5" fill="#6ee7b7"/>
+        <path d="M 4 -3.5 C 6.5 -1.5, 6.5 1.5, 4 3.5" fill="none" stroke="#6ee7b7" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M 6.8 -6 C 10.2 -2.5, 10.2 2.5, 6.8 6" fill="none" stroke="#6ee7b7" stroke-width="1.7" stroke-linecap="round"/>
+      </g>
+
+      <!-- Diagonal Chassis Corner Groove Separating Bottom-Right Mute Area -->
+      <line x1="700" y1="752" x2="830" y2="636" stroke="#0d1014" stroke-width="2.5"/>
+      <line x1="702" y1="753" x2="831" y2="638" stroke="#3d434d" stroke-width="1" stroke-opacity="0.5"/>
+
+      <!-- 3. Polycom Signature Bottom-Right Triangular Illuminated Mute Key -->
+      <g id="fn-mute" cursor="pointer">
+        <!-- Recessed Triangular Well -->
+        <path d="M 808 666
+                 Q 815 660 816 670
+                 L 820 732
+                 Q 821 742 811 742
+                 L 742 742
+                 Q 732 742 739 735
+                 Z"
+              fill="#0d0f13" stroke="#2a2f37" stroke-width="1.2"/>
+        <!-- Glowing Red Halo Rim (Matches polycom-vvx-250_ref.png) -->
+        <path d="M 806 671
+                 Q 812 666 813 674
+                 L 816 730
+                 Q 817 738 809 738
+                 L 746 738
+                 Q 738 738 744 732
+                 Z"
+              fill="url(#muteTriangleGrad)" stroke="#ef4444" stroke-width="2.2" filter="url(#ledGlow)"/>
+        <!-- Crisp Slashed Microphone Icon Inside Triangle -->
+        <g transform="translate(788, 714)">
+          <rect x="-3.2" y="-10" width="6.4" height="11" rx="3.2" fill="none" stroke="#fca5a5" stroke-width="1.8"/>
+          <path d="M -6.8 -3 A 6.8 6.8 0 0 0 6.8 -3 M 0 3.8 V 8 M -4.5 8 H 4.5" fill="none" stroke="#fca5a5" stroke-width="1.7" stroke-linecap="round"/>
+          <line x1="-8.5" y1="6.5" x2="8.5" y2="-8.5" stroke="#ef4444" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+
+  </g>
+</svg>

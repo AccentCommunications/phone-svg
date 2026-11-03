@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 840" width="920" height="840" role="img" aria-labelledby="ht802-title ht802-desc">
+  <title id="ht802-title">Grandstream HT802 2-Port Analog Telephone Adapter (ATA)</title>
+  <desc id="ht802-desc">Hardware-accurate vector diagram of the Grandstream HT802 2-Port Analog Telephone Adapter showing the compact matte-black square top enclosure with side ventilation grooves, GRANDSTREAM wordmark, signature sculpted circular torus ring and center status lens with 4 glowing cyan-blue status LED icons (Power at top, Phone 1 on left, Phone 2 on right, and Globe/Internet at bottom), plus the front/rear I/O port panel with LAN/NET RJ45 port, RESET pinhole, Micro-USB 5V power port, FXS Port 2 RJ11 jack, and FXS Port 1 RJ11 jack.</desc>
+
+  <defs>
+    <!-- Matte Charcoal-Black Enclosure Gradient -->
+    <linearGradient id="ataBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#32353b"/>
+      <stop offset="45%" stop-color="#22252a"/>
+      <stop offset="100%" stop-color="#15171b"/>
+    </linearGradient>
+
+    <linearGradient id="ataInnerRimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3f434b"/>
+      <stop offset="100%" stop-color="#181a1f"/>
+    </linearGradient>
+
+    <!-- Sculpted Circular Torus Ring Radial Shading -->
+    <radialGradient id="torusOuterWellGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="52%" stop-color="#22252a"/>
+      <stop offset="72%" stop-color="#101215"/>
+      <stop offset="88%" stop-color="#16191e"/>
+      <stop offset="100%" stop-color="#24272d"/>
+    </radialGradient>
+
+    <radialGradient id="torusRidgeGrad" cx="46%" cy="44%" r="54%">
+      <stop offset="48%" stop-color="#121418"/>
+      <stop offset="68%" stop-color="#3b3f47"/>
+      <stop offset="78%" stop-color="#454a54"/>
+      <stop offset="90%" stop-color="#262930"/>
+      <stop offset="100%" stop-color="#111317"/>
+    </radialGradient>
+
+    <!-- Clean Uniform Center LED Lens Gradient -->
+    <linearGradient id="glossDiscGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14181f"/>
+      <stop offset="50%" stop-color="#0a0c10"/>
+      <stop offset="100%" stop-color="#05070a"/>
+    </linearGradient>
+
+    <!-- Front/Rear Port Panel Gradients -->
+    <linearGradient id="panelBodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d3036"/>
+      <stop offset="15%" stop-color="#202328"/>
+      <stop offset="85%" stop-color="#17191d"/>
+      <stop offset="100%" stop-color="#0f1114"/>
+    </linearGradient>
+
+    <linearGradient id="lanPortBlueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+
+    <linearGradient id="fxsPortGreenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#65a30d"/>
+    </linearGradient>
+
+    <!-- Shadows & Cyan-Blue LED Glow -->
+    <filter id="chassisShadow" x="-10%" y="-8%" width="120%" height="122%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+
+    <filter id="cyanLedGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- ======================================================================= -->
+  <!-- 1. GRANDSTREAM HT802 TOP VIEW ENCLOSURE (Centered at x=460, y=306)      -->
+  <!-- ======================================================================= -->
+  <g id="ht802-top-enclosure" filter="url(#chassisShadow)">
+
+    <!-- Left & Right Moulded Side Ventilation Ribs (Visible Along Flanks) -->
+    <g id="side-vent-ribs" fill="#181a1f" stroke="#383c44" stroke-width="0.9">
+      <!-- Left Flank Ribs -->
+      <rect x="202" y="106" width="8" height="400" rx="3"/>
+      <rect x="200" y="132" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="164" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="196" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="228" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="260" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="292" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="324" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="356" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="388" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="420" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="200" y="452" width="6" height="14" rx="2" fill="#0d0f12"/>
+
+      <!-- Right Flank Ribs -->
+      <rect x="710" y="106" width="8" height="400" rx="3"/>
+      <rect x="714" y="132" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="164" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="196" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="228" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="260" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="292" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="324" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="356" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="388" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="420" width="6" height="14" rx="2" fill="#0d0f12"/>
+      <rect x="714" y="452" width="6" height="14" rx="2" fill="#0d0f12"/>
+    </g>
+
+    <!-- Main Rounded-Square Top Shell (508 x 496) -->
+    <rect x="206" y="58" width="508" height="496" rx="54" fill="url(#ataBodyGrad)" stroke="url(#ataInnerRimGrad)" stroke-width="2.2"/>
+    <rect x="209" y="61" width="502" height="490" rx="51" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+
+    <!-- Embossed GRANDSTREAM Wordmark Centered Near Top Edge -->
+    <text x="460" y="102" fill="#e2e8f0" font-family="Inter, system-ui, sans-serif" font-size="18.5" font-weight="700" text-anchor="middle" letter-spacing="3.6">GRANDSTREAM</text>
+
+    <!-- ===================================================================== -->
+    <!-- SIGNATURE SCULPTED CIRCULAR TORUS RING & GLOSSY LED DISC              -->
+    <!-- ===================================================================== -->
+    <g id="circular-top-ring" transform="translate(460, 314)">
+      <!-- Outer Sunken Moat Around Torus Ring -->
+      <circle cx="0" cy="0" r="184" fill="url(#torusOuterWellGrad)"/>
+
+      <!-- Raised Sculpted Torus Doughnut Ring -->
+      <circle cx="0" cy="0" r="154" fill="url(#torusRidgeGrad)"/>
+      <!-- Subtle Specular Highlight Arc on Upper-Left Crest of Torus Ring -->
+      <path d="M -98 -82 A 128 128 0 0 1 98 -82" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="8" stroke-linecap="round"/>
+      <path d="M -102 80 A 128 128 0 0 0 102 80" fill="none" stroke="#000000" stroke-opacity="0.35" stroke-width="8" stroke-linecap="round"/>
+
+      <!-- Deep Inner Recessed Bezel Ring -->
+      <circle cx="0" cy="0" r="102" fill="#080a0d" stroke="#2e323b" stroke-width="1.5"/>
+
+      <!-- Glossy Black Acrylic Center Status LED Lens (r=96) -->
+      <circle cx="0" cy="0" r="96" fill="url(#glossDiscGrad)" stroke="#1e222a" stroke-width="1"/>
+      <circle cx="0" cy="0" r="94.5" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+
+      <!-- ================================================================= -->
+      <!-- 4 GLOWING CYAN-BLUE STATUS LED ICONS ON HT802 CIRCULAR TOP RING   -->
+      <!--   1. Top (12 o'clock): Power Standby Icon                         -->
+      <!--   2. Left (9 o'clock): Phone 1 ("1" + Handset Receiver Icon)      -->
+      <!--   3. Right (3 o'clock): Phone 2 ("2" + Handset Receiver Icon)     -->
+      <!--   4. Bottom (6 o'clock): Globe / Internet Icon                    -->
+      <!-- ================================================================= -->
+
+      <!-- LED 1: Power Icon at (0, -56) -->
+      <g id="led-power" transform="translate(0, -56)" filter="url(#cyanLedGlow)">
+        <path d="M -7.5 -5.5 A 10.5 10.5 0 1 0 7.5 -5.5" fill="none" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round"/>
+        <line x1="0" y1="-12" x2="0" y2="-1" stroke="#22d3ee" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+
+      <!-- LED 2: Phone 1 ("1" + Handset Receiver Icon) at (-54, 0) -->
+      <g id="led-phone-1" transform="translate(-54, 0)" filter="url(#cyanLedGlow)">
+        <text x="-11" y="4.5" fill="#22d3ee" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle">1</text>
+        <g transform="translate(5, 0) rotate(42) scale(1, -1)">
+          <path d="M -7.5 -1.5 C -4.2 -6.2, 4.2 -6.2, 7.5 -1.5" fill="none" stroke="#22d3ee" stroke-width="2.7" stroke-linecap="round"/>
+          <rect x="-9.5" y="-2" width="4.5" height="5.2" rx="1.2" fill="#22d3ee"/>
+          <rect x="5" y="-2" width="4.5" height="5.2" rx="1.2" fill="#22d3ee"/>
+        </g>
+      </g>
+
+      <!-- LED 3: Phone 2 ("2" + Handset Receiver Icon) at (54, 0) -->
+      <g id="led-phone-2" transform="translate(54, 0)" filter="url(#cyanLedGlow)">
+        <text x="-11" y="4.5" fill="#22d3ee" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle">2</text>
+        <g transform="translate(5, 0) rotate(42) scale(1, -1)">
+          <path d="M -7.5 -1.5 C -4.2 -6.2, 4.2 -6.2, 7.5 -1.5" fill="none" stroke="#22d3ee" stroke-width="2.7" stroke-linecap="round"/>
+          <rect x="-9.5" y="-2" width="4.5" height="5.2" rx="1.2" fill="#22d3ee"/>
+          <rect x="5" y="-2" width="4.5" height="5.2" rx="1.2" fill="#22d3ee"/>
+        </g>
+      </g>
+
+      <!-- LED 4: Globe / Internet Icon at (0, 56) -->
+      <g id="led-internet" transform="translate(0, 56)" filter="url(#cyanLedGlow)">
+        <circle cx="0" cy="0" r="10" fill="none" stroke="#22d3ee" stroke-width="2.1"/>
+        <ellipse cx="0" cy="0" rx="4.8" ry="10" fill="none" stroke="#22d3ee" stroke-width="1.6"/>
+        <line x1="-9.5" y1="-3" x2="9.5" y2="-3" stroke="#22d3ee" stroke-width="1.5"/>
+        <line x1="-9.5" y1="3.5" x2="9.5" y2="3.5" stroke="#22d3ee" stroke-width="1.5"/>
+        <!-- Orbiting Satellite Node on Top-Right of Globe -->
+        <circle cx="10.5" cy="-8.5" r="2.2" fill="#22d3ee"/>
+        <path d="M -7 7 L 8.5 -6.5" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- Subtle Model Badge Printed Near Bottom-Right of Top Shell -->
+    <text x="668" y="528" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700" text-anchor="end" letter-spacing="1.4">HT802</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 2. HT802 HARDWARE PORT INTERFACE PANEL (Front/Rear Connector View)      -->
+  <!--    Shows LAN/NET RJ45 (Blue), RESET, Micro-USB 5V, FXS Port 2 (Green),  -->
+  <!--    and FXS Port 1 (Green) Matching Official HT802 Backplate             -->
+  <!-- ======================================================================= -->
+  <g id="ht802-port-interface-panel" transform="translate(206, 608)" filter="url(#chassisShadow)">
+    <!-- Rubber Feet Under Chassis -->
+    <rect x="34" y="160" width="52" height="8" rx="4" fill="#090a0c"/>
+    <rect x="422" y="160" width="52" height="8" rx="4" fill="#090a0c"/>
+
+    <!-- Main Horizontal Enclosure Profile (508 x 162) -->
+    <rect x="0" y="0" width="508" height="162" rx="18" fill="url(#panelBodyGrad)" stroke="#3b3f47" stroke-width="1.8"/>
+    <line x1="12" y1="14" x2="496" y2="14" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.2"/>
+    <line x1="10" y1="148" x2="498" y2="148" stroke="#090a0d" stroke-width="2"/>
+
+    <!-- Left & Right Moulded Side Ventilation Louvers -->
+    <g fill="#0c0e12" stroke="#2c3038" stroke-width="0.8">
+      <!-- Left Louvers -->
+      <rect x="0" y="22" width="50" height="10" rx="3"/>
+      <rect x="0" y="42" width="50" height="10" rx="3"/>
+      <rect x="0" y="62" width="50" height="10" rx="3"/>
+      <rect x="0" y="82" width="50" height="10" rx="3"/>
+      <rect x="0" y="102" width="50" height="10" rx="3"/>
+      <rect x="0" y="122" width="50" height="10" rx="3"/>
+      <!-- Right Louvers -->
+      <rect x="458" y="22" width="50" height="10" rx="3"/>
+      <rect x="458" y="42" width="50" height="10" rx="3"/>
+      <rect x="458" y="62" width="50" height="10" rx="3"/>
+      <rect x="458" y="82" width="50" height="10" rx="3"/>
+      <rect x="458" y="102" width="50" height="10" rx="3"/>
+      <rect x="458" y="122" width="50" height="10" rx="3"/>
+    </g>
+
+    <!-- ================================================================= -->
+    <!-- PORT 1: LAN / NET 10/100 Mbps RJ45 PORT (Cyan-Blue Housing)       -->
+    <!-- ================================================================= -->
+    <g id="port-lan-net" transform="translate(68, 26)">
+      <!-- Globe / Network Symbol Silkscreened Above Port -->
+      <g transform="translate(42, 12)">
+        <circle cx="0" cy="0" r="8.5" fill="none" stroke="#f8fafc" stroke-width="1.6"/>
+        <ellipse cx="0" cy="0" rx="4" ry="8.5" fill="none" stroke="#f8fafc" stroke-width="1.3"/>
+        <line x1="-8" y1="-2.5" x2="8" y2="-2.5" stroke="#f8fafc" stroke-width="1.2"/>
+        <line x1="-8" y1="3" x2="8" y2="3" stroke="#f8fafc" stroke-width="1.2"/>
+        <circle cx="9.5" cy="-7.5" r="1.8" fill="#f8fafc"/>
+      </g>
+
+      <!-- Blue RJ45 Jack Bezel (84 x 72) -->
+      <rect x="0" y="28" width="84" height="72" rx="4" fill="url(#lanPortBlueGrad)" stroke="#0c1118" stroke-width="2"/>
+      <!-- Left Amber & Right Green Link/Act LEDs in Upper Corners -->
+      <rect x="5" y="33" width="16" height="10" rx="1.5" fill="#facc15" stroke="#0f172a" stroke-width="1"/>
+      <rect x="63" y="33" width="16" height="10" rx="1.5" fill="#4ade80" stroke="#0f172a" stroke-width="1"/>
+      <!-- Recessed RJ45 Latch & Cavity -->
+      <path d="M 28 32 H 56 V 45 H 68 V 88 H 16 V 45 H 28 Z" fill="#0b1320" stroke="#0369a1" stroke-width="1"/>
+      <!-- 8 Gold RJ45 Contact Pins -->
+      <g stroke="#eab308" stroke-width="2" stroke-linecap="round">
+        <line x1="25" y1="74" x2="25" y2="86"/>
+        <line x1="30" y1="74" x2="30" y2="86"/>
+        <line x1="35" y1="74" x2="35" y2="86"/>
+        <line x1="40" y1="74" x2="40" y2="86"/>
+        <line x1="45" y1="74" x2="45" y2="86"/>
+        <line x1="50" y1="74" x2="50" y2="86"/>
+        <line x1="55" y1="74" x2="55" y2="86"/>
+        <line x1="60" y1="74" x2="60" y2="86"/>
+      </g>
+      <text x="42" y="116" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.6">LAN / NET</text>
+    </g>
+
+    <!-- ================================================================= -->
+    <!-- FACTORY RESET PINHOLE BUTTON                                      -->
+    <!-- ================================================================= -->
+    <g id="port-reset" transform="translate(175, 76)">
+      <text x="0" y="0" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="800" text-anchor="middle" letter-spacing="0.5">RESET</text>
+      <circle cx="0" cy="14" r="5.5" fill="#07080a" stroke="#383c44" stroke-width="1.2"/>
+      <circle cx="0" cy="14" r="2.2" fill="#181b20"/>
+    </g>
+
+    <!-- ================================================================= -->
+    <!-- PORT 2: MICRO-USB 5V POWER INPUT                                  -->
+    <!-- ================================================================= -->
+    <g id="port-micro-usb" transform="translate(220, 66)">
+      <!-- Power Symbol Above Port -->
+      <path d="M -6.5 3 A 9 9 0 1 0 6.5 3" fill="none" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+      <line x1="0" y1="-3" x2="0" y2="7" stroke="#f8fafc" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Beveled Micro-USB Port Shell -->
+      <path d="M -19 26 H 19 L 22 32 L 16 42 H -16 L -22 32 Z" fill="#0b0d10" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round"/>
+      <rect x="-12" y="31" width="24" height="4" rx="1" fill="#475569"/>
+      <text x="0" y="76" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.4">Micro-USB 5V</text>
+    </g>
+
+    <!-- ================================================================= -->
+    <!-- PORT 3: FXS PORT 2 RJ11 TELEPHONE JACK (Lime-Green Housing)       -->
+    <!-- ================================================================= -->
+    <g id="port-fxs-2" transform="translate(268, 26)">
+      <!-- "2" + Telephone Handset Receiver Icon Silkscreened Above Port -->
+      <text x="24" y="17" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle">2</text>
+      <g transform="translate(40, 12) rotate(-42)">
+        <path d="M -7 -1 C -4 -5.5, 4 -5.5, 7 -1" fill="none" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round"/>
+        <rect x="-9" y="-1.5" width="4.2" height="4.8" rx="1.2" fill="#f8fafc"/>
+        <rect x="4.8" y="-1.5" width="4.2" height="4.8" rx="1.2" fill="#f8fafc"/>
+      </g>
+
+      <!-- Lime-Green RJ11 Jack Bezel (70 x 70) -->
+      <rect x="0" y="30" width="70" height="70" rx="4" fill="url(#fxsPortGreenGrad)" stroke="#0c1118" stroke-width="2"/>
+      <!-- Recessed RJ11 Latch & Cavity -->
+      <path d="M 23 34 H 47 V 46 H 57 V 88 H 13 V 46 H 23 Z" fill="#0b130e" stroke="#3f6212" stroke-width="1"/>
+      <!-- 4 Gold RJ11 Contact Pins -->
+      <g stroke="#eab308" stroke-width="2.2" stroke-linecap="round">
+        <line x1="26" y1="74" x2="26" y2="88"/>
+        <line x1="32" y1="74" x2="32" y2="88"/>
+        <line x1="38" y1="74" x2="38" y2="88"/>
+        <line x1="44" y1="74" x2="44" y2="88"/>
+      </g>
+      <text x="35" y="116" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.5">FXS Port 2</text>
+    </g>
+
+    <!-- ================================================================= -->
+    <!-- PORT 4: FXS PORT 1 RJ11 TELEPHONE JACK (Lime-Green Housing)       -->
+    <!-- ================================================================= -->
+    <g id="port-fxs-1" transform="translate(362, 26)">
+      <!-- "1" + Telephone Handset Receiver Icon Silkscreened Above Port -->
+      <text x="24" y="17" fill="#f8fafc" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle">1</text>
+      <g transform="translate(40, 12) rotate(-42)">
+        <path d="M -7 -1 C -4 -5.5, 4 -5.5, 7 -1" fill="none" stroke="#f8fafc" stroke-width="2.4" stroke-linecap="round"/>
+        <rect x="-9" y="-1.5" width="4.2" height="4.8" rx="1.2" fill="#f8fafc"/>
+        <rect x="4.8" y="-1.5" width="4.2" height="4.8" rx="1.2" fill="#f8fafc"/>
+      </g>
+
+      <!-- Lime-Green RJ11 Jack Bezel (70 x 70) -->
+      <rect x="0" y="30" width="70" height="70" rx="4" fill="url(#fxsPortGreenGrad)" stroke="#0c1118" stroke-width="2"/>
+      <!-- Recessed RJ11 Latch & Cavity -->
+      <path d="M 23 34 H 47 V 46 H 57 V 88 H 13 V 46 H 23 Z" fill="#0b130e" stroke="#3f6212" stroke-width="1"/>
+      <!-- 4 Gold RJ11 Contact Pins -->
+      <g stroke="#eab308" stroke-width="2.2" stroke-linecap="round">
+        <line x1="26" y1="74" x2="26" y2="88"/>
+        <line x1="32" y1="74" x2="32" y2="88"/>
+        <line x1="38" y1="74" x2="38" y2="88"/>
+        <line x1="44" y1="74" x2="44" y2="88"/>
+      </g>
+      <text x="35" y="116" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" letter-spacing="0.5">FXS Port 1</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 920 840" role="img" aria-labelledby="spa-525g2-title spa-525g2-desc"><title id="spa-525g2-title">Cisco SPA 525G2</title><desc id="spa-525g2-desc">Cisco SPA 525G2 native vector hardware diagram. 5 physical line and session keys; four screen softkeys, twelve dialpad keys, clean on-hook handset and model-family navigation and audio controls. Screen labels are illustrative.</desc>
+<defs>
+<linearGradient id="spa-525g2-body" x2="0" y2="1"><stop stop-color="#42464b"/><stop offset="1" stop-color="#202328"/></linearGradient>
+<linearGradient id="spa-525g2-key" x2="0" y2="1"><stop stop-color="#555c62"/><stop offset="1" stop-color="#30363c"/></linearGradient>
+<linearGradient id="spa-525g2-hand" x2="0" y2="1"><stop stop-color="#484e54"/><stop offset="1" stop-color="#20252a"/></linearGradient>
+<linearGradient id="spa-525g2-silver" x2="0" y2="1"><stop stop-color="#c7cccf"/><stop offset="1" stop-color="#8c959b"/></linearGradient>
+<linearGradient id="spa-525g2-lcd" x2="0" y2="1"><stop stop-color="#34647c"/><stop offset="1" stop-color="#142d45"/></linearGradient>
+</defs>
+<path d="M135 174 Q141 137 182 134 H281 L310 152 H756 Q785 155 793 186 L820 718 Q824 751 790 759 L758 773 H194 L161 759 Q129 754 126 723 Z" fill="url(#spa-525g2-body)" stroke="#11161c" stroke-width="3" />
+<path d="M160 742 Q452 764 797 741 L784 776 H184 Z" fill="#151a20" stroke="#313940" stroke-width="2" />
+<rect x="152" y="174" width="144" height="548" rx="43" fill="#171c21" />
+<path d="M300 162 Q543 118 762 161 L779 426 Q552 445 310 426 Z" fill="url(#spa-525g2-silver)" stroke="#747d82" stroke-width="2" />
+<text x="334" y="191" fill="#57646d" font-family="Arial,sans-serif" font-size="23" >cisco</text>
+<text x="749" y="191" fill="#58636c" font-family="Arial,sans-serif" font-size="12" text-anchor="end">SPA 525G2</text>
+<rect x="331" y="207" width="345" height="213" rx="8" fill="#111b23" />
+<rect x="340" y="216" width="327" height="195" rx="2" fill="url(#spa-525g2-lcd)" id="display"/>
+<text x="352" y="239" fill="#e5eef1" font-family="Arial,sans-serif" font-size="17" >12:45</text>
+<text x="657" y="239" fill="#bdd4df" font-family="Arial,sans-serif" font-size="12" text-anchor="end">Cisco</text>
+<g id="physical-key-1">
+<rect x="684" y="255.10000000000002" width="30" height="22" rx="7" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="699.0" y="267.20000000000005" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<rect x="687" y="263.1" width="5" height="6" rx="2" fill="#7cb78c" id="led-1"/>
+<path d="M667 266.1 H684" fill="none" stroke="#69777f" stroke-width="1" />
+<text x="655" y="270.1" fill="#c6dfe8" font-family="Arial,sans-serif" font-size="11" text-anchor="end">Line 1</text>
+<g id="physical-key-2">
+<rect x="684" y="287.3" width="30" height="22" rx="7" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="699.0" y="299.40000000000003" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<rect x="687" y="295.3" width="5" height="6" rx="2" fill="#7cb78c" id="led-2"/>
+<path d="M667 298.3 H684" fill="none" stroke="#69777f" stroke-width="1" />
+<text x="655" y="302.3" fill="#c6dfe8" font-family="Arial,sans-serif" font-size="11" text-anchor="end">Line 2</text>
+<g id="physical-key-3">
+<rect x="684" y="319.5" width="30" height="22" rx="7" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="699.0" y="331.6" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<rect x="687" y="327.5" width="5" height="6" rx="2" fill="#7cb78c" id="led-3"/>
+<path d="M667 330.5 H684" fill="none" stroke="#69777f" stroke-width="1" />
+<text x="655" y="334.5" fill="#c6dfe8" font-family="Arial,sans-serif" font-size="11" text-anchor="end">Line 3</text>
+<g id="physical-key-4">
+<rect x="684" y="351.7" width="30" height="22" rx="7" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="699.0" y="363.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<rect x="687" y="359.7" width="5" height="6" rx="2" fill="#7cb78c" id="led-4"/>
+<path d="M667 362.7 H684" fill="none" stroke="#69777f" stroke-width="1" />
+<text x="655" y="366.7" fill="#c6dfe8" font-family="Arial,sans-serif" font-size="11" text-anchor="end">Line 4</text>
+<g id="physical-key-5">
+<rect x="684" y="383.9" width="30" height="22" rx="7" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="699.0" y="396.0" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<rect x="687" y="391.9" width="5" height="6" rx="2" fill="#7cb78c" id="led-5"/>
+<path d="M667 394.9 H684" fill="none" stroke="#69777f" stroke-width="1" />
+<text x="655" y="398.9" fill="#c6dfe8" font-family="Arial,sans-serif" font-size="11" text-anchor="end">Line 5</text>
+<g id="softkey-1">
+<rect x="345.0" y="435" width="71.75" height="23" rx="8" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="380.875" y="447.65" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g id="softkey-2">
+<rect x="426.75" y="435" width="71.75" height="23" rx="8" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="462.625" y="447.65" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g id="softkey-3">
+<rect x="508.5" y="435" width="71.75" height="23" rx="8" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="544.375" y="447.65" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g id="softkey-4">
+<rect x="590.25" y="435" width="71.75" height="23" rx="8" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="626.125" y="447.65" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<path d="M164 136 Q171 112 211 108 Q265 106 280 134 L287 235 Q282 261 265 277 L258 552 Q279 578 283 612 L282 700 Q273 729 225 733 Q174 731 160 706 L155 610 Q158 580 175 555 L177 277 Q157 255 156 226 Z" fill="url(#spa-525g2-hand)" stroke="#10161b" stroke-width="3" id="handset"/>
+<path d="M181 144 Q211 127 252 143 M184 168 L190 245 Q204 276 201 319 V544 Q194 579 184 607 L186 690" fill="none" stroke="#717980" stroke-width="3" />
+<path d="M263 163 L267 236 Q248 266 244 304 V550 Q262 591 263 628 V689" fill="none" stroke="#131b21" stroke-width="4" />
+<rect x="193" y="116" width="59" height="8" rx="4" fill="#912b35" id="message-waiting-led"/>
+<text x="216" y="677" fill="#78858d" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">HD</text>
+<g id="keypad-1">
+<rect x="340" y="540" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="369.0" y="559.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">1</text>
+</g>
+<g id="keypad-2">
+<rect x="411" y="540" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="440.0" y="559.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">2</text>
+</g>
+<text x="440" y="569" fill="#aab6be" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">ABC</text>
+<g id="keypad-3">
+<rect x="482" y="540" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="511.0" y="559.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">3</text>
+</g>
+<text x="511" y="569" fill="#aab6be" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">DEF</text>
+<g id="keypad-4">
+<rect x="340" y="580" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="369.0" y="599.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">4</text>
+</g>
+<text x="369" y="609" fill="#aab6be" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">GHI</text>
+<g id="keypad-5">
+<rect x="411" y="580" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="440.0" y="599.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">5</text>
+</g>
+<text x="440" y="609" fill="#aab6be" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">JKL</text>
+<rect x="436" y="609" width="9" height="2" rx="1" fill="#d3d8db" id="keypad-5-nib"/>
+<g id="keypad-6">
+<rect x="482" y="580" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="511.0" y="599.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">6</text>
+</g>
+<text x="511" y="609" fill="#aab6be" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">MNO</text>
+<g id="keypad-7">
+<rect x="340" y="620" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="369.0" y="639.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">7</text>
+</g>
+<text x="369" y="649" fill="#aab6be" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">PQRS</text>
+<g id="keypad-8">
+<rect x="411" y="620" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="440.0" y="639.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">8</text>
+</g>
+<text x="440" y="649" fill="#aab6be" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">TUV</text>
+<g id="keypad-9">
+<rect x="482" y="620" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="511.0" y="639.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">9</text>
+</g>
+<text x="511" y="649" fill="#aab6be" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">WXYZ</text>
+<g id="keypad-star">
+<rect x="340" y="660" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="369.0" y="679.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">*</text>
+</g>
+<g id="keypad-0">
+<rect x="411" y="660" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="440.0" y="679.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">0</text>
+</g>
+<text x="440" y="689" fill="#aab6be" font-family="Arial,sans-serif" font-size="7" text-anchor="middle">+</text>
+<g id="keypad-hash">
+<rect x="482" y="660" width="58" height="36" rx="18" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="511.0" y="679.8" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">#</text>
+</g>
+<g id="navigation">
+<circle cx="600" cy="502" r="36" fill="#111820"/>
+<circle cx="600" cy="502" r="29" fill="none" stroke="url(#spa-525g2-key)" stroke-width="10"/>
+<circle cx="600" cy="502" r="19" fill="#77838d" stroke="#101820" stroke-width="2"/>
+<path d="M598 466 V478 M598 526 V538 M564 502 H576 M624 502 H636" fill="none" stroke="#111820" stroke-width="3" />
+<text x="600" y="507" fill="#18232b" font-family="Arial,sans-serif" font-size="11" text-anchor="middle">OK</text>
+</g>
+<g id="function-message">
+<rect x="660" y="490" width="42" height="34" rx="9" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="681.0" y="508.7" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g transform="translate(667 493)" fill="none" stroke="#c7d0d6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5 H25 V21 H3 Z M3 5 L14 14 L25 5"/></g>
+<g id="function-directory">
+<rect x="714" y="490" width="42" height="34" rx="9" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="735.0" y="508.7" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g transform="translate(721 493)" fill="none" stroke="#c7d0d6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3 H23 V24 H5 Z M9 8 H19 M9 13 H19 M9 18 H15"/></g>
+<g id="function-settings">
+<rect x="660" y="540" width="42" height="34" rx="9" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="681.0" y="558.7" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g transform="translate(667 543)" fill="none" stroke="#c7d0d6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7 H24 M4 14 H24 M4 21 H24 M9 3 V11 M19 10 V18 M11 17 V25"/></g>
+<g id="function-hold">
+<rect x="714" y="540" width="42" height="34" rx="9" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="735.0" y="558.7" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g transform="translate(721 543)" fill="none" stroke="#c7d0d6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5 V23 M19 5 V23"/></g>
+<g id="function-headset">
+<rect x="660" y="593" width="42" height="34" rx="9" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="681.0" y="611.7" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g transform="translate(667 596)" fill="none" stroke="#c7d0d6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 V12 A10 10 0 0 1 24 12 V21 H20 V14 M4 14 H8 V23 H4 Z"/></g>
+<g id="function-mute">
+<rect x="714" y="593" width="42" height="34" rx="9" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="735.0" y="611.7" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g transform="translate(721 596)" fill="none" stroke="#c7d0d6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3 V17 M9 7 V14 A5 5 0 0 0 19 14 V7 M5 13 A9 9 0 0 0 23 13 M14 23 V27 M4 3 L25 25"/></g>
+<g id="function-speaker">
+<rect x="714" y="646" width="42" height="34" rx="9" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="735.0" y="664.7" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle"></text>
+</g>
+<g transform="translate(721 649)" fill="none" stroke="#c7d0d6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 H9 L18 5 V23 L9 17 H3 Z M22 8 Q30 14 22 21"/></g>
+<g id="function-transfer">
+<rect x="660" y="646" width="42" height="34" rx="9" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="681.0" y="664.7" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">↔</text>
+</g>
+<g id="volume">
+<rect x="562" y="694" width="195" height="27" rx="12" fill="url(#spa-525g2-key)" stroke="#0b0d10" stroke-width="1.5"/>
+<text x="659.5" y="708.85" fill="#dae0e4" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">−                    +</text>
+</g>
+</svg>
